@@ -1,0 +1,8 @@
+{
+  // Projekte zwischen MacBook und Mac mini über GitHub abgleichen
+  "git.autofetch": true,
+  "git.autofetchPeriod": 120,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true,
+  "git.postCommitCommand": "sync"
+}
