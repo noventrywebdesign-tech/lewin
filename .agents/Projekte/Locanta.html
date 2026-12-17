@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lo’canta – Tapasbar am Markt in Schwerte</title>
+<meta name="description" content="Lo’canta – Tapas, spanische Spezialitäten und mediterrane Lebensfreude am Markt 2 im historischen Zentrum von Schwerte. Vor Ort genießen oder mitnehmen.">
+<meta name="theme-color" content="#2C3523">
+<meta property="og:title" content="Lo’canta – Ein Stück Spanien mitten in Schwerte">
+<meta property="og:description" content="Tapas, Paella, Vino & Live-Musik am Markt 2 in Schwerte.">
+<meta property="og:image" content="assets/locanta/demo-hero-tapas-tafel.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/locanta/demo-hero-tapas-tafel.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Lo’canta",
+  "servesCuisine": ["Spanisch", "Tapas", "Mediterran"],
+  "priceRange": "€€",
+  "telephone": "+49 2304 237962",
+  "address": {"@type": "PostalAddress", "streetAddress": "Am Markt 2", "postalCode": "58239", "addressLocality": "Schwerte", "addressCountry": "DE"},
+  "sameAs": ["https://www.instagram.com/locantaschwertee/"],
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.2", "reviewCount": "521"}
+}
+</script>
+<!--
+  DEMO-ENTWURF · noventrywebdesign
+  Bildnachweis: Dateien mit Präfix "demo-" sind austauschbare Unsplash-Demo-Bilder (siehe Locanta-README.md).
+  Dateien mit Präfix "real-" stammen aus dem öffentlichen Instagram-Profil @locantaschwertee.
+-->
+<style>
+:root{
+  --cream:#F6F0E4;
+  --cream-2:#EDE3CF;
+  --paper:#FBF8F1;
+  --olive:#2C3523;
+  --olive-2:#3B4630;
+  --olive-soft:#6B7558;
+  --terra:#B4522F;
+  --terra-dark:#93401F;
+  --gold:#C29A4E;
+  --gold-soft:#D9BE85;
+  --ink:#221D17;
+  --ink-2:#5A5047;
+  --line:rgba(34,29,23,.12);
+  --serif:"Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --wrap:1240px;
+  --gutter:clamp(20px,5vw,48px);
+  --nav-h:76px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 8px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+
+/* ---------- Eyebrow / kleine Typo ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--terra)}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.eyebrow.light{color:var(--gold-soft)}
+.h2{font-size:clamp(2.4rem,5.4vw,4.2rem)}
+.h2 em{font-style:italic;color:var(--terra)}
+.lead{font-size:clamp(1.02rem,1.3vw,1.12rem);color:var(--ink-2);max-width:34em}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 28px;border-radius:999px;font-weight:600;font-size:.95rem;letter-spacing:.01em;border:1px solid transparent;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease),transform .35s var(--ease);white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn-terra{background:var(--terra);color:#fff}
+.btn-terra:hover{background:var(--terra-dark)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;backdrop-filter:blur(6px);background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:#fff;color:var(--ink);border-color:#fff}
+.btn-ghost:hover svg{transform:none}
+.btn-olive{background:var(--olive);color:var(--cream)}
+.btn-olive:hover{background:var(--olive-2)}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--cream)}
+
+/* ---------- Navigation ---------- */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(246,240,228,.94);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .4s,box-shadow .4s;padding-top:env(safe-area-inset-top,0px)}
+.nav.scrolled{border-color:var(--line);box-shadow:0 8px 30px -18px rgba(34,29,23,.35)}
+.nav-in{height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:var(--serif);font-size:2rem;font-weight:600;line-height:1;letter-spacing:-.01em;color:var(--olive);display:flex;align-items:baseline;gap:10px}
+.brand i{font-style:italic;color:var(--terra);font-weight:500}
+.brand small{font-family:var(--sans);font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:var(--ink-2);font-weight:600}
+.nav-links{display:flex;align-items:center;gap:34px;list-style:none;margin:0;padding:0}
+.nav-links a{font-size:.9rem;font-weight:500;color:var(--ink);position:relative;padding:6px 0}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--terra);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1);transform-origin:left}
+.nav-cta{height:44px;padding:0 20px;font-size:.88rem}
+.burger{display:none;width:46px;height:46px;border:0;background:transparent;position:relative;margin-right:-8px}
+.burger span{position:absolute;left:12px;right:12px;height:1.5px;background:var(--ink);transition:transform .4s var(--ease),opacity .3s}
+.burger span:nth-child(1){top:17px}.burger span:nth-child(2){top:23px}.burger span:nth-child(3){top:29px}
+.nav.open .burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav.open .burger span:nth-child(2){opacity:0}
+.nav.open .burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mobile-menu{position:fixed;inset:0;z-index:40;background:var(--cream);padding:calc(var(--nav-h) + env(safe-area-inset-top,0px) + 30px) var(--gutter) 40px;display:flex;flex-direction:column;justify-content:space-between;opacity:0;visibility:hidden;transition:opacity .4s var(--ease),visibility .4s}
+.mobile-menu.open{opacity:1;visibility:visible}
+.mobile-menu ul{list-style:none;margin:0;padding:0}
+.mobile-menu li{border-bottom:1px solid var(--line)}
+.mobile-menu li a{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-family:var(--serif);font-size:2.1rem;color:var(--olive)}
+.mobile-menu li a span{font-family:var(--sans);font-size:.72rem;letter-spacing:.2em;color:var(--terra)}
+.mobile-menu .mm-foot{display:grid;gap:12px}
+.mobile-menu .mm-foot .btn{width:100%}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;isolation:isolate;padding-top:var(--nav-h)}
+.hero-media{position:absolute;inset:0;z-index:-2}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;transform:scale(1.08);animation:heroZoom 2.4s var(--ease) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(90deg,rgba(22,19,14,.86) 0%,rgba(22,19,14,.62) 38%,rgba(22,19,14,.18) 72%,rgba(22,19,14,.1) 100%),
+  linear-gradient(0deg,rgba(22,19,14,.78) 0%,rgba(22,19,14,0) 45%)}
+.hero-in{width:100%;padding-block:0 clamp(48px,9vh,96px)}
+.hero-kicker{display:inline-flex;align-items:center;gap:14px;font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;font-weight:600;color:var(--gold-soft);margin-bottom:26px}
+.hero-kicker::before{content:"";width:36px;height:1px;background:currentColor}
+.hero h1{font-size:clamp(2.9rem,6.6vw,6.1rem);line-height:.98;max-width:12.5ch;font-weight:500;color:#fff}
+.hero h1 em{font-style:italic;color:var(--gold-soft);font-weight:500}
+.hero-sub{margin-top:26px;font-size:clamp(1.02rem,1.4vw,1.18rem);color:rgba(255,255,255,.84);max-width:32em}
+.hero-actions{margin-top:38px;display:flex;flex-wrap:wrap;gap:14px}
+.hero-meta{margin-top:clamp(40px,7vh,72px);padding-top:22px;border-top:1px solid rgba(255,255,255,.2);display:flex;flex-wrap:wrap;gap:14px 44px;font-size:.88rem;color:rgba(255,255,255,.82)}
+.hero-meta b{color:#fff;font-weight:600}
+.hero-meta .stars{color:var(--gold-soft);letter-spacing:2px;margin-right:6px}
+.hero-anim>*{opacity:0;transform:translateY(22px);animation:rise 1s var(--ease) forwards}
+.hero-anim>*:nth-child(1){animation-delay:.25s}.hero-anim>*:nth-child(2){animation-delay:.4s}.hero-anim>*:nth-child(3){animation-delay:.55s}.hero-anim>*:nth-child(4){animation-delay:.7s}.hero-anim>*:nth-child(5){animation-delay:.85s}
+@keyframes rise{to{opacity:1;transform:none}}
+
+/* ---------- Laufband ---------- */
+.ticker{background:var(--olive);color:var(--cream);overflow:hidden;border-block:1px solid rgba(255,255,255,.06)}
+.ticker-track{display:flex;width:max-content;animation:tick 38s linear infinite}
+.ticker span{font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,2.2vw,1.7rem);padding:16px 0;white-space:nowrap;display:flex;align-items:center}
+.ticker span::after{content:"✦";font-style:normal;font-size:.7rem;color:var(--gold);margin:0 34px}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* ---------- Sektionen allgemein ---------- */
+section{position:relative}
+.sec{padding-block:clamp(88px,12vw,150px)}
+.sec-head{display:grid;gap:22px;margin-bottom:clamp(44px,6vw,72px)}
+
+/* ---------- Über uns ---------- */
+.about-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(48px,7vw,110px);align-items:center}
+.about-text .h2{margin:22px 0 28px}
+.about-text p+p{margin-top:16px}
+.about-sign{margin-top:38px;display:flex;align-items:center;gap:18px}
+.about-sign{flex-wrap:wrap}
+.about-sign .sig{white-space:nowrap;font-family:var(--serif);font-style:italic;font-size:1.9rem;color:var(--olive)}
+.about-sign .rule{flex:none;width:52px;height:1px;background:var(--gold)}
+.about-sign small{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
+.about-facts{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.about-facts div{padding:20px 14px 0 0}
+.about-facts b{display:block;white-space:nowrap;font-family:var(--serif);font-size:2.1rem;font-weight:500;color:var(--terra);line-height:1}
+.about-facts span{font-size:.82rem;color:var(--ink-2)}
+.about-visual{position:relative;padding:0 0 70px 0}
+.arch{border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--cream-2)}
+.arch img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.about-visual .arch{aspect-ratio:4/5;margin-left:12%}
+.about-visual .arch:hover img{transform:scale(1.04)}
+.about-float{position:absolute;left:0;bottom:0;width:44%;aspect-ratio:4/5;border-radius:14px;overflow:hidden;border:8px solid var(--cream);box-shadow:0 30px 60px -30px rgba(34,29,23,.45)}
+.about-float img{width:100%;height:100%;object-fit:cover}
+.about-float figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font-size:.72rem;letter-spacing:.08em;color:#fff;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent)}
+.about-badge{position:absolute;right:-6px;top:8%;width:118px;height:118px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center;text-align:center;font-family:var(--serif);font-style:italic;font-size:1.15rem;line-height:1.1;box-shadow:0 18px 40px -18px rgba(147,64,31,.8)}
+.about-badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---------- Azulejo-Ornament ---------- */
+.tile-band{height:46px;background-color:var(--cream-2);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='46' viewBox='0 0 46 46'%3E%3Cg fill='none' stroke='%23B4522F' stroke-width='1.1' opacity='.55'%3E%3Cpath d='M23 4 L42 23 L23 42 L4 23 Z'/%3E%3Ccircle cx='23' cy='23' r='6'/%3E%3Cpath d='M23 0v4M23 42v4M0 23h4M42 23h4'/%3E%3C/g%3E%3Ccircle cx='23' cy='23' r='1.8' fill='%23C29A4E'/%3E%3C/svg%3E");border-block:1px solid var(--line)}
+
+/* ---------- Speisekarte ---------- */
+.menu{background:var(--paper)}
+.menu .sec-head{text-align:center;justify-items:center}
+.menu .sec-head .lead{text-align:center}
+.tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:0 auto clamp(40px,5vw,60px);padding:6px;border:1px solid var(--line);border-radius:999px;width:max-content;max-width:100%;background:var(--cream)}
+.tab{border:0;background:transparent;color:var(--ink-2);height:46px;padding:0 22px;border-radius:999px;font-weight:600;font-size:.9rem;transition:background .35s var(--ease),color .35s var(--ease)}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--olive);color:var(--cream)}
+.panel{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(40px,6vw,90px);align-items:start}
+.panel[hidden]{display:none}
+.panel.show{animation:panelIn .7s var(--ease)}
+@keyframes panelIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.panel-visual{position:sticky;top:calc(var(--nav-h) + 30px)}
+.panel-visual .arch{aspect-ratio:3/4}
+.panel-visual figcaption{margin-top:16px;font-size:.82rem;color:var(--ink-2);display:flex;gap:10px;align-items:center}
+.panel-visual figcaption::before{content:"";width:20px;height:1px;background:var(--gold)}
+.postres-card{aspect-ratio:3/4;border-radius:999px 999px 18px 18px;background:var(--terra);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;position:relative;overflow:hidden}
+.postres-card::before{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.35);border-radius:999px 999px 10px 10px}
+.postres-card b{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(3rem,6vw,4.6rem);line-height:1}
+.postres-card span{margin-top:14px;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.postres-card i{font-style:normal;font-size:1.2rem;color:var(--gold-soft);margin:22px 0 0}
+.panel-title{font-family:var(--serif);font-size:clamp(2rem,3.4vw,2.8rem);color:var(--olive);margin-bottom:6px}
+.panel-intro{color:var(--ink-2);margin-bottom:26px;font-size:.98rem}
+.dishes{list-style:none;margin:0;padding:0}
+.dish{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:20px 0;border-top:1px solid var(--line);transition:padding .35s var(--ease)}
+.dish:last-child{border-bottom:1px solid var(--line)}
+.dish:hover{padding-left:10px}
+.dish h3{font-size:1.55rem;font-weight:600;color:var(--ink);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.dish p{grid-column:1/-1;color:var(--ink-2);font-size:.95rem}
+.tag{font-family:var(--sans);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--terra);border:1px solid rgba(180,82,47,.4);border-radius:999px;padding:4px 10px;line-height:1}
+.tag.veg{color:var(--olive-soft);border-color:rgba(107,117,88,.45)}
+.menu-note{margin-top:clamp(48px,6vw,72px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:26px 30px;border:1px dashed rgba(194,154,78,.7);border-radius:18px;background:var(--cream)}
+.menu-note p{font-size:.95rem;color:var(--ink-2);max-width:40em}
+.menu-note strong{color:var(--ink)}
+
+/* ---------- Live-Musik ---------- */
+.live{background:var(--olive);color:var(--cream);overflow:hidden}
+.live-grid{display:grid;grid-template-columns:1fr 1fr;min-height:620px}
+.live-media{position:relative;overflow:hidden}
+.live-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ease)}
+.live-media:hover img{transform:scale(1.04)}
+.live-text{padding:clamp(64px,9vw,120px) clamp(28px,7vw,110px);display:flex;flex-direction:column;justify-content:center}
+.live-text .h2{color:var(--cream);margin:22px 0 24px}
+.live-text .h2 em{color:var(--gold-soft)}
+.live-text p{color:rgba(246,240,228,.78);max-width:30em}
+.live-list{list-style:none;padding:0;margin:34px 0 40px;display:grid;gap:14px}
+.live-list li{display:flex;gap:14px;align-items:baseline;font-size:.98rem}
+.live-list li::before{content:"";flex:none;width:7px;height:7px;transform:rotate(45deg) translateY(-2px);background:var(--gold)}
+.live-text .btn{align-self:flex-start}
+.btn-cream{background:var(--cream);color:var(--olive)}
+.btn-cream:hover{background:#fff}
+
+/* ---------- Galerie ---------- */
+.gallery-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,64px)}
+.gallery-head .h2{margin-top:20px}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(120px,13vw,170px);gap:clamp(10px,1.4vw,18px)}
+.gal button{position:relative;border:0;padding:0;overflow:hidden;border-radius:14px;background:var(--cream-2)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s}
+.gal button::after{content:attr(data-cap);position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;text-align:left;color:#fff;font-family:var(--serif);font-style:italic;font-size:1.25rem;background:linear-gradient(0deg,rgba(22,19,14,.7),transparent);opacity:0;transform:translateY(8px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.gal button:hover img{transform:scale(1.06)}
+.gal button:hover::after,.gal button:focus-visible::after{opacity:1;transform:none}
+.g1{grid-column:span 7;grid-row:span 3}
+.g2{grid-column:span 5;grid-row:span 4}
+.g3{grid-column:span 4;grid-row:span 3}
+.g4{grid-column:span 3;grid-row:span 2}
+.g5{grid-column:span 5;grid-row:span 3}
+.g6{grid-column:span 3;grid-row:span 2}
+.lightbox{position:fixed;inset:0;z-index:80;background:rgba(18,16,12,.94);display:grid;place-items:center;padding:clamp(16px,4vw,60px);opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.lightbox.open{opacity:1;visibility:visible}
+.lightbox img{max-height:84vh;width:auto;max-width:100%;border-radius:10px}
+.lightbox p{color:var(--cream);font-family:var(--serif);font-style:italic;font-size:1.3rem;text-align:center;margin-top:16px}
+.lb-btn{position:absolute;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);color:#fff;display:grid;place-items:center;transition:background .3s}
+.lb-btn:hover{background:rgba(255,255,255,.18)}
+.lb-btn svg{width:22px;height:22px}
+.lb-close{top:calc(18px + env(safe-area-inset-top,0px));right:18px}
+.lb-prev{left:18px;top:50%;transform:translateY(-50%)}
+.lb-next{right:18px;top:50%;transform:translateY(-50%)}
+
+/* ---------- Besuch ---------- */
+.visit{background:var(--cream-2)}
+.visit-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(36px,5vw,72px);align-items:stretch}
+.visit-card{background:var(--paper);border-radius:22px;padding:clamp(30px,4vw,52px);display:flex;flex-direction:column}
+.visit-card .h2{margin:20px 0 34px;font-size:clamp(2.3rem,4.6vw,3.6rem)}
+.info{display:grid;gap:24px;margin-bottom:36px}
+.info-row{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start}
+.info-ic{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--terra)}
+.info-ic svg{width:19px;height:19px}
+.info-row small{display:block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-2);font-weight:600;margin-bottom:4px}
+.info-row .val{font-size:1.06rem;color:var(--ink);font-weight:500}
+.info-row a.val{border-bottom:1px solid var(--gold);transition:color .3s}
+.info-row a.val:hover{color:var(--terra)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pill{font-size:.82rem;font-weight:600;color:var(--olive);background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:7px 14px;display:inline-flex;gap:8px;align-items:center}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--olive-soft)}
+.visit-actions{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px}
+.map{position:relative;border-radius:22px;overflow:hidden;min-height:480px;background:var(--olive)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.25) sepia(.12)}
+.map-consent{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:18px;padding:30px;color:var(--cream);background:
+  radial-gradient(circle at 50% 45%,rgba(194,154,78,.18),transparent 60%),
+  repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 1px,transparent 1px 48px),
+  repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 1px,transparent 1px 48px),var(--olive)}
+.map-pin{width:64px;height:64px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--terra);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.5)}
+.map-pin span{width:20px;height:20px;border-radius:50%;background:var(--cream)}
+.map-consent h3{font-size:2rem;color:var(--cream)}
+.map-consent p{font-size:.85rem;color:rgba(246,240,228,.7);max-width:26em}
+
+/* ---------- Footer ---------- */
+footer{background:var(--olive);color:rgba(246,240,228,.75);padding-block:clamp(70px,9vw,110px) 0}
+.foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.foot-brand .brand{color:var(--cream);font-size:2.8rem}
+.foot-brand p{margin-top:18px;max-width:22em;font-size:.95rem}
+footer h4{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-soft);margin:6px 0 16px;font-weight:600}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:.95rem}
+footer a{transition:color .3s}
+footer a:hover{color:#fff}
+.social{display:inline-flex;align-items:center;gap:10px}
+.social svg{width:18px;height:18px}
+.foot-bottom{margin-top:clamp(56px,7vw,90px);padding-block:26px calc(26px + env(safe-area-inset-bottom,0px));border-top:1px solid rgba(246,240,228,.12);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.8rem;color:rgba(246,240,228,.5)}
+.foot-bottom button{background:none;border:0;color:inherit;padding:0;margin-left:22px;font-size:.8rem}
+.foot-bottom button:hover{color:#fff}
+
+/* ---------- Modal (Impressum/Datenschutz) ---------- */
+.modal{position:fixed;inset:0;z-index:90;background:rgba(18,16,12,.6);display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.modal.open{opacity:1;visibility:visible}
+.modal-box{background:var(--paper);max-width:620px;width:100%;max-height:84vh;overflow:auto;border-radius:20px;padding:clamp(28px,4vw,44px);position:relative}
+.modal-box h2{font-size:2.2rem;color:var(--olive);margin-bottom:18px}
+.modal-box p{color:var(--ink-2);font-size:.95rem;margin-bottom:12px}
+.modal-box .demo-flag{display:inline-block;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--terra);margin-bottom:12px}
+.modal-x{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:transparent;display:grid;place-items:center}
+.modal-x svg{width:18px;height:18px}
+
+/* ---------- Mobile Anruf-Button ---------- */
+.call-fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:45;display:none;align-items:center;gap:10px;height:52px;padding:0 20px;border-radius:999px;background:var(--terra);color:#fff;font-weight:600;font-size:.92rem;box-shadow:0 16px 34px -12px rgba(147,64,31,.7);transform:translateY(120px);transition:transform .5s var(--ease)}
+.call-fab.show{transform:none}
+.call-fab svg{width:18px;height:18px}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.visible{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1080px){
+  .foot-top{grid-template-columns:1fr 1fr}
+  .nav-links{gap:24px}
+}
+@media (max-width:920px){
+  :root{--nav-h:68px}
+  .nav-links,.nav-cta{display:none}
+  .burger{display:block}
+  .brand{font-size:1.75rem}
+  .brand small{display:none}
+  .about-grid,.panel,.live-grid,.visit-grid{grid-template-columns:1fr}
+  .about-visual{max-width:540px;width:100%;margin-inline:auto}
+  .panel-visual{position:relative;top:0;max-width:420px}
+  .panel-visual .arch,.postres-card{aspect-ratio:4/3;border-radius:18px}
+  .postres-card::before{border-radius:10px}
+  .live-media{min-height:380px}
+  .map{min-height:400px}
+  .call-fab{display:inline-flex}
+  .gal{grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(110px,24vw,190px)}
+  .g1{grid-column:span 6;grid-row:span 2}
+  .g2{grid-column:span 3;grid-row:span 3}
+  .g3{grid-column:span 3;grid-row:span 2}
+  .g4{grid-column:span 3;grid-row:span 1}
+  .g5{grid-column:span 6;grid-row:span 2}
+  .g6{grid-column:span 6;grid-row:span 2}
+}
+@media (max-width:600px){
+  .hero{align-items:flex-end}
+  .hero-media img{object-position:30% 50%}
+  .hero::before{background:linear-gradient(0deg,rgba(22,19,14,.92) 0%,rgba(22,19,14,.7) 45%,rgba(22,19,14,.35) 100%)}
+  .hero-actions .btn{flex:1 1 100%}
+  .hero-meta{gap:10px 24px;font-size:.82rem}
+  .tabs{border-radius:18px;width:100%}
+  .tab{flex:1 1 calc(50% - 8px);padding:0 10px;font-size:.85rem}
+  .about-facts b{font-size:1.45rem}
+  .hero-kicker{letter-spacing:.2em;font-size:.68rem}
+  .hero-kicker::before{display:none}
+  .about-sign .rule{display:none}
+  .about-badge{width:96px;height:96px;font-size:.98rem;right:0}
+  .dish h3{font-size:1.4rem}
+  .menu-note{padding:22px}
+  .menu-note .btn{width:100%}
+  .visit-actions .btn{flex:1 1 100%}
+  .foot-top{grid-template-columns:1fr}
+  .foot-bottom button{margin:0 18px 0 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="Lo’canta – zum Seitenanfang"><span>Lo’<i>canta</i></span><small>Tapas · Schwerte</small></a>
+    <ul class="nav-links">
+      <li><a href="#ueber-uns">Über uns</a></li>
+      <li><a href="#speisekarte">Speisekarte</a></li>
+      <li><a href="#live">Live-Musik</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#besuch">Besuch</a></li>
+    </ul>
+    <a href="tel:+492304237962" class="btn btn-olive nav-cta">02304 237962</a>
+    <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <ul>
+    <li><a href="#ueber-uns">Über uns <span>01</span></a></li>
+    <li><a href="#speisekarte">Speisekarte <span>02</span></a></li>
+    <li><a href="#live">Live-Musik <span>03</span></a></li>
+    <li><a href="#galerie">Galerie <span>04</span></a></li>
+    <li><a href="#besuch">Besuch <span>05</span></a></li>
+  </ul>
+  <div class="mm-foot">
+    <a href="tel:+492304237962" class="btn btn-terra">Jetzt anrufen · 02304 237962</a>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=Am+Markt+2%2C+58239+Schwerte" target="_blank" rel="noopener" class="btn btn-line">Route planen</a>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-label="Willkommen">
+  <!-- DEMO-BILD (Unsplash, austauschbar) – Gin-Etikett retuschiert -->
+  <div class="hero-media"><img src="assets/locanta/demo-hero-tapas-tafel.jpg" alt="Gedeckter Tisch mit Paella, Jamón, Chorizo, Käse und verschiedenen Tapas" fetchpriority="high"></div>
+  <div class="wrap hero-in">
+    <div class="hero-anim">
+      <p class="hero-kicker">Tapasbar · Am Markt 2 · Schwerte</p>
+      <h1>Ein Stück Spanien <em>mitten in Schwerte.</em></h1>
+      <p class="hero-sub">Kleine Teller, großer Genuss: Tapas, Paella und ein gutes Glas Wein, mitten im historischen Zentrum.</p>
+      <div class="hero-actions">
+        <a href="#speisekarte" class="btn btn-terra">Speisekarte entdecken
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="tel:+492304237962" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Jetzt anrufen</a>
+      </div>
+      <div class="hero-meta">
+        <span><span class="stars" aria-hidden="true">★★★★☆</span><b>4,2</b> · 521 Google-Rezensionen</span>
+        <span><b>Vor Ort</b> &amp; zum Mitnehmen</span>
+        <span>Regelmäßig <b>Live-Musik</b></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Tapas</span><span>Paella</span><span>Vino tinto</span><span>Música en vivo</span><span>Crema Catalana</span><span>Am Markt 2</span>
+    <span>Tapas</span><span>Paella</span><span>Vino tinto</span><span>Música en vivo</span><span>Crema Catalana</span><span>Am Markt 2</span>
+  </div>
+</div>
+
+<!-- ============ ÜBER UNS ============ -->
+<section class="sec" id="ueber-uns">
+  <div class="wrap about-grid">
+    <div class="about-text">
+      <span class="eyebrow reveal">Bienvenidos</span>
+      <h2 class="h2 reveal d1">Gemeinsam genießen, <em>wie in Spanien.</em></h2>
+      <p class="lead reveal d2">Bei uns wird nicht einfach gegessen, sondern geteilt: viele kleine Teller in der Mitte, ein Glas Wein dazu und Zeit für Gespräche. Mitten am Markt im historischen Herzen von Schwerte bringen wir das mediterrane Lebensgefühl an Ihren Tisch, ob drinnen in gemütlicher Atmosphäre oder draußen auf der Terrasse.</p>
+      <div class="about-sign reveal d3">
+        <span class="sig">¡Buen provecho!</span><span class="rule"></span><small>Ihr Lo’canta-Team</small>
+      </div>
+      <div class="about-facts reveal d3">
+        <div><b>4,2</b><span>von 5 Sternen bei Google</span></div>
+        <div><b>521</b><span>Gäste-Rezensionen</span></div>
+        <div><b>Am Markt</b><span>im historischen Zentrum</span></div>
+      </div>
+    </div>
+    <div class="about-visual reveal d1">
+      <!-- DEMO-BILD (Unsplash, austauschbar) -->
+      <div class="arch"><img src="assets/locanta/demo-about-tapas-tisch.jpg" alt="Tisch mit Croquetas, Jamón und verschiedenen Tapas" loading="lazy"></div>
+      <!-- ECHTES FOTO (Instagram @locantaschwertee) -->
+      <figure class="about-float" style="margin:0">
+        <img src="assets/locanta/real-terrasse-markt.jpg" alt="Zwei Cocktails auf der Terrasse des Lo’canta am Marktplatz in Schwerte" loading="lazy">
+        <figcaption>Unsere Terrasse am Markt</figcaption>
+      </figure>
+      <div class="about-badge" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0"/></defs><text font-family="Manrope,sans-serif" font-size="8.6" letter-spacing="3.2" fill="rgba(255,255,255,.85)"><textPath href="#circ">TAPAS · VINO · MÚSICA · SCHWERTE ·</textPath></text></svg>
+        <span>Tapas<br>&amp; Vino</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="tile-band" aria-hidden="true"></div>
+
+<!-- ============ SPEISEKARTE ============ -->
+<section class="sec menu" id="speisekarte">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow reveal">La Carta</span>
+      <h2 class="h2 reveal d1">Kleine Teller, <em>große Klassiker.</em></h2>
+      <p class="lead reveal d2">Ein Auszug aus unserer Karte, von den Lieblingen unserer Gäste bis zu warmen Spezialitäten aus der Pfanne.</p>
+    </div>
+
+    <div class="tabs reveal" role="tablist" aria-label="Kategorien der Speisekarte">
+      <button class="tab" role="tab" id="t-tapas" aria-controls="p-tapas" aria-selected="true">Tapas</button>
+      <button class="tab" role="tab" id="t-warm" aria-controls="p-warm" aria-selected="false" tabindex="-1">Warme Spezialitäten</button>
+      <button class="tab" role="tab" id="t-veg" aria-controls="p-veg" aria-selected="false" tabindex="-1">Vegetarisch</button>
+      <button class="tab" role="tab" id="t-postres" aria-controls="p-postres" aria-selected="false" tabindex="-1">Desserts</button>
+    </div>
+
+    <!-- Tapas -->
+    <div class="panel show" role="tabpanel" id="p-tapas" aria-labelledby="t-tapas">
+      <figure class="panel-visual" style="margin:0">
+        <!-- DEMO-BILD (Unsplash, austauschbar) -->
+        <div class="arch"><img src="assets/locanta/demo-patatas-bravas.jpg" alt="Patatas Bravas mit Sauce" loading="lazy" style="object-position:50% 80%"></div>
+        <figcaption>Patatas Bravas, der Klassiker</figcaption>
+      </figure>
+      <div>
+        <h3 class="panel-title">Tapas</h3>
+        <p class="panel-intro">Zum Teilen gedacht. Am besten bestellt man gleich mehrere.</p>
+        <ul class="dishes">
+          <li class="dish"><h3>Patatas Bravas <span class="tag">Beliebt</span></h3><p>Gebratene Kartoffeln mit Alioli oder pikanter Tomatensauce</p></li>
+          <li class="dish"><h3>Tortilla de Patatas <span class="tag">Beliebt</span></h3><p>Spanisches Kartoffelomelett</p></li>
+          <li class="dish"><h3>Gambas al Ajillo</h3><p>Garnelen in Knoblauch und Öl</p></li>
+          <li class="dish"><h3>Jamón Serrano</h3><p>Luftgetrockneter spanischer Schinken</p></li>
+          <li class="dish"><h3>Albóndigas</h3><p>Hackfleischbällchen</p></li>
+          <li class="dish"><h3>Croquetas</h3><p>Kroketten mit Fisch, Hähnchen oder Schinken</p></li>
+          <li class="dish"><h3>Delicias Andaluzas</h3><p>Datteln im Speckmantel</p></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Warme Spezialitäten -->
+    <div class="panel" role="tabpanel" id="p-warm" aria-labelledby="t-warm" hidden>
+      <figure class="panel-visual" style="margin:0">
+        <!-- DEMO-BILD (Unsplash, austauschbar) -->
+        <div class="arch"><img src="assets/locanta/demo-paella.jpg" alt="Paella mit Garnelen in der Pfanne" loading="lazy"></div>
+        <figcaption>Paella, frisch aus der Pfanne</figcaption>
+      </figure>
+      <div>
+        <h3 class="panel-title">Warme Spezialitäten</h3>
+        <p class="panel-intro">Aus Pfanne und Grill, mit Beilagen serviert.</p>
+        <ul class="dishes">
+          <li class="dish"><h3>Paella Mixta</h3><p>Spanische Reispfanne, gemischt</p></li>
+          <li class="dish"><h3>Paella de Marisco</h3><p>Reispfanne mit Meeresfrüchten</p></li>
+          <li class="dish"><h3>Pollo al Ajillo</h3><p>Hähnchen in Knoblauch und Öl</p></li>
+          <li class="dish"><h3>Pinchos Morunos</h3><p>Gegrillte Fleischspieße mit Beilagen</p></li>
+          <li class="dish"><h3>Chuletas de Cordero</h3><p>Gegrillte Lammkoteletts mit Beilagen</p></li>
+          <li class="dish"><h3>Parrillada de Pescados</h3><p>Gemischte Fischplatte mit Beilagen</p></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Vegetarisch -->
+    <div class="panel" role="tabpanel" id="p-veg" aria-labelledby="t-veg" hidden>
+      <figure class="panel-visual" style="margin:0">
+        <!-- DEMO-BILD (Unsplash, austauschbar) -->
+        <div class="arch"><img src="assets/locanta/demo-pimientos.jpg" alt="Gebratene grüne Paprika in einer Tonschale" loading="lazy"></div>
+        <figcaption>Pimientos fritos</figcaption>
+      </figure>
+      <div>
+        <h3 class="panel-title">Vegetarische Highlights</h3>
+        <p class="panel-intro">Mediterranes Gemüse, Käse und Kräuter, ganz ohne Fleisch.</p>
+        <ul class="dishes">
+          <li class="dish"><h3>Queso Asado <span class="tag">Beliebt</span></h3><p>Überbackener Schafskäse</p></li>
+          <li class="dish"><h3>Tortilla de Patatas <span class="tag veg">Vegetarisch</span></h3><p>Spanisches Kartoffelomelett</p></li>
+          <li class="dish"><h3>Pimientos Fritos</h3><p>Gebratene Paprika</p></li>
+          <li class="dish"><h3>Champiñones al Ajillo</h3><p>Champignons in Knoblauch-Joghurtsauce</p></li>
+          <li class="dish"><h3>Espinacas a la Española</h3><p>Spinat mit Mandeln, Rosinen und Joghurt</p></li>
+          <li class="dish"><h3>Papas Arrugadas con Mojo</h3><p>Kanarische Runzelkartoffeln mit Mojo-Sauce</p></li>
+          <li class="dish"><h3>Paella Vegetariana</h3><p>Vegetarische Reispfanne</p></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Desserts -->
+    <div class="panel" role="tabpanel" id="p-postres" aria-labelledby="t-postres" hidden>
+      <div class="panel-visual">
+        <div class="postres-card"><b>Postres</b><span>Der süße Abschluss</span><i>✦</i></div>
+      </div>
+      <div>
+        <h3 class="panel-title">Desserts</h3>
+        <p class="panel-intro">Zum Schluss noch etwas Süßes, ganz nach spanischer Art.</p>
+        <ul class="dishes">
+          <li class="dish"><h3>Crema Catalana <span class="tag">Beliebt</span></h3><p>Katalanische Creme mit karamellisierter Zuckerkruste</p></li>
+          <li class="dish"><h3>Churros con Chocolate</h3><p>Spanisches Spritzgebäck mit Schokoladensauce</p></li>
+          <li class="dish"><h3>Flan</h3><p>Spanischer Karamellpudding</p></li>
+          <li class="dish"><h3>Tortitas</h3><p>Spanische Crêpes</p></li>
+          <li class="dish"><h3>Yogur con Miel</h3><p>Joghurt mit Honig</p></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="menu-note reveal">
+      <p><strong>Auszug aus der Karte.</strong> Die vollständige Speisekarte mit aktuellen Preisen gibt es vor Ort. Alle Gerichte auch zum Mitnehmen. Einfach anrufen und bestellen.</p>
+      <a href="tel:+492304237962" class="btn btn-olive">Bestellen · 02304 237962</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LIVE-MUSIK ============ -->
+<section class="live" id="live">
+  <div class="live-grid">
+    <div class="live-media">
+      <!-- DEMO-BILD (Unsplash, austauschbar) -->
+      <img src="assets/locanta/demo-rotwein-bar.jpg" alt="Glas Rotwein auf der Theke einer Bar" loading="lazy">
+    </div>
+    <div class="live-text">
+      <span class="eyebrow light reveal">Música en vivo</span>
+      <h2 class="h2 reveal d1">Abende mit <em>Live-Musik.</em></h2>
+      <p class="reveal d2">Rock, Pop, Blues oder Singer-Songwriter: Regelmäßig spielen Bands und Künstler aus der Region bei uns. Dazu gibt es Tapas und Wein.</p>
+      <ul class="live-list reveal d2">
+        <li>Konzerte meist mit freiem Eintritt (Hutspende)</li>
+        <li>Tischreservierung telefonisch unter 02304 237962</li>
+        <li>Aktuelle Termine auf Instagram</li>
+      </ul>
+      <a href="https://www.instagram.com/locantaschwertee/" target="_blank" rel="noopener" class="btn btn-cream reveal d3">Termine auf Instagram
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALERIE ============ -->
+<section class="sec" id="galerie">
+  <div class="wrap">
+    <div class="gallery-head">
+      <div>
+        <span class="eyebrow reveal">Impresiones</span>
+        <h2 class="h2 reveal d1">Ein Abend im <em>Lo’canta.</em></h2>
+      </div>
+      <p class="lead reveal d2" style="max-width:24em">Teller, die man teilt, Gläser zum Anstoßen und lange Abende am Markt.</p>
+    </div>
+    <!-- Alle Galerie-Bilder: DEMO-BILDER (Unsplash, austauschbar) -->
+    <div class="gal" id="gal">
+      <button class="g1 reveal" data-cap="Paella für den ganzen Tisch"><img src="assets/locanta/demo-paella-serviert.jpg" alt="Paella mit Garnelen und Muscheln wird serviert" loading="lazy"></button>
+      <button class="g2 reveal d1" data-cap="Tapas an der Theke"><img src="assets/locanta/demo-tapas-theke.jpg" alt="Tapas-Theke mit Oliven und Weinglas" loading="lazy"></button>
+      <button class="g3 reveal" data-cap="Sangría"><img src="assets/locanta/demo-sangria.jpg" alt="Zwei Gläser Sangría mit Beeren" loading="lazy"></button>
+      <button class="g4 reveal d1" data-cap="Tortilla de Patatas"><img src="assets/locanta/demo-tortilla.jpg" alt="Spanisches Kartoffelomelett" loading="lazy"></button>
+      <button class="g5 reveal d2" data-cap="Frisch aus dem Meer"><img src="assets/locanta/demo-meeresfruechte.jpg" alt="Reisgericht mit Garnelen und Muscheln" loading="lazy"></button>
+      <button class="g6 reveal d1" data-cap="Pintxos zum Teilen"><img src="assets/locanta/demo-pintxos.jpg" alt="Holzbrett mit kleinen Pintxos" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BESUCH ============ -->
+<section class="sec visit" id="besuch">
+  <div class="wrap visit-grid">
+    <div class="visit-card reveal">
+      <span class="eyebrow">Visítenos</span>
+      <h2 class="h2">Besuchen <em>Sie uns.</em></h2>
+      <div class="info">
+        <div class="info-row">
+          <span class="info-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div><small>Adresse</small><span class="val">Lo’canta<br>Am Markt 2<br>58239 Schwerte</span></div>
+        </div>
+        <div class="info-row">
+          <span class="info-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <div><small>Telefon &amp; Reservierung</small><a class="val" href="tel:+492304237962">02304 237962</a></div>
+        </div>
+        <div class="info-row">
+          <span class="info-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18M5 11V7a7 7 0 0 1 14 0v4M4 11l1.5 9h13L20 11"/></svg></span>
+          <div><small>Unser Angebot</small>
+            <div class="pills"><span class="pill">Speisen vor Ort</span><span class="pill">Zum Mitnehmen</span><span class="pill">Terrasse am Markt</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="visit-actions">
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Am+Markt+2%2C+58239+Schwerte" target="_blank" rel="noopener" class="btn btn-terra">Route planen
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="tel:+492304237962" class="btn btn-line">Jetzt anrufen</a>
+      </div>
+    </div>
+    <div class="map reveal d1" id="map">
+      <div class="map-consent" id="mapConsent">
+        <div class="map-pin"><span></span></div>
+        <h3>Am Markt 2, Schwerte</h3>
+        <p>Beim Laden der Karte werden Daten an Google übertragen. Mehr dazu in der Datenschutzerklärung.</p>
+        <button class="btn btn-cream" id="loadMap">Karte anzeigen</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="#top" class="brand"><span>Lo’<i>canta</i></span></a>
+        <p>Tapas, spanische Spezialitäten und mediterrane Lebensfreude im historischen Zentrum von Schwerte.</p>
+      </div>
+      <div>
+        <h4>Adresse</h4>
+        <ul><li>Am Markt 2</li><li>58239 Schwerte</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=Am+Markt+2%2C+58239+Schwerte" target="_blank" rel="noopener">Route planen →</a></li></ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul><li><a href="tel:+492304237962">02304 237962</a></li><li>Vor Ort &amp; zum Mitnehmen</li></ul>
+      </div>
+      <div>
+        <h4>Folgen</h4>
+        <ul><li><a class="social" href="https://www.instagram.com/locantaschwertee/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>
+          @locantaschwertee</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Lo’canta · Schwerte</span>
+      <span><button data-modal="impressum">Impressum</button><button data-modal="datenschutz">Datenschutz</button></span>
+    </div>
+  </div>
+</footer>
+
+<a href="tel:+492304237962" class="call-fab" id="callFab" aria-label="Lo’canta anrufen">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+  Anrufen
+</a>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Bildansicht">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Schließen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Vorheriges Bild"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Nächstes Bild"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+  <figure style="margin:0"><img id="lbImg" alt=""><p id="lbCap"></p></figure>
+</div>
+
+<!-- Rechtliches: DEMO-PLATZHALTER -->
+<div class="modal" id="m-impressum" role="dialog" aria-modal="true" aria-labelledby="h-imp">
+  <div class="modal-box">
+    <button class="modal-x" data-close aria-label="Schließen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <span class="demo-flag">Demo-Platzhalter</span>
+    <h2 id="h-imp">Impressum</h2>
+    <p>Lo’canta<br>Am Markt 2<br>58239 Schwerte</p>
+    <p>Telefon: 02304 237962</p>
+    <p>Inhaber/in, Rechtsform, Umsatzsteuer-ID und weitere Pflichtangaben nach § 5 DDG werden vor der Veröffentlichung mit dem Betreiber abgestimmt und ergänzt.</p>
+  </div>
+</div>
+<div class="modal" id="m-datenschutz" role="dialog" aria-modal="true" aria-labelledby="h-ds">
+  <div class="modal-box">
+    <button class="modal-x" data-close aria-label="Schließen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <span class="demo-flag">Demo-Platzhalter</span>
+    <h2 id="h-ds">Datenschutz</h2>
+    <p>Die vollständige Datenschutzerklärung wird vor der Veröffentlichung gemeinsam mit dem Betreiber erstellt.</p>
+    <p>Hinweis zur Karte: Google Maps wird erst nach Klick auf „Karte anzeigen“ geladen. Erst dann werden Daten (u. a. Ihre IP-Adresse) an Google übertragen.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav'),burger=document.getElementById('burger'),mm=document.getElementById('mobileMenu'),fab=document.getElementById('callFab');
+
+  /* Navigation: Schatten beim Scrollen + mobiler Anruf-Button */
+  function onScroll(){
+    var y=window.scrollY;
+    nav.classList.toggle('scrolled',y>10);
+    fab.classList.toggle('show',y>window.innerHeight*.7);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* Mobiles Menü */
+  function setMenu(open){
+    nav.classList.toggle('open',open);mm.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?'Menü schließen':'Menü öffnen');
+    mm.setAttribute('aria-hidden',!open);document.body.style.overflow=open?'hidden':'';
+  }
+  burger.addEventListener('click',function(){setMenu(!mm.classList.contains('open'))});
+  mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+
+  /* Aktiver Navigationspunkt */
+  var links=[].slice.call(document.querySelectorAll('.nav-links a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('active',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){s&&so.observe(s)});
+  }
+
+  /* Scroll-Reveal */
+  var rv=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    rv.forEach(function(el){io.observe(el)});
+  } else rv.forEach(function(el){el.classList.add('visible')});
+
+  /* Speisekarte: Tabs */
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function selectTab(t){
+    tabs.forEach(function(x){
+      var on=x===t,p=document.getElementById(x.getAttribute('aria-controls'));
+      x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;p.hidden=!on;p.classList.toggle('show',on);
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){selectTab(t)});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(d){var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();selectTab(n)}
+    });
+  });
+
+  /* Galerie-Lightbox */
+  var items=[].slice.call(document.querySelectorAll('#gal button')),lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap'),cur=0,lastFocus;
+  function show(i){cur=(i+items.length)%items.length;var im=items[cur].querySelector('img');lbImg.src=im.src;lbImg.alt=im.alt;lbCap.textContent=items[cur].dataset.cap}
+  function openLb(i){lastFocus=document.activeElement;show(i);lb.classList.add('open');document.body.style.overflow='hidden';document.getElementById('lbClose').focus()}
+  function closeLb(){lb.classList.remove('open');document.body.style.overflow='';lastFocus&&lastFocus.focus()}
+  items.forEach(function(b,i){b.addEventListener('click',function(){openLb(i)})});
+  document.getElementById('lbClose').addEventListener('click',closeLb);
+  document.getElementById('lbPrev').addEventListener('click',function(){show(cur-1)});
+  document.getElementById('lbNext').addEventListener('click',function(){show(cur+1)});
+  lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+
+  /* Modals */
+  document.querySelectorAll('[data-modal]').forEach(function(b){b.addEventListener('click',function(){var m=document.getElementById('m-'+b.dataset.modal);m.classList.add('open');m.querySelector('[data-close]').focus()})});
+  document.querySelectorAll('.modal').forEach(function(m){m.addEventListener('click',function(e){if(e.target===m||e.target.closest('[data-close]'))m.classList.remove('open')})});
+
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){closeLb();setMenu(false);document.querySelectorAll('.modal.open').forEach(function(m){m.classList.remove('open')})}
+    if(lb.classList.contains('open')){if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)}
+  });
+
+  /* Google Maps erst nach Klick laden */
+  document.getElementById('loadMap').addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.src='https://www.google.com/maps?q=Lo%27canta,+Am+Markt+2,+58239+Schwerte&z=17&output=embed';
+    f.title='Lo’canta auf Google Maps';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';
+    document.getElementById('map').appendChild(f);document.getElementById('mapConsent').remove();
+  });
+
+  document.getElementById('year').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>

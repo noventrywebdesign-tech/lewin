@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L-Cosmetics Schwerte – Make-up, Lashes & Permanent Make-up | Lisa Rautenberg</title>
+<meta name="description" content="L-Cosmetics in Schwerte: Wimpernverlängerung, Permanent Make-up, Keratin Wimpernlifting, Make-up, Browlifting und Microneedling von Lisa Rautenberg. Kostenloses Beratungsgespräch (15 Min.) online buchen.">
+<meta name="theme-color" content="#FBF8F3">
+<meta property="og:title" content="L-Cosmetics – Deine Schönheit. Deine Ausstrahlung. Dein Moment.">
+<meta property="og:description" content="Exklusive Beauty-Behandlungen von Lisa Rautenberg in Schwerte. Jetzt kostenloses Beratungsgespräch buchen.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/l-cosmetics/img/hero-glow-1600.webp">
+<link rel="preload" href="assets/l-cosmetics/fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/l-cosmetics/fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/l-cosmetics/img/hero-glow-1600.webp" imagesrcset="assets/l-cosmetics/img/hero-glow-900.webp 900w, assets/l-cosmetics/img/hero-glow-1600.webp 1600w" imagesizes="(min-width:1080px) 36vw, 92vw">
+<link rel="stylesheet" href="assets/l-cosmetics/lc.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"L-Cosmetics","founder":{"@type":"Person","name":"Lisa Rautenberg"},"telephone":"+4917681222688","email":"info@l-cosmetics.de","url":"https://www.l-cosmetics.de/","address":{"@type":"PostalAddress","streetAddress":"Bahnhofstraße 12","postalCode":"58239","addressLocality":"Schwerte","addressCountry":"DE"},"sameAs":["https://instagram.com/lcosmetics__","https://www.facebook.com/lcosmeticslisa/"]}
+</script>
+<style>
+/* ===== HERO – Magazin-Cover ===== */
+.hero{padding-top:calc(var(--hh) + env(safe-area-inset-top,0px));position:relative;overflow:hidden;background:var(--ivory)}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:24px;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--taupe)}
+.hero-top .r{display:none}
+@media(min-width:760px){.hero-top .r{display:inline}}
+.mast{margin:12px 0 0;font-family:var(--serif);font-weight:300;line-height:.8;white-space:nowrap;text-transform:uppercase;letter-spacing:.01em;color:var(--espresso);font-size:clamp(44px,13vw,210px);position:relative;z-index:1}
+.mast-in{display:inline-block;padding-top:.04em}
+.mast .ch{display:inline-block;opacity:0;transform:translateY(.32em);transition:opacity 1.1s var(--ease),transform 1.4s var(--ease);transition-delay:calc(var(--i)*55ms)}
+.mast .ch.g{color:var(--gold)}
+.loaded .mast .ch{opacity:1;transform:none}
+.hero-stage{position:relative;display:flex;flex-direction:column}
+.hero-figure{position:relative;z-index:2;width:100%;max-width:600px;align-self:center;margin-top:22px}
+.frame{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--champagne);clip-path:inset(100% 0 0 0);transition:clip-path 1.7s var(--ease) .2s}
+.loaded .frame{clip-path:inset(0 0 0 0)}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.18);transition:transform 2.8s var(--ease) .2s}
+.loaded .frame img{transform:scale(1.03)}
+.hero-figure::before{content:"";position:absolute;inset:14px -12px -12px 14px;border:1px solid var(--gold-l);z-index:-1;opacity:0;transition:opacity 1.2s var(--ease) 1.2s}
+.loaded .hero-figure::before{opacity:1}
+.hero-reel{position:absolute;z-index:3;width:36%;right:-6px;bottom:-46px;padding:6px;background:var(--ivory);border-radius:22px;box-shadow:0 30px 60px -24px rgba(42,30,23,.5);opacity:0;transform:translateY(30px);transition:opacity 1.2s var(--ease) 1s,transform 1.4s var(--ease) 1s}
+.loaded .hero-reel{opacity:1;transform:none}
+.hero-reel .reel{border-radius:16px}
+.seal{position:absolute;z-index:3;width:150px;aspect-ratio:1;left:-74px;top:44%;display:none;pointer-events:none}
+.seal svg{width:100%;height:100%;animation:spin 36s linear infinite}
+.seal text{font-family:var(--sans);font-size:9.6px;letter-spacing:.36em;text-transform:uppercase;fill:var(--espresso)}
+.seal b{position:absolute;inset:29%;border-radius:50%;background:var(--ivory);display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-weight:400;font-size:40px;color:var(--gold);box-shadow:0 0 0 1px rgba(176,141,87,.45)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-text{position:relative;z-index:2;padding-top:76px;padding-bottom:72px;min-width:0}
+.hero h1{font-size:clamp(40px,10.6vw,68px);line-height:1.04;margin:0 0 24px;hyphens:manual}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln i{display:block;font-style:normal;transform:translateY(105%);transition:transform 1.3s var(--ease) .35s}
+.hero h1 .ln:nth-child(3) i{transition-delay:.47s}
+.hero h1 .ln:nth-child(4) i{transition-delay:.59s;font-style:italic;color:var(--gold)}
+.loaded .hero h1 .ln i{transform:none}
+.hero-sub{max-width:440px;font-size:15.5px;color:var(--muted);margin:0 0 32px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero .badges{margin-top:30px}
+.no-js .frame{clip-path:none}.no-js .frame img{transform:none}.no-js .mast .ch,.no-js .hero-reel{opacity:1;transform:none}.no-js .hero h1 .ln i{transform:none}
+@media(min-width:1080px){
+  .hero-stage{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:start}
+  .hero-text{grid-column:1/6;grid-row:1;padding-top:clamp(36px,4.4vw,64px);padding-bottom:110px}
+  .hero-figure{grid-column:6/11;grid-row:1;max-width:none;align-self:start;margin-top:calc(var(--mfs,180px) * -.24)}
+  .frame{aspect-ratio:3/4}
+  .hero h1{font-size:clamp(46px,4.3vw,68px)}
+  .hero-btns .btn{padding:0 21px}
+  .hero-reel{width:198px;right:-176px;bottom:84px}
+  .seal{display:block}
+}
+@media(min-width:1080px) and (max-height:820px){.frame{aspect-ratio:4/5}.hero-text{padding-top:32px}}
+@media(min-width:1080px) and (max-width:1340px){.hero-btns{gap:10px}.hero-btns .btn{padding:0 17px;letter-spacing:.15em;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.frame{clip-path:none}.frame img{transform:none}.mast .ch,.hero-reel{opacity:1;transform:none}.hero h1 .ln i{transform:none}}
+
+/* Marquee */
+.marquee{background:var(--espresso);color:var(--champagne);overflow:hidden;padding:22px 0;white-space:nowrap;position:relative;z-index:1}
+.marquee-track{display:inline-flex;animation:mq 46s linear infinite}
+.marquee span{font-family:var(--serif);font-size:clamp(22px,3vw,30px);font-style:italic;font-weight:300;padding:0 28px;display:inline-flex;align-items:center;gap:56px}
+.marquee span::after{content:"";width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ===== PHILOSOPHIE ===== */
+.philo{background:var(--cream)}
+.philo-grid{display:grid;gap:70px;align-items:center}
+.philo-visual{position:relative;padding-bottom:16%;padding-right:10%;min-width:0;max-width:560px}
+.philo-visual .main{aspect-ratio:4/5;overflow:hidden;border-radius:999px 999px 0 0;background:var(--champagne)}
+.philo-visual .main img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.philo-visual .inset{position:absolute;right:0;bottom:0;width:60%;aspect-ratio:3/2;overflow:hidden;border:10px solid var(--cream);background:var(--espresso)}
+.philo-visual .inset img{width:100%;height:100%;object-fit:cover}
+.philo-visual .tag{position:absolute;left:0;bottom:22%;background:var(--ivory);padding:12px 18px;font-size:10px;letter-spacing:.26em;text-transform:uppercase;line-height:1.7;box-shadow:0 16px 40px -20px rgba(42,30,23,.35)}
+.philo-visual .tag b{display:block;font-family:var(--serif);font-size:20px;letter-spacing:0;text-transform:none;font-weight:400;font-style:italic;color:var(--espresso)}
+.philo-copy{min-width:0}
+.philo h2{margin:24px 0 32px;font-size:clamp(44px,5.6vw,84px)}
+.philo p{font-size:16.5px;line-height:1.85;color:#54463C;max-width:520px;margin:0 0 16px}
+.sign{margin:34px 0 40px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.sign .name{font-family:var(--serif);font-style:italic;font-size:34px;line-height:1}
+.sign .role{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--taupe);line-height:1.8;border-left:1px solid var(--beige);padding-left:22px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:54px;padding-top:30px;border-top:1px solid var(--line);max-width:560px}
+.stat b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(34px,4vw,48px);line-height:1;color:var(--espresso)}
+.stat b small{font-size:.5em;color:var(--gold)}
+.stat span{display:block;margin-top:10px;font-size:11.5px;line-height:1.55;color:var(--taupe)}
+@media(min-width:960px){.philo-grid{grid-template-columns:1fr 1fr;gap:110px}}
+
+/* ===== BEHANDLUNGEN ===== */
+.treat-head{display:grid;gap:28px;margin-bottom:clamp(56px,7vw,90px);align-items:end}
+.treat-head p{max-width:400px;color:var(--muted);margin:0}
+@media(min-width:900px){.treat-head{grid-template-columns:1.4fr 1fr}.treat-head p{justify-self:end}}
+.treat-grid{display:grid;gap:56px 28px}
+@media(min-width:640px){.treat-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.treat-grid{grid-template-columns:repeat(3,1fr);gap:30px 36px;align-items:start}.treat-grid .card:nth-child(3n+2){margin-top:90px}}
+.card{min-width:0;display:block}
+.card-img{aspect-ratio:4/5;overflow:hidden;background:var(--champagne);position:relative}
+.card-img img{width:100%;height:100%;object-fit:cover}
+.card-img.clip.in img{transition:transform 1.4s var(--ease)}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-num{position:absolute;top:18px;left:18px;font-family:var(--serif);font-style:italic;font-size:20px;color:var(--ivory);text-shadow:0 1px 18px rgba(0,0,0,.3)}
+.card-body{padding-top:26px;display:grid;gap:12px}
+.card h3{font-size:clamp(30px,3.2vw,38px);font-weight:400;display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.plus{width:30px;height:30px;flex:none;border:1px solid var(--beige);border-radius:50%;display:grid;place-items:center;transition:all .5s var(--ease)}
+.plus svg{width:13px;height:13px}
+.card:hover .plus{background:var(--espresso);border-color:var(--espresso);color:var(--ivory);transform:rotate(45deg)}
+.card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.75}
+.card .meta{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);padding-top:4px}
+
+/* ===== GALERIE ===== */
+.gallery{background:var(--espresso);color:var(--ivory)}
+.gallery .eyebrow{color:var(--beige)}
+.gal-head{display:grid;gap:30px;margin-bottom:clamp(50px,7vw,90px)}
+.gal-head blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.2vw,26px);line-height:1.45;color:var(--champagne);max-width:440px;font-weight:300}
+.gal-head cite{display:block;margin-top:14px;font-family:var(--sans);font-style:normal;font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-l)}
+@media(min-width:900px){.gal-head{grid-template-columns:1.3fr 1fr;align-items:end}.gal-head blockquote{justify-self:end}}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gcol{display:contents}
+.gal figure{margin:0;overflow:hidden;position:relative;background:var(--espresso-2);cursor:zoom-in}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figure.in img{transition:transform 1.6s var(--ease)}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:16px;bottom:14px;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--ivory);opacity:0;transform:translateY(8px);transition:all .6s var(--ease);text-shadow:0 1px 14px rgba(0,0,0,.5)}
+.gal figure:hover figcaption{opacity:1;transform:none}
+.g1{grid-column:span 2;aspect-ratio:4/5}.g4{grid-column:span 2;aspect-ratio:3/2}.g2,.g3,.g5,.g6{aspect-ratio:3/4}
+.g4 img{object-position:50% 55%}
+@media(min-width:900px){
+  .gal{display:flex;gap:24px;align-items:flex-start}
+  .gcol{display:flex;flex-direction:column;gap:24px;min-width:0}
+  .gc1{flex:5}.gc2{flex:4;margin-top:170px}.gc3{flex:3;margin-top:60px}
+  .g1{aspect-ratio:4/5}.g4{aspect-ratio:3/2}.g2{aspect-ratio:3/4}.g6{aspect-ratio:4/5}.g3{aspect-ratio:2/3}.g5{aspect-ratio:3/4}
+  .gal figcaption{left:22px;bottom:20px}
+}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(18,14,11,.95);display:grid;place-items:center;padding:60px 16px;opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility .5s}
+.lb.open{opacity:1;visibility:visible}
+.lb img{max-height:84vh;max-width:min(92vw,1100px);width:auto;object-fit:contain;transform:scale(.97);transition:transform .7s var(--ease)}
+.lb.open img{transform:none}
+.lb-btn{position:absolute;width:50px;height:50px;border:1px solid rgba(251,248,243,.25);border-radius:50%;display:grid;place-items:center;color:var(--ivory);transition:background .3s}
+.lb-btn:hover{background:rgba(251,248,243,.1)}
+.lb-btn svg{width:18px;height:18px}
+.lb-close{top:calc(18px + env(safe-area-inset-top,0px));right:18px}.lb-prev{left:18px;top:50%;margin-top:-25px}.lb-next{right:18px;top:50%;margin-top:-25px}
+@media(max-width:700px){.lb-prev,.lb-next{top:auto;bottom:calc(20px + env(safe-area-inset-bottom,0px));margin:0}.lb-prev{left:calc(50% - 62px)}.lb-next{right:calc(50% - 62px)}}
+
+/* ===== INSTAGRAM ===== */
+.insta{background:var(--cream);overflow:hidden}
+.insta-head{display:grid;gap:26px;margin-bottom:clamp(44px,6vw,72px);align-items:end}
+.insta-handle{display:inline-flex;align-items:center;gap:.22em;font-family:var(--serif);font-weight:300;font-size:clamp(38px,8.4vw,124px);line-height:1;letter-spacing:-.015em;margin-top:22px;transition:color .4s;max-width:100%}
+.insta-handle:hover{color:var(--gold)}
+.insta-handle svg{width:.5em;height:.5em;flex:none;color:var(--gold)}
+.insta-head p{margin:0 0 22px;color:var(--muted);max-width:420px}
+@media(min-width:900px){.insta-head{grid-template-columns:1.5fr 1fr}.insta-head>div:last-child{justify-self:end}}
+.ihl{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--gut) * -1) 44px;padding:4px var(--gut) 8px}
+.ihl::-webkit-scrollbar{display:none}
+.ihl a{flex:none;display:grid;justify-items:center;gap:10px;font-size:11.5px;letter-spacing:.04em;color:var(--muted);width:88px;text-align:center}
+.ihl .ring{width:80px;height:80px;border-radius:50%;padding:2px;background:conic-gradient(from 210deg,var(--gold-l),var(--gold),#EBD9B8,var(--gold-l));display:block;transition:transform .5s var(--ease)}
+.ihl img{width:100%;height:100%;border-radius:50%;border:3px solid var(--cream);object-fit:cover;display:block}
+.ihl a:hover .ring{transform:scale(1.06)}
+@media(min-width:1000px){.ihl{margin-left:0;margin-right:0;padding-left:2px;padding-right:2px;gap:28px}}
+.iwall{display:grid;gap:16px}
+@media(min-width:1000px){.iwall{grid-template-columns:minmax(0,1fr) minmax(0,1.75fr);gap:22px;align-items:stretch}}
+.ifeat{position:relative;display:block;aspect-ratio:1;overflow:hidden;background:var(--espresso-2);border-radius:16px;isolation:isolate}
+.ifeat>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.ifeat:hover>img{transform:scale(1.04)}
+.ifeat::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,14,11,0) 38%,rgba(18,14,11,.82));z-index:1;pointer-events:none}
+.ifeat .reel-ic{z-index:2}
+.ifeat-body{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:clamp(18px,2.4vw,28px);display:grid;gap:10px;color:#fff}
+.ifeat-user{display:flex;align-items:center;gap:10px;font-size:12.5px}
+.ifeat-user img{width:30px;height:30px;border-radius:50%;background:#fff}
+.ifeat-user b{font-weight:600}
+.ifeat-user span{opacity:.75}
+.ifeat-cap{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2.2vw,30px);line-height:1.2}
+.ifeat-tags{font-size:12.5px;opacity:.85}
+.ifeat-tags b{color:var(--gold-l);font-weight:600}
+.ireels{display:grid;grid-auto-flow:column;grid-auto-columns:62%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-right:calc(var(--gut) * -1);padding-right:var(--gut)}
+.ireels::-webkit-scrollbar{display:none}
+.ireels .reel{scroll-snap-align:start}
+@media(min-width:640px){.ireels{grid-auto-columns:38%}}
+@media(min-width:1000px){.ireels{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:18px;overflow:visible;margin-right:0;padding-right:0}.ireels .reel{aspect-ratio:auto}}
+.reel-label small{display:block;margin-top:4px;font-weight:500;letter-spacing:.06em;text-transform:none;opacity:.8;font-size:11px}
+.crop-top{scale:1.26;transform-origin:50% 100%}
+/* Vorher / Nachher */
+.ba-wrap{display:grid;gap:44px;align-items:center;margin-bottom:clamp(80px,10vw,130px);padding-bottom:clamp(60px,8vw,100px);border-bottom:1px solid rgba(233,221,203,.12)}
+@media(min-width:900px){.ba-wrap{grid-template-columns:1fr minmax(0,520px);gap:90px}}
+.ba-copy h3{font-size:clamp(42px,5.4vw,78px);color:var(--ivory);margin:22px 0 22px}
+.ba-copy p{color:#CDBFAF;max-width:420px;margin:0 0 26px;line-height:1.8}
+.ba-copy small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-l)}
+.ba{position:relative;aspect-ratio:4/5;overflow:hidden;--pos:50%;user-select:none;-webkit-user-select:none;background:var(--espresso-2);width:100%}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba-before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--pos);width:1px;background:var(--ivory);pointer-events:none;z-index:1}
+.ba-knob{position:absolute;top:50%;left:var(--pos);width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:var(--ivory);color:var(--espresso);display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.5);pointer-events:none;z-index:2}
+.ba-knob svg{width:22px;height:22px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;z-index:3;touch-action:pan-y}
+.ba input:focus-visible~.ba-knob{outline:2px solid var(--gold);outline-offset:4px}
+.ba-lab{position:absolute;bottom:18px;z-index:2;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#fff;background:rgba(18,14,11,.42);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:8px 12px;pointer-events:none}
+.ba-lab.l{left:18px}.ba-lab.r{right:18px}
+.insta-foot{display:flex;flex-wrap:wrap;gap:18px 30px;align-items:center;justify-content:space-between;margin-top:50px;padding-top:26px;border-top:1px solid var(--line);font-size:13px;color:var(--taupe)}
+
+/* ===== TERMIN ===== */
+.contact{background:var(--ivory)}
+.contact-grid{display:grid;gap:60px;align-items:start}
+.contact h2{font-size:clamp(58px,11vw,150px);margin:22px 0 28px}
+.contact .lead{font-size:17px;line-height:1.8;color:#54463C;max-width:480px;margin:0 0 40px}
+.contact-btns{display:grid;gap:12px;max-width:480px}
+.contact-btns .btn{width:100%;justify-content:space-between;padding:0 26px}
+.contact-btns .btn span{display:flex;align-items:center;gap:14px}
+.details{display:grid;margin-top:52px;border-top:1px solid var(--line);max-width:560px}
+.details a,.details div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid var(--line);font-size:15px;align-items:baseline}
+.details small{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--taupe)}
+.details a{transition:color .3s,padding .5s var(--ease)}
+.details a:hover{color:var(--gold);padding-left:8px}
+@media(min-width:1000px){.contact-grid{grid-template-columns:1fr minmax(0,560px);gap:90px}}
+</style>
+</head>
+<body class="no-js">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-l" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-r" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="1"/><path d="m22 6-10 7L2 6"/></g></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.04 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44a9.4 9.4 0 0 1 6.68 2.77 9.38 9.38 0 0 1 2.76 6.68c0 5.2-4.24 9.44-9.44 9.44m8.04-17.48A11.3 11.3 0 0 0 12.04.7C5.77.7.66 5.8.66 12.07c0 2 .52 3.96 1.52 5.69L.57 23.65l6.03-1.58a11.3 11.3 0 0 0 5.43 1.38h.01c6.27 0 11.38-5.1 11.38-11.38 0-3.04-1.18-5.9-3.33-8.05"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".7" fill="currentColor"/></g></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H7v3h2v9h3v-9h2.5l.5-3h-3V6.8c0-.5.4-.8.8-.8H15z" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-reel" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M3 8.5h18M9 3l3 5.5M15 3l3 5.5"/><path d="M10.2 12.2v5l4.3-2.5z" fill="currentColor" stroke="none"/></g></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></g></symbol>
+</svg>
+<script>document.body.classList.remove('no-js')</script>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="L-Cosmetics – zum Seitenanfang">
+      <span class="mono" aria-hidden="true">L</span>
+      <span class="wordmark">L-Cosmetics<small>Make-up &amp; Lashes</small></span>
+    </a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="#behandlungen">Behandlungen</a>
+      <a href="LCosmetics-Lisa.html">Über Lisa</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#instagram">Instagram</a>
+      <a href="#termin">Kontakt</a>
+    </nav>
+    <a href="#beratung" class="btn btn-solid header-cta">Kostenlose Beratung</a>
+    <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Mobile Navigation">
+    <a href="#behandlungen"><span>01</span>Behandlungen</a>
+    <a href="LCosmetics-Lisa.html"><span>02</span>Über Lisa</a>
+    <a href="#galerie"><span>03</span>Galerie</a>
+    <a href="#instagram"><span>04</span>Instagram</a>
+    <a href="#termin"><span>05</span>Kontakt</a>
+  </nav>
+  <div class="mm-foot">
+    <a href="#beratung" class="btn btn-solid">Kostenlose Beratung · 15 Min.</a>
+    <a href="tel:+4917681222688" class="btn">0176 81 222 688</a>
+    <span>Bahnhofstraße 12 · 58239 Schwerte<br>Termine nur nach Vereinbarung</span>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- 1 HERO -->
+<section class="hero" aria-label="Willkommen bei L-Cosmetics" data-fit-scope>
+  <div class="wrap">
+    <div class="hero-top"><span>Make-up · Lashes · Permanent Make-up</span><span class="r">Bahnhofstraße 12 · Schwerte</span></div>
+    <p class="mast" data-fit data-fit-max="230" aria-hidden="true"><span class="mast-in"><span class="ch" style="--i:0">L</span><span class="ch g" style="--i:1">—</span><span class="ch" style="--i:2">C</span><span class="ch" style="--i:3">o</span><span class="ch" style="--i:4">s</span><span class="ch" style="--i:5">m</span><span class="ch" style="--i:6">e</span><span class="ch" style="--i:7">t</span><span class="ch" style="--i:8">i</span><span class="ch" style="--i:9">c</span><span class="ch" style="--i:10">s</span></span></p>
+
+    <div class="hero-stage">
+      <div class="hero-figure">
+        <div class="frame" id="heroFrame">
+          <img src="assets/l-cosmetics/img/hero-glow-1600.webp" srcset="assets/l-cosmetics/img/hero-glow-900.webp 900w, assets/l-cosmetics/img/hero-glow-1600.webp 1600w" sizes="(min-width:1080px) 36vw, 92vw" width="1600" height="2400" alt="Beauty-Porträt mit strahlendem Teint, definierten Augenbrauen und natürlichen Wimpern" fetchpriority="high">
+        </div>
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text><textPath href="#circ">Make-up · Lashes · Permanent Make-up · Brows ·</textPath></text></svg>
+          <b>L</b>
+        </div>
+        <a class="hero-reel" href="https://www.instagram.com/lcosmetics__/reel/DMimFXmiCv6/" target="_blank" rel="noopener" aria-label="Reel auf Instagram ansehen: Aqua Facial in Action">
+          <span class="reel">
+            <video class="crop-top" muted loop playsinline preload="none" poster="assets/l-cosmetics/insta/aquaaction-poster.webp" data-src="assets/l-cosmetics/insta/aquaaction.mp4" aria-hidden="true"></video>
+            <span class="reel-ic"><svg><use href="#i-reel"/></svg></span>
+            <span class="reel-label">Aqua Facial<small>@lcosmetics__</small></span>
+          </span>
+        </a>
+      </div>
+
+      <div class="hero-text">
+        <h1><span class="sr-only">L-Cosmetics Schwerte – </span><span class="ln"><i>Deine Schönheit.</i></span><span class="ln"><i>Deine Ausstrahlung.</i></span><span class="ln"><i>Dein Moment.</i></span></h1>
+        <p class="hero-sub rv d2">Exklusive Beauty-Behandlungen, präzise Handwerkskunst und individuelle Schönheitspflege.</p>
+        <div class="hero-btns rv d3">
+          <a href="#behandlungen" class="btn">Behandlungen entdecken</a>
+          <a href="#termin" class="btn btn-solid">Termin anfragen <svg class="arr"><use href="#i-arr"/></svg></a>
+        </div>
+        <div class="badges rv d4">
+          <a class="badge" href="#beratung"><span class="dot"></span><span><b>Kostenloses Beratungsgespräch</b> · 15 Min.</span></a>
+          <a class="badge" href="https://www.google.com/maps/search/?api=1&amp;query=L+Cosmetics+Bahnhofstra%C3%9Fe+12+58239+Schwerte" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span><span><b>4,8</b> · 90 Google-Bewertungen</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Wimpernverlängerung</span><span>Permanent Make-up</span><span>Keratin Wimpernlifting</span><span>Make-up</span><span>Browlifting</span><span>Microneedling</span>
+      <span>Wimpernverlängerung</span><span>Permanent Make-up</span><span>Keratin Wimpernlifting</span><span>Make-up</span><span>Browlifting</span><span>Microneedling</span>
+    </div>
+  </div>
+</section>
+
+<!-- 2 PHILOSOPHIE -->
+<section class="philo sec" id="philosophie">
+  <div class="wrap philo-grid">
+    <div class="philo-visual">
+      <div class="main clip"><img src="assets/l-cosmetics/real/lisa-portrait.webp" width="1000" height="1240" loading="lazy" alt="Lisa Rautenberg, Inhaberin von L-Cosmetics, im Studio"></div>
+      <div class="inset clip d2"><img src="assets/l-cosmetics/real/visitenkarte-detail.webp" width="1200" height="680" loading="lazy" alt="Visitenkarte von L-Cosmetics mit goldenem L-Monogramm"></div>
+      <span class="tag rv d3"><b>Lisa Rautenberg</b>Inhaberin · L-Cosmetics</span>
+    </div>
+    <div class="philo-copy">
+      <span class="eyebrow rv">Die Philosophie</span>
+      <h2 class="rv d1">Schönheit liegt<br>im <em>Detail.</em></h2>
+      <p class="rv d2">Ich bin Lisa Rautenberg – Make-up Artist, Wimpernstylistin und Permanent-Make-up-Artistin aus Leidenschaft.</p>
+      <p class="rv d2">Mit Farben und Formen setze ich bewusst Akzente, die deine natürliche Schönheit unterstreichen, nicht überdecken.</p>
+      <p class="rv d3">Jede Behandlung beginnt mit einem persönlichen Gespräch, denn deine Wünsche bestimmen das Ergebnis.</p>
+      <div class="sign rv d3">
+        <span class="name">Lisa Rautenberg</span>
+        <span class="role">Inhaberin<br>L-Cosmetics</span>
+      </div>
+      <a href="LCosmetics-Lisa.html" class="link-arrow rv d3">Lisa kennenlernen <svg><use href="#i-arr"/></svg></a>
+      <div class="stats rv d4">
+        <div class="stat"><b>4,8<small>★</small></b><span>Google-Bewertung<br>aus 90 Rezensionen</span></div>
+        <div class="stat"><b>2021</b><span>eigenes Studio an<br>der Bahnhofstraße</span></div>
+        <div class="stat"><b>15<small> Min.</small></b><span>Beratung am Telefon –<br>kostenlos</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 BEHANDLUNGEN -->
+<section class="sec" id="behandlungen">
+  <div class="wrap">
+    <div class="treat-head">
+      <div>
+        <span class="eyebrow rv">Behandlungen</span>
+        <h2 class="rv d1" style="margin-top:24px">Sechs Wege zu<br><em>deinem</em> Look.</h2>
+      </div>
+      <p class="rv d2">Jede Behandlung wird individuell auf dich abgestimmt: auf deine Augenform, deinen Hauttyp und deinen persönlichen Stil.</p>
+    </div>
+    <div class="treat-grid">
+      <a href="#termin" class="card rv" data-service="Wimpernverlängerung">
+        <div class="card-img clip"><img loading="lazy" alt="Ergebnis aus dem Studio: 3D-Volumen-Wimpernverlängerung" src="assets/l-cosmetics/insta/wimpern-3d-1100.webp" srcset="assets/l-cosmetics/insta/wimpern-3d-720.webp 720w, assets/l-cosmetics/insta/wimpern-3d-1100.webp 1100w" sizes="(min-width:1000px) 30vw, (min-width:640px) 46vw, 92vw" width="1100" height="1375"><span class="card-num">01</span></div>
+        <div class="card-body">
+          <h3>Wimpern&shy;verlängerung <span class="plus"><svg><use href="#i-plus"/></svg></span></h3>
+          <p>Natürlicher Mascara-Look in 1:1-Technik oder traumhaftes Volumen mit der 3D–8D-Technik.</p>
+          <span class="meta">ca. 1–2 Std. · hält 3–4 Wochen</span>
+        </div>
+      </a>
+      <a href="#termin" class="card rv d1" data-service="Permanent Make-up">
+        <div class="card-img clip"><img loading="lazy" alt="Permanent Make-up: präzise Pigmentierung der Augenbrauen" src="assets/l-cosmetics/img/pmu-1100.webp" srcset="assets/l-cosmetics/img/pmu-720.webp 720w, assets/l-cosmetics/img/pmu-1100.webp 1100w" sizes="(min-width:1000px) 30vw, (min-width:640px) 46vw, 92vw" width="1066" height="1333"><span class="card-num">02</span></div>
+        <div class="card-body">
+          <h3>Permanent Make-up <span class="plus"><svg><use href="#i-plus"/></svg></span></h3>
+          <p>Feine Pigmentierung, die Augenbrauen verdichtet, Lippen Kontur verleiht und dir morgens Zeit schenkt.</p>
+          <span class="meta">mit persönlicher Beratung</span>
+        </div>
+      </a>
+      <a href="#termin" class="card rv d2" data-service="Keratin Wimpernlifting">
+        <div class="card-img clip"><img loading="lazy" alt="Geschwungene, geliftete Naturwimpern in Nahaufnahme" src="assets/l-cosmetics/img/lashlift-1100.webp" srcset="assets/l-cosmetics/img/lashlift-720.webp 720w, assets/l-cosmetics/img/lashlift-1100.webp 1100w" sizes="(min-width:1000px) 30vw, (min-width:640px) 46vw, 92vw" width="1100" height="1375"><span class="card-num">03</span></div>
+        <div class="card-body">
+          <h3>Keratin Wimpernlifting <span class="plus"><svg><use href="#i-plus"/></svg></span></h3>
+          <p>Deine eigenen Wimpern – geglättet, angehoben und gestreckt. Für einen Augenaufschlag ganz ohne Mascara.</p>
+          <span class="meta">ca. 1 Std. · hält 5–6 Wochen</span>
+        </div>
+      </a>
+      <a href="#termin" class="card rv" data-service="Make-up">
+        <div class="card-img clip"><img loading="lazy" alt="Make-up Artist trägt Lippenstift bei einer Kundin auf" src="assets/l-cosmetics/img/makeup-1100.webp" srcset="assets/l-cosmetics/img/makeup-720.webp 720w, assets/l-cosmetics/img/makeup-1100.webp 1100w" sizes="(min-width:1000px) 30vw, (min-width:640px) 46vw, 92vw" width="1100" height="1375"><span class="card-num">04</span></div>
+        <div class="card-body">
+          <h3>Make-up <span class="plus"><svg><use href="#i-plus"/></svg></span></h3>
+          <p>Leicht, dezent und trotzdem ausdrucksstark – für besondere Anlässe, den großen Abend oder dein Braut-Make-up.</p>
+          <span class="meta">Anlass · Abend · Braut</span>
+        </div>
+      </a>
+      <a href="#termin" class="card rv d1" data-service="Browlifting">
+        <div class="card-img clip"><img loading="lazy" alt="Kräftige, perfekt gebürstete Augenbraue" src="assets/l-cosmetics/img/brows-1100.webp" srcset="assets/l-cosmetics/img/brows-720.webp 720w, assets/l-cosmetics/img/brows-1100.webp 1100w" sizes="(min-width:1000px) 30vw, (min-width:640px) 46vw, 92vw" width="1100" height="1375"><span class="card-num">05</span></div>
+        <div class="card-body">
+          <h3>Browlifting <span class="plus"><svg><use href="#i-plus"/></svg></span></h3>
+          <p>Brauen, die aussehen wie frisch gestylt – jeden Morgen, ganz ohne Gel und Kämmen.</p>
+          <span class="meta">ca. 30 Min. · hält 5–6 Wochen</span>
+        </div>
+      </a>
+      <a href="#termin" class="card rv d2" data-service="Microneedling">
+        <div class="card-img clip"><img loading="lazy" alt="Strahlende, ebenmäßige Haut mit Serum-Pipette" src="assets/l-cosmetics/img/microneedling-1100.webp" srcset="assets/l-cosmetics/img/microneedling-720.webp 720w, assets/l-cosmetics/img/microneedling-1100.webp 1100w" sizes="(min-width:1000px) 30vw, (min-width:640px) 46vw, 92vw" width="1100" height="1375"><span class="card-num">06</span></div>
+        <div class="card-body">
+          <h3>Microneedling <span class="plus"><svg><use href="#i-plus"/></svg></span></h3>
+          <p>Die sanfte Methode zur Hauterneuerung: feinste Nadeln regen die hauteigene Regeneration an.</p>
+          <span class="meta">ca. 1 Std. · als Kur empfohlen</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 4 GALERIE -->
+<section class="gallery sec" id="galerie">
+  <div class="wrap">
+    <div class="gal-head">
+      <div>
+        <span class="eyebrow rv">Beauty Gallery</span>
+        <h2 class="rv d1" style="margin-top:24px">Die Kunst<br>der <em>Nuance.</em></h2>
+      </div>
+      <blockquote class="rv d2">„Schönheit beginnt in dem Moment, in dem du beschließt, du selbst zu sein.“<cite>Coco Chanel</cite></blockquote>
+    </div>
+    <div class="ba-wrap">
+      <div class="ba-copy">
+        <span class="eyebrow rv">Vorher · Nachher</span>
+        <h3 class="rv d1">Glamour <em>Make-up</em></h3>
+        <p class="rv d2">Von natürlich zu glamourös – so viel Ausstrahlung steckt in einem professionellen Make-up. Zieh den Regler und sieh den Unterschied.</p>
+        <small class="rv d3">Original-Beitrag von @lcosmetics__ auf Instagram</small>
+      </div>
+      <div class="ba rv d1" id="ba">
+        <img src="assets/l-cosmetics/insta/nachher-1200.webp" srcset="assets/l-cosmetics/insta/nachher-800.webp 800w, assets/l-cosmetics/insta/nachher-1200.webp 1200w" sizes="(min-width:900px) 560px, 92vw" loading="lazy" width="1200" height="1500" alt="Nachher: Glamour Make-up">
+        <div class="ba-before"><img src="assets/l-cosmetics/insta/vorher-1200.webp" srcset="assets/l-cosmetics/insta/vorher-800.webp 800w, assets/l-cosmetics/insta/vorher-1200.webp 1200w" sizes="(min-width:900px) 560px, 92vw" loading="lazy" width="1200" height="1500" alt="Vorher: natürlicher Look ohne Make-up"></div>
+        <span class="ba-line" aria-hidden="true"></span>
+        <span class="ba-knob" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+        <span class="ba-lab l" aria-hidden="true">Vorher</span><span class="ba-lab r" aria-hidden="true">Nachher</span>
+        <input type="range" min="0" max="100" value="50" step="1" aria-label="Vorher-Nachher-Vergleich verschieben">
+      </div>
+    </div>
+    <div class="gal" id="gal">
+      <div class="gcol gc1">
+        <figure class="g1 clip"><img loading="lazy" alt="Beauty-Porträt mit Glow-Teint und blauen Augen" src="assets/l-cosmetics/img/gal-bronze-800.webp" srcset="assets/l-cosmetics/img/gal-bronze-800.webp 800w, assets/l-cosmetics/img/gal-bronze-1500.webp 1500w" sizes="(min-width:900px) 40vw, 92vw" data-full="assets/l-cosmetics/img/gal-bronze-1500.webp"><figcaption>Glow</figcaption></figure>
+        <figure class="g4 clip"><img loading="lazy" alt="Wimpern im goldenen Licht" src="assets/l-cosmetics/img/gal-golden-lash-800.webp" srcset="assets/l-cosmetics/img/gal-golden-lash-800.webp 800w, assets/l-cosmetics/img/gal-golden-lash-1500.webp 1500w" sizes="(min-width:900px) 40vw, 92vw" data-full="assets/l-cosmetics/img/gal-golden-lash-1500.webp"><figcaption>Lashes</figcaption></figure>
+      </div>
+      <div class="gcol gc2">
+        <figure class="g2 clip"><img loading="lazy" alt="Natürliches Beauty-Porträt mit Sommersprossen" src="assets/l-cosmetics/img/gal-freckles-800.webp" srcset="assets/l-cosmetics/img/gal-freckles-800.webp 800w, assets/l-cosmetics/img/gal-freckles-1500.webp 1500w" sizes="(min-width:900px) 32vw, 46vw" data-full="assets/l-cosmetics/img/gal-freckles-1500.webp"><figcaption>Natural Beauty</figcaption></figure>
+        <figure class="g6 clip"><img loading="lazy" alt="Glamouröses Make-up mit definierten Brauen" src="assets/l-cosmetics/img/gal-glam-800.webp" srcset="assets/l-cosmetics/img/gal-glam-800.webp 800w, assets/l-cosmetics/img/gal-glam-1500.webp 1500w" sizes="(min-width:900px) 32vw, 46vw" data-full="assets/l-cosmetics/img/gal-glam-1500.webp"><figcaption>Soft Glam</figcaption></figure>
+      </div>
+      <div class="gcol gc3">
+        <figure class="g3 clip"><img loading="lazy" alt="Klassisches Beauty-Porträt vor pfirsichfarbenem Hintergrund" src="assets/l-cosmetics/img/gal-peach-800.webp" srcset="assets/l-cosmetics/img/gal-peach-800.webp 800w, assets/l-cosmetics/img/gal-peach-1500.webp 1500w" sizes="(min-width:900px) 24vw, 46vw" data-full="assets/l-cosmetics/img/gal-peach-1500.webp"><figcaption>Pure</figcaption></figure>
+        <figure class="g5 clip"><img loading="lazy" alt="Strahlende Haut in warmem Licht" src="assets/l-cosmetics/img/gal-glow-dark-800.webp" srcset="assets/l-cosmetics/img/gal-glow-dark-800.webp 800w, assets/l-cosmetics/img/gal-glow-dark-1500.webp 1500w" sizes="(min-width:900px) 24vw, 46vw" data-full="assets/l-cosmetics/img/gal-glow-dark-1500.webp"><figcaption>Radiance</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 INSTAGRAM (echte Inhalte von @lcosmetics__) -->
+<section class="insta sec" id="instagram">
+  <div class="wrap">
+    <div class="insta-head">
+      <div>
+        <span class="eyebrow rv">Instagram</span><br>
+        <a class="insta-handle rv d1" href="https://instagram.com/lcosmetics__" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>@lcosmetics__</a>
+      </div>
+      <div class="rv d2">
+        <p>Ergebnisse, Behind the Scenes und Beauty-Momente aus dem Studio – folge L-Cosmetics auf Instagram.</p>
+        <a href="https://instagram.com/lcosmetics__" target="_blank" rel="noopener" class="btn">Auf Instagram folgen <svg class="arr"><use href="#i-ext"/></svg></a>
+      </div>
+    </div>
+
+    <nav class="ihl rv" aria-label="Instagram-Highlights">
+      <a href="https://instagram.com/lcosmetics__" target="_blank" rel="noopener"><span class="ring"><img src="assets/l-cosmetics/insta/hl-facials.webp" width="150" height="150" loading="lazy" alt=""></span>Facials</a>
+      <a href="https://instagram.com/lcosmetics__" target="_blank" rel="noopener"><span class="ring"><img src="assets/l-cosmetics/insta/hl-lashes.webp" width="150" height="150" loading="lazy" alt=""></span>Lashes</a>
+      <a href="https://instagram.com/lcosmetics__" target="_blank" rel="noopener"><span class="ring"><img src="assets/l-cosmetics/insta/hl-pmu.webp" width="150" height="150" loading="lazy" alt=""></span>PMU</a>
+      <a href="https://instagram.com/lcosmetics__" target="_blank" rel="noopener"><span class="ring"><img src="assets/l-cosmetics/insta/hl-bridal.webp" width="150" height="150" loading="lazy" alt=""></span>Bridal Makeup</a>
+      <a href="https://instagram.com/lcosmetics__" target="_blank" rel="noopener"><span class="ring"><img src="assets/l-cosmetics/insta/hl-daily.webp" width="150" height="150" loading="lazy" alt=""></span>Daily</a>
+      <a href="https://instagram.com/lcosmetics__" target="_blank" rel="noopener"><span class="ring"><img src="assets/l-cosmetics/insta/hl-events.webp" width="150" height="150" loading="lazy" alt=""></span>Events</a>
+    </nav>
+
+    <div class="iwall">
+      <a class="ifeat rv" href="https://www.instagram.com/lcosmetics__/p/DUMRJBnjAow/" target="_blank" rel="noopener" aria-label="Beitrag auf Instagram ansehen: Roman Weidenfeller bei L-Cosmetics">
+        <img src="assets/l-cosmetics/insta/post-roman-1200.webp" srcset="assets/l-cosmetics/insta/post-roman-800.webp 800w, assets/l-cosmetics/insta/post-roman-1200.webp 1200w" sizes="(min-width:1000px) 440px, 92vw" loading="lazy" width="1200" height="1200" alt="Roman Weidenfeller nach seiner Aqua-Facial-Behandlung bei L-Cosmetics">
+        <span class="reel-ic"><svg><use href="#i-ig"/></svg></span>
+        <span class="ifeat-body">
+          <span class="ifeat-user"><img src="assets/l-cosmetics/insta/avatar.webp" width="150" height="150" alt=""><b>lcosmetics__</b><span>· 31. Januar 2026</span></span>
+          <span class="ifeat-cap">„Schön, wenn Vertrauen und Qualität zusammenkommen ✨“</span>
+          <span class="ifeat-tags">mit <b>@romanweidenfeller</b> · Aqua Facial Deluxe</span>
+        </span>
+      </a>
+      <div class="ireels">
+        <a class="reel rv d1" href="https://www.instagram.com/lcosmetics__/reel/DOv-as7DBGR/" target="_blank" rel="noopener" aria-label="Reel auf Instagram ansehen: Brautzauber">
+          <video muted loop playsinline preload="none" poster="assets/l-cosmetics/insta/bridal-poster.webp" data-src="assets/l-cosmetics/insta/bridal.mp4" aria-hidden="true"></video>
+          <span class="reel-ic"><svg><use href="#i-reel"/></svg></span><span class="reel-label">Bridal Glam</span><span class="reel-hover">Auf Instagram ansehen ↗</span>
+        </a>
+        <a class="reel rv d2" href="https://www.instagram.com/lcosmetics__/reel/DNEW5UtiJ-m/" target="_blank" rel="noopener" aria-label="Reel auf Instagram ansehen: Me-Time im Studio">
+          <video muted loop playsinline preload="none" poster="assets/l-cosmetics/insta/metime-poster.webp" data-src="assets/l-cosmetics/insta/metime.mp4" aria-hidden="true"></video>
+          <span class="reel-ic"><svg><use href="#i-reel"/></svg></span><span class="reel-label">Me-Time</span><span class="reel-hover">Auf Instagram ansehen ↗</span>
+        </a>
+        <a class="reel rv d3" href="https://www.instagram.com/lcosmetics__/reel/DMqe0AxCLFC/" target="_blank" rel="noopener" aria-label="Reel auf Instagram ansehen: Glow-Montag mit Aqua Facial">
+          <video muted loop playsinline preload="none" poster="assets/l-cosmetics/insta/aquamonday-poster.webp" data-src="assets/l-cosmetics/insta/aquamonday.mp4" aria-hidden="true"></video>
+          <span class="reel-ic"><svg><use href="#i-reel"/></svg></span><span class="reel-label">Glow Monday</span><span class="reel-hover">Auf Instagram ansehen ↗</span>
+        </a>
+      </div>
+    </div>
+    <div class="insta-foot rv">
+      <span>Neue Looks, Behind the Scenes und freie Termine – zuerst auf Instagram.</span>
+      <a href="https://instagram.com/lcosmetics__" target="_blank" rel="noopener" class="link-arrow">Profil öffnen <svg><use href="#i-ext"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 6 TERMIN + KOSTENLOSE BERATUNG (Calendly) -->
+<section class="contact sec" id="termin" data-hide-mbar>
+  <div class="wrap contact-grid">
+    <div style="min-width:0">
+      <span class="eyebrow rv">Terminvereinbarung</span>
+      <h2 class="rv d1">Zeit für <em>dich.</em></h2>
+      <p class="lead rv d2">Du möchtest mehr über unsere Behandlungen erfahren oder einen persönlichen Termin vereinbaren? Wir freuen uns auf deine Anfrage.</p>
+      <div class="contact-btns rv d2">
+        <a class="btn btn-solid" id="waBtn" href="https://wa.me/4917681222688?text=Hallo%20Lisa%2C%20ich%20m%C3%B6chte%20gerne%20einen%20Termin%20anfragen." target="_blank" rel="noopener"><span><svg><use href="#i-wa"/></svg>WhatsApp</span><svg class="arr"><use href="#i-arr"/></svg></a>
+        <a class="btn" href="tel:+4917681222688"><span><svg><use href="#i-tel"/></svg>Jetzt anrufen</span><svg class="arr"><use href="#i-arr"/></svg></a>
+        <a class="btn" id="mailBtn" href="mailto:info@l-cosmetics.de?subject=Terminanfrage"><span><svg><use href="#i-mail"/></svg>E-Mail schreiben</span><svg class="arr"><use href="#i-arr"/></svg></a>
+      </div>
+      <div class="details rv d3">
+        <a href="tel:+4917681222688"><small>Telefon</small><span>0176 81 222 688</span></a>
+        <a href="mailto:info@l-cosmetics.de"><small>E-Mail</small><span>info@l-cosmetics.de</span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=L+Cosmetics+Bahnhofstra%C3%9Fe+12+58239+Schwerte" target="_blank" rel="noopener"><small>Studio</small><span>Bahnhofstraße 12, 58239 Schwerte</span></a>
+        <div><small>Erreichbar</small><span>Telefonisch Mo – Sa, 9 – 20 Uhr<br>Termine nur nach Vereinbarung</span></div>
+      </div>
+    </div>
+
+    <aside class="booking rv d2" id="beratung" aria-label="Kostenloses Beratungsgespräch buchen" data-cal-url="https://calendly.com/beratung2020/15min?hide_gdpr_banner=1&amp;background_color=fbf8f3&amp;text_color=2a1e17&amp;primary_color=b08d57">
+      <div class="booking-media">
+        <img src="assets/l-cosmetics/insta/studio-wide-1400.webp" srcset="assets/l-cosmetics/insta/studio-wide-900.webp 900w, assets/l-cosmetics/insta/studio-wide-1400.webp 1400w" sizes="(min-width:1000px) 560px, 92vw" loading="lazy" width="1400" height="875" alt="Empfang im Studio von L-Cosmetics mit Blumen und warmem Licht">
+        <span class="booking-chip"><span class="dot"></span>Kostenlos · 15 Minuten</span>
+      </div>
+      <div class="booking-body">
+        <span class="eyebrow">Online-Terminbuchung</span>
+        <h3>Kostenloses Beratungs&shy;gespräch</h3>
+        <p>Wähle bequem Tag und Uhrzeit – Lisa ruft dich zum Wunschtermin an und berät dich persönlich zu deiner Behandlung.</p>
+        <ol class="steps">
+          <li>Wunschtermin im Kalender wählen</li>
+          <li>Lisa ruft dich zur gewählten Zeit an</li>
+          <li>Gemeinsam deine Behandlung planen</li>
+        </ol>
+        <div class="booking-actions">
+          <button class="btn btn-gold" type="button" data-cal-load><span style="display:flex;align-items:center;gap:12px"><svg><use href="#i-cal"/></svg>Kalender öffnen</span><svg class="arr"><use href="#i-arr"/></svg></button>
+        </div>
+        <p class="booking-note">Der Kalender wird erst nach Klick von Calendly geladen. Dabei werden Daten an Calendly übertragen – mehr in der <button type="button" data-modal="datenschutz">Datenschutzerklärung</button>. Alternativ <a href="https://calendly.com/beratung2020/15min" target="_blank" rel="noopener">direkt bei Calendly buchen</a>.</p>
+      </div>
+      <div class="booking-cal">
+        <div class="booking-cal-bar"><span>Kostenloses Beratungsgespräch · 15 Min.</span><a href="https://calendly.com/beratung2020/15min" target="_blank" rel="noopener">In neuem Tab öffnen</a></div>
+        <div class="cal-loading">Kalender wird geladen …</div>
+        <div class="cal-frame"></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <p class="big" aria-hidden="true">L<em>—</em>Cosmetics</p>
+    <div class="f-grid">
+      <div>
+        <h4>L-Cosmetics</h4>
+        <p>Inh. Lisa Rautenberg<br>Professional Make-up Artist,<br>Lashes &amp; Permanent Make-up</p>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <p>Bahnhofstraße 12<br>58239 Schwerte<br>Termine nach Vereinbarung</p>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <a href="tel:+4917681222688">0176 81 222 688</a>
+        <a href="mailto:info@l-cosmetics.de">info@l-cosmetics.de</a>
+        <a href="#beratung">Kostenlose Beratung</a>
+      </div>
+      <div>
+        <h4>Entdecken</h4>
+        <a href="#behandlungen">Behandlungen</a>
+        <a href="LCosmetics-Lisa.html">Über Lisa</a>
+        <a href="#galerie">Galerie</a>
+      </div>
+      <div>
+        <h4>Folgen</h4>
+        <div class="social">
+          <a href="https://instagram.com/lcosmetics__" target="_blank" rel="noopener" aria-label="Instagram @lcosmetics__"><svg><use href="#i-ig"/></svg></a>
+          <a href="https://www.facebook.com/lcosmeticslisa/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+        </div>
+        <a href="https://instagram.com/lcosmetics__" target="_blank" rel="noopener" style="margin-top:8px">@lcosmetics__</a>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="yr">2026</span> L-Cosmetics · Lisa Rautenberg</span>
+      <nav aria-label="Rechtliches"><button data-modal="impressum">Impressum</button><button data-modal="datenschutz">Datenschutz</button></nav>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a href="tel:+4917681222688"><svg><use href="#i-tel"/></svg>Anrufen</a>
+  <a href="https://wa.me/4917681222688?text=Hallo%20Lisa%2C%20ich%20m%C3%B6chte%20gerne%20einen%20Termin%20anfragen." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+  <a href="#beratung"><svg><use href="#i-cal"/></svg>Beratung</a>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Bildansicht" aria-hidden="true">
+  <img id="lbImg" alt="">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Schließen"><svg><use href="#i-x"/></svg></button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Vorheriges Bild"><svg><use href="#i-l"/></svg></button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Nächstes Bild"><svg><use href="#i-r"/></svg></button>
+</div>
+
+<div class="modal" id="m-impressum" role="dialog" aria-modal="true" aria-labelledby="impT">
+  <div class="modal-box">
+    <button class="modal-x" data-close aria-label="Schließen"><svg><use href="#i-x"/></svg></button>
+    <h3 id="impT">Impressum</h3>
+    <h4>Angaben gemäß § 5 DDG</h4>
+    <p>L-Cosmetics<br>Inhaberin: Lisa Rautenberg<br>Professional Make-up Artist<br>Bahnhofstr. 12<br>58239 Schwerte</p>
+    <h4>Kontakt</h4>
+    <p>Telefon: 0176 81 222 688<br>E-Mail: info@l-cosmetics.de</p>
+    <h4>Hinweis</h4>
+    <p>Dieser Entwurf ist eine Design-Vorschau. Das vollständige Impressum wird vor Veröffentlichung mit der Inhaberin abgestimmt.</p>
+  </div>
+</div>
+<div class="modal" id="m-datenschutz" role="dialog" aria-modal="true" aria-labelledby="dsT">
+  <div class="modal-box">
+    <button class="modal-x" data-close aria-label="Schließen"><svg><use href="#i-x"/></svg></button>
+    <h3 id="dsT">Datenschutz</h3>
+    <h4>Verantwortliche</h4>
+    <p>Lisa Rautenberg, L-Cosmetics, Bahnhofstr. 12, 58239 Schwerte, info@l-cosmetics.de</p>
+    <h4>Hosting &amp; Inhalte</h4>
+    <p>Schriften, Bilder und Videos werden direkt von dieser Website geladen – ohne Einbindung externer Dienste beim Seitenaufruf.</p>
+    <h4>Online-Terminbuchung (Calendly)</h4>
+    <p>Der Buchungskalender für das kostenlose Beratungsgespräch wird erst geladen, wenn du ihn aktiv öffnest. Anbieter ist Calendly LLC (USA). Dabei werden u. a. deine IP-Adresse sowie die von dir eingegebenen Daten (Name, E-Mail, Telefonnummer) an Calendly übertragen, um den Termin zu vereinbaren (Art. 6 Abs. 1 lit. a und b DSGVO).</p>
+    <h4>Kontaktaufnahme</h4>
+    <p>Wenn du uns per Telefon, E-Mail oder WhatsApp kontaktierst, verarbeiten wir deine Angaben ausschließlich zur Bearbeitung deiner Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Bei Nutzung von WhatsApp gelten zusätzlich die Datenschutzbestimmungen der WhatsApp Ireland Ltd.</p>
+    <h4>Hinweis</h4>
+    <p>Dieser Entwurf ist eine Design-Vorschau. Die vollständige Datenschutzerklärung wird vor Veröffentlichung ergänzt.</p>
+  </div>
+</div>
+
+<script src="assets/l-cosmetics/lc.js"></script>
+<script>
+(function(){
+  var d=document, b=d.body;
+  /* Hero: dezente Parallaxe */
+  var fig=d.querySelector('.hero-figure'), reel=d.querySelector('.hero-reel'), mast=d.querySelector('.mast');
+  if(!window.LC.reduce && fig){
+    var tick=false;
+    window.addEventListener('scroll',function(){
+      if(tick) return; tick=true;
+      requestAnimationFrame(function(){
+        var y=Math.min(window.scrollY,1100);
+        fig.style.translate='0 '+(y*.06)+'px';
+        if(reel) reel.style.translate='0 '+(y*-.08)+'px';
+        if(mast) mast.style.translate='0 '+(y*.14)+'px';
+        tick=false;
+      });
+    },{passive:true});
+  }
+  /* Vorher / Nachher */
+  var ba=d.getElementById('ba');
+  if(ba){
+    var rg=ba.querySelector('input');
+    var setPos=function(v){ba.style.setProperty('--pos',v+'%')};
+    rg.addEventListener('input',function(){setPos(rg.value)});
+    if(!window.LC.reduce && 'IntersectionObserver' in window){
+      var touched=false; rg.addEventListener('pointerdown',function(){touched=true});
+      var bo=new IntersectionObserver(function(es){
+        if(!es[0].isIntersecting) return; bo.disconnect();
+        var t0=null;
+        (function step(ts){
+          if(touched) return;
+          if(!t0) t0=ts; var p=(ts-t0)/2200;
+          if(p>=1){setPos(50);rg.value=50;return}
+          var v=50+Math.sin(p*Math.PI*2)*20*(1-p*.3); setPos(v); rg.value=Math.round(v);
+          requestAnimationFrame(step);
+        })(performance.now());
+      },{threshold:.55});
+      bo.observe(ba);
+    }
+  }
+  /* Lightbox */
+  var figs=[].slice.call(d.querySelectorAll('#gal figure')), lb=d.getElementById('lb'), lbImg=d.getElementById('lbImg'), idx=0, last;
+  function show(i){idx=(i+figs.length)%figs.length;var im=figs[idx].querySelector('img');lbImg.src=im.getAttribute('data-full')||im.src;lbImg.alt=im.alt}
+  function openLb(i){last=d.activeElement;show(i);lb.classList.add('open');lb.setAttribute('aria-hidden','false');b.style.overflow='hidden';d.getElementById('lbClose').focus()}
+  function closeLb(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');b.style.overflow='';if(last)last.focus()}
+  figs.forEach(function(f,i){f.tabIndex=0;f.setAttribute('role','button');f.setAttribute('aria-label','Bild vergrößern: '+f.querySelector('img').alt);f.addEventListener('click',function(){openLb(i)});f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(i)}})});
+  d.getElementById('lbClose').onclick=closeLb;
+  d.getElementById('lbPrev').onclick=function(){show(idx-1)};
+  d.getElementById('lbNext').onclick=function(){show(idx+1)};
+  lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+  var sx=0;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(idx+(dx<0?1:-1))});
+  d.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key==='Escape') closeLb(); if(e.key==='ArrowRight') show(idx+1); if(e.key==='ArrowLeft') show(idx-1);
+  });
+})();
+</script>
+</body>
+</html>

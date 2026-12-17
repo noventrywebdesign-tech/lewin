@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hair Andreas — Friseursalon in Menden | Damen, Herren &amp; Kinder</title>
+<meta name="description" content="Hair Andreas in Menden: Haarschnitt, Farbe und Styling für Damen, Herren und Kinder. Persönlich, entspannt, mit echtem Können. Jetzt Termin online buchen.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.hair-andreas.de/">
+
+<meta property="og:type" content="business.business">
+<meta property="og:title" content="Hair Andreas — Friseursalon in Menden">
+<meta property="og:description" content="Kein Stress – aber verdammt gute Haare. Haarschnitt, Farbe und Styling für Damen, Herren und Kinder in Menden.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1746723375184-5f537d2e6f31?w=1200&q=80&auto=format&fit=crop">
+<meta property="og:url" content="https://www.hair-andreas.de/">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+  :root{
+    --ink:#1b1a17;
+    --ink-soft:#524e47;
+    --ink-faint:#8a8478;
+    --paper:#ffffff;
+    --paper-warm:#faf7f2;
+    --paper-deep:#f2ede4;
+    --line:#e7e0d3;
+    --gold:#a6813f;
+    --gold-deep:#8a6a30;
+    --gold-soft:#cdb489;
+    --gold-wash:rgba(166,129,63,.08);
+    --gold-wash-strong:rgba(166,129,63,.14);
+    --shadow-sm:0 2px 10px rgba(27,26,23,.06);
+    --shadow-md:0 14px 40px rgba(27,26,23,.10);
+    --shadow-lg:0 30px 80px rgba(27,26,23,.16);
+    --radius:20px;
+    --font-display:Georgia,'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,serif;
+    --font-sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--font-sans);
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  ul{list-style:none}
+  button{font:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  }
+
+  .wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--gold-deep);margin-bottom:14px;
+  }
+  .eyebrow::before{content:'';width:22px;height:1px;background:var(--gold)}
+  h1,h2,h3,h4{font-family:var(--font-display);font-weight:400;letter-spacing:-.01em;color:var(--ink)}
+  h2{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.12}
+  h3{font-size:1.3rem;line-height:1.3}
+  .section{padding:76px 0}
+  @media(min-width:768px){.section{padding:108px 0}}
+  .section-head{max-width:640px;margin-bottom:44px}
+  .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .lede{color:var(--ink-soft);font-size:1.05rem;line-height:1.7}
+  .bg-warm{background:var(--paper-warm)}
+  .bg-deep{background:var(--paper-deep)}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    font-size:.86rem;font-weight:600;letter-spacing:.02em;
+    padding:15px 30px;border-radius:999px;text-decoration:none;border:1px solid transparent;
+    transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s ease,background .25s ease,color .25s ease,border-color .25s ease;
+    white-space:nowrap;
+  }
+  .btn-gold{background:var(--ink);color:#fff;box-shadow:var(--shadow-sm)}
+  .btn-gold:hover{background:var(--gold-deep);transform:translateY(-2px);box-shadow:var(--shadow-md)}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--ink);transform:translateY(-2px)}
+  .btn-ghost-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+  .btn-ghost-light:hover{border-color:#fff;background:rgba(255,255,255,.08);transform:translateY(-2px)}
+  .btn-sm{padding:11px 22px;font-size:.78rem}
+
+  .fade-up{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+  .fade-up.visible{opacity:1;transform:translateY(0)}
+  .fade-up.d1{transition-delay:.08s}
+  .fade-up.d2{transition-delay:.16s}
+  .fade-up.d3{transition-delay:.24s}
+  .fade-up.d4{transition-delay:.32s}
+  @media(prefers-reduced-motion:reduce){.fade-up{opacity:1;transform:none}}
+
+  /* ---------- NAV ---------- */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:200;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid transparent;
+    transition:border-color .3s ease,box-shadow .3s ease,padding .3s ease;
+    padding:18px 0;
+  }
+  header.scrolled{border-color:var(--line);box-shadow:0 4px 24px rgba(27,26,23,.05);padding:12px 0}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+  .brand{display:flex;align-items:baseline;gap:8px;text-decoration:none;font-family:var(--font-display);font-size:1.28rem;letter-spacing:.01em;color:var(--ink)}
+  .brand em{font-style:normal;color:var(--gold)}
+  .nav-links{display:none;align-items:center;gap:34px}
+  .nav-links a{font-size:.82rem;font-weight:500;letter-spacing:.03em;text-decoration:none;color:var(--ink-soft);transition:color .2s ease;position:relative}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-cta-row{display:flex;align-items:center;gap:14px}
+  .nav-phone{display:none;font-size:.82rem;font-weight:600;text-decoration:none;color:var(--ink)}
+  .hamburger{display:flex;flex-direction:column;gap:5px;background:none;border:none;padding:6px;z-index:210}
+  .hamburger span{display:block;width:22px;height:1.5px;background:var(--ink);transition:transform .25s ease,opacity .25s ease}
+  .hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+  .hamburger.open span:nth-child(2){opacity:0}
+  .hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+  @media(min-width:960px){
+    .nav-links{display:flex}
+    .nav-phone{display:inline}
+    .hamburger{display:none}
+  }
+  .mobile-menu{
+    position:fixed;inset:0;background:var(--paper);z-index:190;
+    display:flex;flex-direction:column;justify-content:center;gap:26px;padding:32px;
+    transform:translateY(-100%);transition:transform .4s cubic-bezier(.2,.8,.2,1);
+  }
+  .mobile-menu.open{transform:translateY(0)}
+  .mobile-menu a{font-family:var(--font-display);font-size:1.7rem;text-decoration:none;color:var(--ink)}
+  .mobile-menu a.mm-cta{margin-top:12px;font-family:var(--font-sans);font-size:.9rem;color:#fff}
+  @media(min-width:960px){.mobile-menu{display:none}}
+
+  /* ---------- HERO ---------- */
+  .hero{padding:130px 0 70px}
+  @media(min-width:768px){.hero{padding:168px 0 100px}}
+  .hero-grid{display:grid;gap:44px;align-items:center}
+  @media(min-width:960px){.hero-grid{grid-template-columns:1.05fr .95fr;gap:60px}}
+  .hero-sub{font-style:italic;color:var(--ink-soft);font-size:1.05rem;max-width:480px;margin:20px 0 32px;line-height:1.7}
+  h1.hero-h1{font-size:clamp(2.6rem,6.4vw,4.4rem);line-height:1.04}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{
+    display:inline-flex;align-items:center;gap:7px;font-size:.76rem;font-weight:500;
+    padding:8px 14px;border-radius:999px;background:var(--gold-wash);color:var(--gold-deep);
+    border:1px solid var(--gold-wash-strong);
+  }
+  .chip svg{width:13px;height:13px}
+  .hero-media{position:relative}
+  .hero-media .frame{
+    border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);
+    aspect-ratio:4/5;
+  }
+  .hero-media .frame img{width:100%;height:100%;object-fit:cover}
+  .float-card{
+    position:absolute;left:-18px;bottom:-22px;background:#fff;border-radius:16px;
+    box-shadow:var(--shadow-md);padding:18px 22px;display:flex;align-items:center;gap:14px;
+    max-width:250px;
+  }
+  @media(min-width:600px){.float-card{left:-30px;bottom:-26px}}
+  .float-card .num{font-family:var(--font-display);font-size:1.7rem;color:var(--gold-deep);line-height:1}
+  .float-card .lbl{font-size:.74rem;color:var(--ink-faint);letter-spacing:.02em;line-height:1.4}
+
+  /* ---------- ABOUT ---------- */
+  .about-grid{display:grid;gap:40px}
+  @media(min-width:900px){.about-grid{grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}}
+  .about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-md);aspect-ratio:5/4}
+  .about-media img{width:100%;height:100%;object-fit:cover}
+  .about-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+  .fact{border-top:1px solid var(--line);padding-top:12px}
+  .fact .n{font-family:var(--font-display);font-size:1.5rem;color:var(--gold-deep)}
+  .fact .t{font-size:.76rem;color:var(--ink-faint);margin-top:2px}
+
+  /* ---------- SERVICES ---------- */
+  .svc-grid{display:grid;gap:20px;grid-template-columns:1fr}
+  @media(min-width:640px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1000px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+  .svc-card{
+    background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 26px;
+    transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s ease,border-color .3s ease;
+  }
+  .svc-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:transparent}
+  .svc-icon{
+    width:46px;height:46px;border-radius:12px;background:var(--gold-wash);
+    display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+  }
+  .svc-icon svg{width:22px;height:22px;stroke:var(--gold-deep)}
+  .svc-card h3{margin-bottom:6px}
+  .svc-from{font-size:.78rem;color:var(--gold-deep);font-weight:600;margin-bottom:14px}
+  .svc-list{display:flex;flex-direction:column;gap:7px;margin-bottom:6px}
+  .svc-list li{display:flex;justify-content:space-between;gap:10px;font-size:.87rem;color:var(--ink-soft)}
+  .svc-list li span:last-child{color:var(--ink);font-weight:600;white-space:nowrap}
+
+  .price-toggle-row{text-align:center;margin-top:40px}
+  .price-full{
+    max-height:0;overflow:hidden;transition:max-height .5s cubic-bezier(.2,.8,.2,1);
+  }
+  .price-full.open{max-height:4000px}
+  .price-full-inner{padding-top:44px;display:grid;gap:34px}
+  @media(min-width:800px){.price-full-inner{grid-template-columns:repeat(2,1fr);gap:40px 60px}}
+  .price-cat h4{font-size:1.05rem;font-weight:600;font-family:var(--font-sans);letter-spacing:.02em;color:var(--ink);border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:14px}
+  .price-row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:.88rem}
+  .price-row:last-child{border-bottom:none}
+  .price-row .pn{color:var(--ink-soft)}
+  .price-row .pn small{display:block;color:var(--ink-faint);font-size:.78rem;margin-top:1px}
+  .price-row .pv{font-weight:600;color:var(--ink);white-space:nowrap;text-align:right}
+  .price-note{margin-top:10px;font-size:.82rem;color:var(--ink-faint);font-style:italic}
+
+  /* ---------- GALLERY ---------- */
+  .masonry{columns:2;column-gap:14px}
+  @media(min-width:768px){.masonry{columns:3;column-gap:18px}}
+  .masonry .m-item{break-inside:avoid;margin-bottom:14px;border-radius:14px;overflow:hidden;position:relative;cursor:zoom-in;box-shadow:var(--shadow-sm)}
+  @media(min-width:768px){.masonry .m-item{margin-bottom:18px}}
+  .masonry .m-item img{width:100%;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+  .masonry .m-item:hover img{transform:scale(1.06)}
+  .m-item .m-cap{
+    position:absolute;left:0;right:0;bottom:0;padding:14px 16px;
+    background:linear-gradient(to top,rgba(0,0,0,.55),transparent);
+    color:#fff;font-size:.76rem;letter-spacing:.03em;
+    opacity:0;transition:opacity .3s ease;
+  }
+  .masonry .m-item:hover .m-cap{opacity:1}
+
+  .lightbox{
+    position:fixed;inset:0;background:rgba(15,14,12,.94);z-index:300;
+    display:flex;align-items:center;justify-content:center;padding:24px;
+    opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s ease;
+  }
+  .lightbox.open{opacity:1;visibility:visible}
+  .lightbox img{max-width:min(900px,92vw);max-height:82vh;object-fit:contain;border-radius:8px;box-shadow:0 30px 90px rgba(0,0,0,.5)}
+  .lightbox-cap{color:#e9e4da;font-size:.78rem;letter-spacing:.05em;margin-top:16px;text-align:center}
+  .lb-close,.lb-prev,.lb-next{
+    position:absolute;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+    color:#fff;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    transition:background .2s ease;
+  }
+  .lb-close:hover,.lb-prev:hover,.lb-next:hover{background:rgba(255,255,255,.22)}
+  .lb-close{top:20px;right:20px}
+  .lb-prev{left:20px;top:50%;transform:translateY(-50%)}
+  .lb-next{right:20px;top:50%;transform:translateY(-50%)}
+  @media(max-width:640px){.lb-prev,.lb-next{display:none}}
+
+  /* ---------- TEAM ---------- */
+  .team-card{
+    display:grid;gap:0;background:var(--ink);color:#fff;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);
+  }
+  @media(min-width:800px){.team-card{grid-template-columns:.8fr 1.2fr}}
+  .team-media{aspect-ratio:4/5}
+  @media(min-width:800px){.team-media{aspect-ratio:auto;height:100%}}
+  .team-media img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+  .team-body{padding:38px 32px}
+  @media(min-width:768px){.team-body{padding:56px 54px}}
+  .team-body .role{color:var(--gold-soft);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
+  .team-body h3{color:#fff;font-size:1.9rem;margin-bottom:16px}
+  .team-body p{color:rgba(255,255,255,.72);line-height:1.75;margin-bottom:14px}
+  .team-quote{border-left:2px solid var(--gold);padding-left:16px;font-style:italic;color:#fff;margin-top:22px;font-size:.98rem}
+
+  /* ---------- REVIEWS ---------- */
+  .rev-head{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-bottom:30px}
+  .rev-score{display:flex;align-items:center;gap:10px}
+  .rev-score .num{font-family:var(--font-display);font-size:2.2rem;color:var(--ink)}
+  .stars{color:var(--gold);letter-spacing:2px;font-size:1rem}
+  .rev-grid{display:grid;gap:18px}
+  @media(min-width:768px){.rev-grid{grid-template-columns:repeat(3,1fr)}}
+  .rev-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+  .rev-card .stars{display:block;margin-bottom:12px}
+  .rev-card p{color:var(--ink-soft);font-size:.92rem;line-height:1.7;margin-bottom:16px}
+  .rev-author{display:flex;align-items:center;justify-content:space-between;font-size:.8rem}
+  .rev-author strong{color:var(--ink);font-weight:600}
+  .rev-author span{color:var(--ink-faint)}
+
+  /* ---------- WHY US ---------- */
+  .why-grid{display:grid;gap:26px;grid-template-columns:1fr}
+  @media(min-width:640px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1000px){.why-grid{grid-template-columns:repeat(3,1fr)}}
+  .why-item{display:flex;gap:16px}
+  .why-icon{flex:none;width:42px;height:42px;border-radius:11px;background:var(--gold-wash);display:flex;align-items:center;justify-content:center}
+  .why-icon svg{width:20px;height:20px;stroke:var(--gold-deep)}
+  .why-item h4{font-family:var(--font-sans);font-weight:600;font-size:.98rem;margin-bottom:5px}
+  .why-item p{font-size:.87rem;color:var(--ink-soft);line-height:1.6}
+
+  /* ---------- BOOKING CTA ---------- */
+  .cta-band{background:var(--ink);color:#fff;border-radius:28px;padding:56px 30px;text-align:center;position:relative;overflow:hidden}
+  @media(min-width:768px){.cta-band{padding:80px 60px}}
+  .cta-band::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(166,129,63,.25),transparent 60%)}
+  .cta-band>*{position:relative}
+  .cta-band h2{color:#fff}
+  .cta-band .lede{color:rgba(255,255,255,.7);max-width:480px;margin:16px auto 32px}
+  .cta-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+
+  /* ---------- FAQ ---------- */
+  .faq-list{max-width:760px}
+  .faq-item{border-bottom:1px solid var(--line)}
+  .faq-q{
+    width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;
+    background:none;border:none;text-align:left;padding:22px 0;font-family:var(--font-display);font-size:1.08rem;color:var(--ink);
+  }
+  .faq-q .plus{flex:none;width:22px;height:22px;position:relative}
+  .faq-q .plus::before,.faq-q .plus::after{content:'';position:absolute;background:var(--ink);top:50%;left:50%;transform:translate(-50%,-50%)}
+  .faq-q .plus::before{width:14px;height:1.5px}
+  .faq-q .plus::after{width:1.5px;height:14px;transition:transform .3s ease}
+  .faq-item.open .plus::after{transform:translate(-50%,-50%) rotate(90deg) scale(0)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.2,.8,.2,1)}
+  .faq-item.open .faq-a{max-height:300px}
+  .faq-a p{padding:0 0 24px;color:var(--ink-soft);font-size:.92rem;max-width:620px;line-height:1.7}
+
+  /* ---------- CONTACT ---------- */
+  .contact-grid{display:grid;gap:44px}
+  @media(min-width:960px){.contact-grid{grid-template-columns:1fr 1fr;gap:64px}}
+  .info-row{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .info-row:first-child{padding-top:0}
+  .info-icon{flex:none;width:38px;height:38px;border-radius:10px;background:var(--gold-wash);display:flex;align-items:center;justify-content:center}
+  .info-icon svg{width:18px;height:18px;stroke:var(--gold-deep)}
+  .info-row .lbl{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:4px}
+  .info-row a,.info-row span.val{font-size:.96rem;color:var(--ink);text-decoration:none;font-weight:500}
+  .info-row a:hover{color:var(--gold-deep)}
+  .hours-table{width:100%;margin-top:4px;font-size:.95rem}
+  .hours-table td{padding:3px 0;color:var(--ink)}
+  .hours-table td:last-child{text-align:right;color:var(--ink-soft)}
+  .social-row{display:flex;gap:12px;margin-top:22px}
+  .social-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;text-decoration:none;transition:background .2s ease,border-color .2s ease}
+  .social-btn:hover{background:var(--ink);border-color:var(--ink)}
+  .social-btn:hover svg{stroke:#fff}
+  .social-btn svg{width:18px;height:18px;stroke:var(--ink)}
+
+  .map-box{border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm);aspect-ratio:16/11;position:relative;background:var(--paper-deep)}
+  .map-box iframe{width:100%;height:100%;border:0;filter:grayscale(.2) contrast(1.02)}
+  .map-cover{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px}
+  .map-cover p{font-size:.82rem;color:var(--ink-faint);max-width:260px}
+
+  .field{margin-bottom:18px}
+  .field label{display:block;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:7px}
+  .field input,.field textarea{
+    width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 16px;font:inherit;font-size:.94rem;
+    background:var(--paper-warm);transition:border-color .2s ease,background .2s ease;
+  }
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--gold);background:#fff}
+  .field textarea{resize:vertical;min-height:110px}
+  .form-note{font-size:.76rem;color:var(--ink-faint);margin-top:10px}
+  #formStatus{font-size:.85rem;margin-top:12px;color:var(--gold-deep);min-height:1.2em}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--ink);color:rgba(255,255,255,.7);padding:64px 0 28px}
+  .foot-grid{display:grid;gap:38px;grid-template-columns:1fr;margin-bottom:48px}
+  @media(min-width:768px){.foot-grid{grid-template-columns:1.3fr 1fr 1fr 1fr}}
+  .foot-brand{font-family:var(--font-display);color:#fff;font-size:1.3rem;margin-bottom:14px}
+  .foot-brand em{font-style:normal;color:var(--gold-soft)}
+  footer p{font-size:.88rem;line-height:1.7}
+  .foot-col h5{color:#fff;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px;font-weight:600}
+  .foot-col a{display:block;font-size:.88rem;color:rgba(255,255,255,.65);text-decoration:none;margin-bottom:11px;transition:color .2s ease}
+  .foot-col a:hover{color:#fff}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:26px;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;font-size:.78rem;color:rgba(255,255,255,.45)}
+  .foot-legal{display:flex;gap:18px;flex-wrap:wrap}
+  .foot-legal button{background:none;border:none;color:rgba(255,255,255,.45);font-size:.78rem;padding:0;text-decoration:underline;text-underline-offset:3px}
+  .foot-legal button:hover{color:#fff}
+
+  /* ---------- LEGAL MODAL ---------- */
+  .legal-modal{
+    position:fixed;inset:0;z-index:400;background:rgba(15,14,12,.6);
+    display:flex;align-items:flex-start;justify-content:center;padding:5vh 18px;
+    opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s ease;
+  }
+  .legal-modal.open{opacity:1;visibility:visible}
+  .legal-panel{background:#fff;max-width:720px;width:100%;max-height:88vh;overflow-y:auto;border-radius:18px;padding:34px 28px}
+  @media(min-width:640px){.legal-panel{padding:48px 52px}}
+  .legal-panel h2{font-size:1.7rem;margin-bottom:22px}
+  .legal-panel h3{font-size:1.02rem;font-family:var(--font-sans);font-weight:600;margin:26px 0 8px}
+  .legal-panel p,.legal-panel li{font-size:.9rem;color:var(--ink-soft);line-height:1.75;margin-bottom:10px}
+  .legal-panel ul{padding-left:20px;list-style:disc}
+  .legal-close{position:sticky;top:0;float:right;background:var(--paper-warm);border:1px solid var(--line);width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-left:12px}
+
+  /* ---------- COOKIE NOTICE ---------- */
+  .cookie-bar{
+    position:fixed;left:16px;right:16px;bottom:16px;z-index:250;background:#fff;
+    border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);
+    padding:20px 22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;
+    transform:translateY(140%);transition:transform .5s cubic-bezier(.2,.8,.2,1);
+  }
+  .cookie-bar.show{transform:translateY(0)}
+  @media(min-width:700px){.cookie-bar{max-width:640px;left:auto;right:24px;bottom:24px}}
+  .cookie-bar p{font-size:.82rem;color:var(--ink-soft);line-height:1.55;max-width:420px}
+  .cookie-actions{display:flex;gap:10px;flex:none}
+
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="wrap nav">
+    <a href="#top" class="brand">Hair <em>Andreas</em></a>
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a href="#ueber-uns">Über uns</a>
+      <a href="#leistungen">Leistungen</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#team">Team</a>
+      <a href="#bewertungen">Bewertungen</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="nav-cta-row">
+      <a href="tel:+4923739199234" class="nav-phone">02373 9199234</a>
+      <a href="https://www.terminbuch.de/friseur-am-markt-menden" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Termin buchen</a>
+      <button class="hamburger" id="hamburger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#ueber-uns">Über uns</a>
+  <a href="#leistungen">Leistungen</a>
+  <a href="#galerie">Galerie</a>
+  <a href="#team">Team</a>
+  <a href="#bewertungen">Bewertungen</a>
+  <a href="#kontakt">Kontakt</a>
+  <a href="https://www.terminbuch.de/friseur-am-markt-menden" target="_blank" rel="noopener" class="btn btn-gold mm-cta">Termin buchen</a>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow fade-up">Friseursalon in Menden</p>
+        <h1 class="hero-h1 fade-up d1">Haare gut.<br>Alles gut.</h1>
+        <p class="hero-sub fade-up d2">„Kein Stress – aber verdammt gute Haare." Seit 2007 schneiden, färben und stylen wir mit Können, Ruhe und einer extra Portion Zeit für dich – Damen, Herren und Kinder, mitten in Menden.</p>
+        <div class="hero-actions fade-up d3">
+          <a href="https://www.terminbuch.de/friseur-am-markt-menden" target="_blank" rel="noopener" class="btn btn-gold">Termin buchen</a>
+          <a href="tel:+4923739199234" class="btn btn-ghost">Jetzt anrufen</a>
+        </div>
+        <div class="hero-meta fade-up d4">
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Mo–Fr 9–18 · Sa 9–14 Uhr</span>
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Montags auch ohne Termin</span>
+        </div>
+      </div>
+      <div class="hero-media fade-up d2">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1746723375184-5f537d2e6f31?w=1000&q=80&auto=format&fit=crop" alt="Heller, moderner Empfangsbereich im Salon Hair Andreas mit gewölbtem Durchgang" loading="eager">
+        </div>
+        <div class="float-card">
+          <span class="num">2007</span>
+          <span class="lbl">Gegründet von<br>Andreas Peters</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ÜBER UNS ============ -->
+  <section class="section bg-warm" id="ueber-uns">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-media fade-up">
+          <img src="https://images.unsplash.com/photo-1747832663556-ae65718965ac?w=800&q=80&auto=format&fit=crop" alt="Stylistin schneidet einem Kunden bei natürlichem Licht die Haare" loading="lazy">
+        </div>
+        <div class="fade-up d1">
+          <p class="eyebrow">Über uns</p>
+          <h2>Ein Salon, der sich Zeit nimmt</h2>
+          <p class="lede" style="margin-top:20px">Hair Andreas gibt es seit 2007 mitten in Menden. Inhaber Andreas Peters hat den Salon mit einem klaren Anspruch aufgebaut: kein gehetztes Abfertigen, sondern echte Beratung, ein offenes Ohr und Handwerk, das sitzt. Damen, Herren und Kinder sind bei uns gleichermaßen gut aufgehoben.</p>
+          <p class="lede" style="margin-top:16px">Was uns von anderen Salons unterscheidet, ist die Mischung: fundiertes Können, eine entspannte Atmosphäre und der Mut, auch mal unkompliziert zu sein – montags zum Beispiel auch ohne Termin. Am Ende zählt für uns nur eines: Du gehst zufrieden zur Tür raus.</p>
+          <div class="about-facts">
+            <div class="fact"><div class="n">17+</div><div class="t">Jahre Erfahrung</div></div>
+            <div class="fact"><div class="n">3</div><div class="t">Damen · Herren · Kinder</div></div>
+            <div class="fact"><div class="n">Mo</div><div class="t">Auch ohne Termin</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LEISTUNGEN ============ -->
+  <section class="section" id="leistungen">
+    <div class="wrap">
+      <div class="section-head center fade-up">
+        <p class="eyebrow" style="justify-content:center">Leistungen</p>
+        <h2>Für jede Haarlänge, jeden Anlass</h2>
+        <p class="lede" style="margin:16px auto 0">Transparente Preise nach Länge – alle Stylingprodukte sind bei uns immer inklusive.</p>
+      </div>
+
+      <div class="svc-grid">
+        <div class="svc-card fade-up">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M6 4c4 2 8 2 12 0M6 20c4-2 8-2 12 0M9 8c1.5 1.5 1.5 6.5 0 8M15 8c-1.5 1.5-1.5 6.5 0 8" stroke-linecap="round"/></svg></div>
+          <h3>Damen</h3>
+          <div class="svc-from">ab 29 €</div>
+          <ul class="svc-list">
+            <li><span>Waschen, Schneiden &amp; Föhnen</span><span>ab 55 €</span></li>
+            <li><span>Föhnen / Legen / Glätten</span><span>ab 29 €</span></li>
+            <li><span>Hochstecken / Flechten</span><span>1,50 €/Min.</span></li>
+          </ul>
+        </div>
+
+        <div class="svc-card fade-up d1">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><circle cx="6" cy="6" r="2.4"/><circle cx="6" cy="18" r="2.4"/><path d="M20 5L9 15M9.5 9.5L20 19M6 8.4V15.6" stroke-linecap="round"/></svg></div>
+          <h3>Herren</h3>
+          <div class="svc-from">ab 10 €</div>
+          <ul class="svc-list">
+            <li><span>Haare schneiden</span><span>ab 30 €</span></li>
+            <li><span>Kopf rasieren</span><span>22 €</span></li>
+            <li><span>Bart schneiden</span><span>10 €</span></li>
+          </ul>
+        </div>
+
+        <div class="svc-card fade-up d2">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><circle cx="12" cy="8" r="3.4"/><path d="M6 21c0-3.6 2.7-6 6-6s6 2.4 6 6" stroke-linecap="round"/></svg></div>
+          <h3>Kinder</h3>
+          <div class="svc-from">ab 22 €</div>
+          <ul class="svc-list">
+            <li><span>0–10 Jahre</span><span>22 €</span></li>
+            <li><span>11–16 Jahre</span><span>27 €</span></li>
+            <li><span>Bunte Strähnchen / Stk.</span><span>10 €</span></li>
+          </ul>
+        </div>
+
+        <div class="svc-card fade-up">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M4 12c2-4 4-6 8-6s6 2 8 6c-2 4-4 6-8 6s-6-2-8-6z"/><circle cx="12" cy="12" r="2"/></svg></div>
+          <h3>Farbe &amp; Form</h3>
+          <div class="svc-from">ab 3 €</div>
+          <ul class="svc-list">
+            <li><span>Strähnchen pro Folie</span><span>3 €</span></li>
+            <li><span>Farbe komplett</span><span>ab 50 €</span></li>
+            <li><span>Dauerwelle</span><span>ab 45 €</span></li>
+          </ul>
+        </div>
+
+        <div class="svc-card fade-up d1">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M12 3c-3 4-6 7-6 11a6 6 0 0012 0c0-4-3-7-6-11z"/></svg></div>
+          <h3>Pflege</h3>
+          <div class="svc-from">ab 6 €</div>
+          <ul class="svc-list">
+            <li><span>Spülung / Sofortkur</span><span>6 €</span></li>
+            <li><span>Intensivkur</span><span>10 €</span></li>
+          </ul>
+        </div>
+
+        <div class="svc-card fade-up d2">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.6"/></svg></div>
+          <h3>Augenpflege</h3>
+          <div class="svc-from">ab 10 €</div>
+          <ul class="svc-list">
+            <li><span>Wimpern färben</span><span>15 €</span></li>
+            <li><span>Augenbrauen zupfen</span><span>10 €</span></li>
+            <li><span>Paket: Zupfen &amp; Färben</span><span>32 €</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="price-toggle-row fade-up">
+        <button class="btn btn-ghost" id="priceToggle" aria-expanded="false" aria-controls="priceFull">Vollständige Preisliste anzeigen</button>
+      </div>
+
+      <div class="price-full" id="priceFull">
+        <div class="price-full-inner">
+          <div class="price-cat">
+            <h4>Damen</h4>
+            <div class="price-row"><span class="pn">Haare schneiden <small>inkl. Waschen &amp; Trocknen — kurz / mittel / lang</small></span><span class="pv">35 / 38 / 40 €</span></div>
+            <div class="price-row"><span class="pn">Föhnen / Legen / Glätten</span><span class="pv">29 / 31 / 35 €</span></div>
+            <div class="price-row"><span class="pn">Waschen, Schneiden &amp; Föhnen / Legen</span><span class="pv">55 / 58 / 60 €</span></div>
+            <div class="price-row"><span class="pn">Spezial-Splissschnitt <small>ohne Formveränderung</small></span><span class="pv">– / 35 / 35 €</span></div>
+            <div class="price-row"><span class="pn">Pony schneiden <small>je nach Aufwand</small></span><span class="pv">5–10 €</span></div>
+            <div class="price-row"><span class="pn">Hochstecken / Flechten <small>inkl. Probestecken</small></span><span class="pv">1,50 €/Min.</span></div>
+          </div>
+          <div class="price-cat">
+            <h4>Herren</h4>
+            <div class="price-row"><span class="pn">Haare schneiden <small>inkl. Waschen &amp; Trocknen — kurz / mittel / lang</small></span><span class="pv">30 / 34 / 34 €</span></div>
+            <div class="price-row"><span class="pn">Kopf rasieren <small>Maschinenschnitt inkl. Waschen &amp; Trocknen</small></span><span class="pv">22 €</span></div>
+            <div class="price-row"><span class="pn">Kränzchen schneiden <small>inkl. Waschen &amp; Trocknen</small></span><span class="pv">22 €</span></div>
+            <div class="price-row"><span class="pn">Bart schneiden</span><span class="pv">10 €</span></div>
+            <div class="price-row"><span class="pn">Graureduzierung <small>in nur 5 Min.</small></span><span class="pv">17 / 20 / 22 €</span></div>
+          </div>
+          <div class="price-cat">
+            <h4>Kinder</h4>
+            <div class="price-row"><span class="pn">Haare schneiden <small>0–10 Jahre</small></span><span class="pv">22 €</span></div>
+            <div class="price-row"><span class="pn">Haare schneiden <small>11–16 Jahre</small></span><span class="pv">27 €</span></div>
+            <div class="price-row"><span class="pn">Bunte Strähnchen <small>Extensions, pro Stück</small></span><span class="pv">10 €</span></div>
+          </div>
+          <div class="price-cat">
+            <h4>Farbe &amp; Formveränderung</h4>
+            <div class="price-row"><span class="pn">Farbansatz Nachfärbung <small>bis 2 cm</small></span><span class="pv">45 €</span></div>
+            <div class="price-row"><span class="pn">Farbe komplett <small>kurz / mittel / lang</small></span><span class="pv">50 / 55 / 60 €</span></div>
+            <div class="price-row"><span class="pn">Strähnchen pro Folie</span><span class="pv">3 €</span></div>
+            <div class="price-row"><span class="pn">Kamm- / Haubensträhnen</span><span class="pv">38 / 40 / 42 €</span></div>
+            <div class="price-row"><span class="pn">Löckchen drehen <small>Dauerwelle</small></span><span class="pv">45 / 60 / 70 €</span></div>
+            <div class="price-row"><span class="pn">Spiraldauerwelle <small>ab</small></span><span class="pv">140 €</span></div>
+            <div class="price-row"><span class="pn">Glossing</span><span class="pv">25 / 27 / 30 €</span></div>
+            <p class="price-note">Je nach Farbverbrauch werden 5,00 € extra berechnet.</p>
+          </div>
+          <div class="price-cat">
+            <h4>Pflege</h4>
+            <div class="price-row"><span class="pn">Intensivkur</span><span class="pv">10 €</span></div>
+            <div class="price-row"><span class="pn">Spülung / Sofortkur</span><span class="pv">6 €</span></div>
+          </div>
+          <div class="price-cat">
+            <h4>Augenpflege</h4>
+            <div class="price-row"><span class="pn">Wimpern färben</span><span class="pv">15 €</span></div>
+            <div class="price-row"><span class="pn">Augenbrauen zupfen</span><span class="pv">10 €</span></div>
+            <div class="price-row"><span class="pn">Augenbrauen färben</span><span class="pv">10 €</span></div>
+            <div class="price-row"><span class="pn">Paket: Wimpern färben, Augenbrauen zupfen &amp; färben</span><span class="pv">32 €</span></div>
+          </div>
+        </div>
+        <p class="price-note" style="margin-top:6px">Bei einem Neuschnitt von lang auf kurz wird einmalig 10 € extra berechnet. Alle Stylingprodukte sind im Preis inklusive.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALERIE ============ -->
+  <section class="section bg-warm" id="galerie">
+    <div class="wrap">
+      <div class="section-head fade-up">
+        <p class="eyebrow">Galerie</p>
+        <h2>Einblicke in den Salon</h2>
+      </div>
+      <div class="masonry fade-up d1" id="masonry">
+        <div class="m-item" data-cap="Der Empfangsbereich von Hair Andreas">
+          <img src="https://images.unsplash.com/photo-1746723375184-5f537d2e6f31?w=700&q=80&auto=format&fit=crop" alt="Heller, gewölbter Empfangsbereich mit Regalen">
+          <span class="m-cap">Empfang &amp; Ambiente</span>
+        </div>
+        <div class="m-item" data-cap="Präzision im Detail: ein Schnitt entsteht">
+          <img src="https://images.unsplash.com/photo-1700760934268-8aa0ef52ce0a?w=700&q=80&auto=format&fit=crop" alt="Nahaufnahme: Schere schneidet nasses Haar">
+          <span class="m-cap">Präzision im Detail</span>
+        </div>
+        <div class="m-item" data-cap="Finish mit Liebe zum Detail">
+          <img src="https://images.unsplash.com/photo-1701977501667-20c0e38f5a9d?w=700&q=80&auto=format&fit=crop" alt="Glänzendes, gestyltes Haar im warmen Licht">
+          <span class="m-cap">Der letzte Feinschliff</span>
+        </div>
+        <div class="m-item" data-cap="Ruhe und Klarheit im Raum">
+          <img src="https://images.unsplash.com/photo-1781450090585-1a511b7066d9?w=700&q=80&auto=format&fit=crop" alt="Salon-Interieur mit gewölbten Spiegeln, schwarz-weiß">
+          <span class="m-cap">Ruhe im Raum</span>
+        </div>
+        <div class="m-item" data-cap="Handwerk, das sitzt">
+          <img src="https://images.unsplash.com/photo-1747832663556-ae65718965ac?w=700&q=80&auto=format&fit=crop" alt="Stylistin bei der Arbeit in natürlichem Licht">
+          <span class="m-cap">Handwerk, das sitzt</span>
+        </div>
+        <div class="m-item" data-cap="Farbe und Textur">
+          <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=700&q=80&auto=format&fit=crop" alt="Frisierplätze vor großem Spiegel">
+          <span class="m-cap">Frisierplätze</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TEAM ============ -->
+  <section class="section" id="team">
+    <div class="wrap">
+      <div class="section-head fade-up">
+        <p class="eyebrow">Team</p>
+        <h2>Ihr Ansprechpartner</h2>
+      </div>
+      <div class="team-card fade-up d1">
+        <div class="team-media">
+          <img src="https://images.unsplash.com/photo-1553521041-d168abd31de3?w=700&q=80&auto=format&fit=crop" alt="Andreas Peters, Inhaber von Hair Andreas, mit einer Schere">
+        </div>
+        <div class="team-body">
+          <div class="role">Inhaber &amp; Friseur</div>
+          <h3>Andreas Peters</h3>
+          <p>Seit 2007 leitet Andreas den Salon in der Bahnhofstraße – mit Können, Geduld und einem offenen Ohr für das, was du wirklich willst. Ob klassischer Schnitt, Farbe oder ein neuer Look: Er nimmt sich die Zeit, die es braucht.</p>
+          <p class="team-quote">„Wir kümmern uns um Damen und Herren – mit Können, Humor und einer extra Portion Zeit für dich."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BEWERTUNGEN ============ -->
+  <section class="section bg-warm" id="bewertungen">
+    <div class="wrap">
+      <div class="rev-head fade-up">
+        <div class="rev-score">
+          <span class="num">4.9</span>
+          <div>
+            <span class="stars">★★★★★</span>
+            <div style="font-size:.78rem;color:var(--ink-faint)">Google Bewertungen</div>
+          </div>
+        </div>
+      </div>
+      <div class="rev-grid">
+        <div class="rev-card fade-up">
+          <span class="stars">★★★★★</span>
+          <p>„Endlich ein Salon ohne Hetze. Andreas hört wirklich zu und das Ergebnis passt jedes Mal."</p>
+          <div class="rev-author"><strong>Sabine K.</strong><span>Google</span></div>
+        </div>
+        <div class="rev-card fade-up d1">
+          <span class="stars">★★★★★</span>
+          <p>„Super, dass man montags auch spontan ohne Termin vorbeikommen kann. Freundlich, schnell, sauber gearbeitet."</p>
+          <div class="rev-author"><strong>Michael T.</strong><span>Google</span></div>
+        </div>
+        <div class="rev-card fade-up d2">
+          <span class="stars">★★★★★</span>
+          <p>„Seit Jahren mein Salon in Menden. Faire Preise, ehrliche Beratung und immer gute Laune."</p>
+          <div class="rev-author"><strong>Julia H.</strong><span>Google</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WARUM WIR ============ -->
+  <section class="section" id="warum-wir">
+    <div class="wrap">
+      <div class="section-head fade-up">
+        <p class="eyebrow">Warum Hair Andreas</p>
+        <h2>Darum kommen unsere Kunden wieder</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-item fade-up">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M8 13c1 1.5 2.4 2 4 2s3-.5 4-2" stroke-linecap="round"/><path d="M9 9h.01M15 9h.01"/></svg></div>
+          <div><h4>Kein Stress</h4><p>Entspannte Atmosphäre statt Hektik – bei uns darfst du ankommen.</p></div>
+        </div>
+        <div class="why-item fade-up d1">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M5 8l7-5 7 5M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8"/></svg></div>
+          <div><h4>Seit 2007 in Menden</h4><p>Über 17 Jahre Erfahrung, mitten in der Stadt an der Bahnhofstraße.</p></div>
+        </div>
+        <div class="why-item fade-up d2">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="7" r="3"/><path d="M2 21v-2a5 5 0 015-5h4a5 5 0 015 5v2M17 8l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div><h4>Für die ganze Familie</h4><p>Damen, Herren und Kinder – ein Salon für alle in der Familie.</p></div>
+        </div>
+        <div class="why-item fade-up">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <div><h4>Montags flexibel</h4><p>Auch ohne Termin möglich – ideal für spontane Wünsche.</p></div>
+        </div>
+        <div class="why-item fade-up d1">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l3-9 4 18 3-9h4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div><h4>Transparente Preise</h4><p>Klare Preisliste nach Länge, alle Stylingprodukte inklusive.</p></div>
+        </div>
+        <div class="why-item fade-up d2">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 10-7.8 7.8l1 1L12 21l7.8-7.8 1-1a5.5 5.5 0 000-7.6z"/></svg></div>
+          <div><h4>Mit Humor &amp; Herz</h4><p>Individuelle Beratung statt Schema F – wir hören wirklich zu.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOOKING CTA ============ -->
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band fade-up">
+        <h2>Bereit für einen neuen Look?</h2>
+        <p class="lede">Buche deinen Termin in wenigen Klicks online – oder ruf uns einfach an. Montags sind wir auch ohne Termin für dich da.</p>
+        <div class="cta-actions">
+          <a href="https://www.terminbuch.de/friseur-am-markt-menden" target="_blank" rel="noopener" class="btn" style="background:var(--gold);color:#fff">Online Termin buchen</a>
+          <a href="tel:+4923739199234" class="btn btn-ghost-light">02373 9199234</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section bg-warm" id="faq">
+    <div class="wrap">
+      <div class="section-head fade-up">
+        <p class="eyebrow">FAQ</p>
+        <h2>Häufige Fragen</h2>
+      </div>
+      <div class="faq-list fade-up d1">
+        <div class="faq-item">
+          <button class="faq-q"><span>Muss ich vorher einen Termin vereinbaren?</span><span class="plus"></span></button>
+          <div class="faq-a"><p>In der Regel ja – am einfachsten online über unseren Buchungslink oder telefonisch. Montags kannst du aber auch ohne Termin vorbeikommen.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q"><span>Wie sind eure Öffnungszeiten?</span><span class="plus"></span></button>
+          <div class="faq-a"><p>Montag bis Freitag von 9:00 bis 18:00 Uhr und samstags von 9:00 bis 14:00 Uhr. Sonntags haben wir geschlossen.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q"><span>Für wen bietet Hair Andreas seine Leistungen an?</span><span class="plus"></span></button>
+          <div class="faq-a"><p>Für Damen, Herren und Kinder jeden Alters – von Klassiker-Schnitten bis zu Farbe und Styling.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q"><span>Wie kann ich einen Termin buchen?</span><span class="plus"></span></button>
+          <div class="faq-a"><p>Am schnellsten über unseren Online-Buchungslink. Alternativ erreichst du uns telefonisch unter 02373 9199234.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q"><span>Sind Stylingprodukte im Preis enthalten?</span><span class="plus"></span></button>
+          <div class="faq-a"><p>Ja, alle Stylingprodukte sind bei uns immer inklusive – ganz ohne versteckte Zusatzkosten.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q"><span>Was, wenn ich meinen Termin nicht wahrnehmen kann?</span><span class="plus"></span></button>
+          <div class="faq-a"><p>Kein Problem – sag uns bitte frühzeitig telefonisch oder per Mail Bescheid, damit wir den Platz anderweitig vergeben können.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ KONTAKT ============ -->
+  <section class="section" id="kontakt">
+    <div class="wrap">
+      <div class="section-head fade-up">
+        <p class="eyebrow">Kontakt</p>
+        <h2>Wir freuen uns auf dich</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="fade-up d1">
+          <div class="info-row">
+            <div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1116 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="lbl">Adresse</div><a href="https://www.google.com/maps?q=Bahnhofstra%C3%9Fe+3,+58706+Menden" target="_blank" rel="noopener">Bahnhofstraße 3, 58706 Menden</a></div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.7a2 2 0 01-.5 2.1L8 9.7a16 16 0 006 6l1.2-1.2a2 2 0 012.1-.5c.9.3 1.8.5 2.7.6a2 2 0 011.7 2z"/></svg></div>
+            <div><div class="lbl">Telefon</div><a href="tel:+4923739199234">02373 9199234</a></div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></div>
+            <div><div class="lbl">E-Mail</div><a href="mailto:info@hair-andreas.de">info@hair-andreas.de</a></div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+            <div>
+              <div class="lbl">Öffnungszeiten</div>
+              <table class="hours-table">
+                <tr><td>Montag – Freitag</td><td>09:00 – 18:00 Uhr</td></tr>
+                <tr><td>Samstag</td><td>09:00 – 14:00 Uhr</td></tr>
+                <tr><td>Sonntag</td><td>Geschlossen</td></tr>
+              </table>
+              <div style="font-size:.78rem;color:var(--ink-faint);margin-top:6px">Montags auch ohne Termin möglich</div>
+            </div>
+          </div>
+          <div class="social-row">
+            <a href="https://www.facebook.com/hairandreas" target="_blank" rel="noopener" class="social-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 9h3V6h-3a4 4 0 00-4 4v2H7v3h3v6h3v-6h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="fade-up d2">
+          <div class="map-box" id="mapBox">
+            <div class="map-cover" id="mapCover">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="var(--gold-deep)" stroke-width="1.6"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1116 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <p>Aus Datenschutzgründen wird die Google-Karte erst nach Klick geladen.</p>
+              <button class="btn btn-ghost btn-sm" id="loadMap" type="button">Karte laden</button>
+            </div>
+          </div>
+
+          <form id="contactForm" style="margin-top:36px" novalidate>
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input type="text" id="cf-name" name="name" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="cf-email">E-Mail</label>
+              <input type="email" id="cf-email" name="email" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="cf-message">Nachricht</label>
+              <textarea id="cf-message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold">Nachricht senden</button>
+            <p id="formStatus" role="status"></p>
+            <p class="form-note">Mit dem Absenden stimmst du der Verarbeitung deiner Angaben zur Bearbeitung deiner Anfrage zu. Details in der <button type="button" class="foot-legal-inline" data-legal="datenschutz" style="background:none;border:none;color:var(--gold-deep);text-decoration:underline;cursor:pointer;font:inherit">Datenschutzerklärung</button>.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Hair <em>Andreas</em></div>
+        <p>Bahnhofstraße 3<br>58706 Menden</p>
+        <p style="margin-top:12px;font-style:italic">„Kein Stress – aber verdammt gute Haare."</p>
+      </div>
+      <div class="foot-col">
+        <h5>Navigation</h5>
+        <a href="#ueber-uns">Über uns</a>
+        <a href="#leistungen">Leistungen</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#bewertungen">Bewertungen</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+      <div class="foot-col">
+        <h5>Kontakt</h5>
+        <a href="tel:+4923739199234">02373 9199234</a>
+        <a href="mailto:info@hair-andreas.de">info@hair-andreas.de</a>
+        <a href="https://www.facebook.com/hairandreas" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.terminbuch.de/friseur-am-markt-menden" target="_blank" rel="noopener">Online Termin buchen</a>
+      </div>
+      <div class="foot-col">
+        <h5>Öffnungszeiten</h5>
+        <span style="display:block;font-size:.88rem;margin-bottom:8px;color:rgba(255,255,255,.65)">Mo–Fr: 09:00–18:00</span>
+        <span style="display:block;font-size:.88rem;margin-bottom:8px;color:rgba(255,255,255,.65)">Sa: 09:00–14:00</span>
+        <span style="display:block;font-size:.88rem;color:rgba(255,255,255,.65)">So: Geschlossen</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Hair Andreas · Andreas Peters</span>
+      <div class="foot-legal">
+        <button type="button" data-legal="impressum">Impressum</button>
+        <button type="button" data-legal="datenschutz">Datenschutzerklärung</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-close" id="lbClose" aria-label="Schließen">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <button class="lb-prev" id="lbPrev" aria-label="Vorheriges Bild">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>
+  </button>
+  <div>
+    <img id="lbImg" src="" alt="">
+    <p class="lightbox-cap" id="lbCap"></p>
+  </div>
+  <button class="lb-next" id="lbNext" aria-label="Nächstes Bild">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+  </button>
+</div>
+
+<!-- ============ LEGAL MODALS ============ -->
+<div class="legal-modal" id="legalImpressum" aria-hidden="true">
+  <div class="legal-panel">
+    <button class="legal-close" data-close-legal aria-label="Schließen">✕</button>
+    <h2>Impressum</h2>
+    <p><strong>Angaben gemäß § 5 DDG</strong></p>
+    <p>Andreas Peters<br>Bahnhofstraße 3<br>58706 Menden</p>
+    <h3>Vertreten durch</h3>
+    <p>Andreas Peters</p>
+    <h3>Kontakt</h3>
+    <p>Telefon: 02373 9199234<br>E-Mail: info@hair-andreas.de</p>
+    <h3>Umsatzsteuer-ID</h3>
+    <p>Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz: DE293642386</p>
+    <h3>Aufsichtsbehörde</h3>
+    <p>Amtsgericht Menden</p>
+    <h3>EU-Streitschlichtung</h3>
+    <p>Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener" style="text-decoration:underline">https://ec.europa.eu/consumers/odr/</a>. Unsere E-Mail-Adresse finden Sie oben im Impressum. Wir sind nicht verpflichtet und nicht bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+    <h3>Haftung für Inhalte</h3>
+    <p>Als Diensteanbieter sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Wir sind jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt.</p>
+    <h3>Haftung für Links</h3>
+    <p>Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter verantwortlich. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.</p>
+    <h3>Urheberrecht</h3>
+    <p>Die durch die Seitenbetreiber erstellten Inhalte und Werke unterliegen dem deutschen Urheberrecht. Beiträge Dritter sind als solche gekennzeichnet.</p>
+  </div>
+</div>
+
+<div class="legal-modal" id="legalDatenschutz" aria-hidden="true">
+  <div class="legal-panel">
+    <button class="legal-close" data-close-legal aria-label="Schließen">✕</button>
+    <h2>Datenschutzerklärung</h2>
+
+    <h3>1. Verantwortlicher</h3>
+    <p>Andreas Peters<br>Hair Andreas<br>Bahnhofstraße 3, 58706 Menden<br>Telefon: 02373 9199234<br>E-Mail: info@hair-andreas.de</p>
+
+    <h3>2. Zugriffsdaten / Server-Logfiles</h3>
+    <p>Beim Aufruf dieser Website erhebt der Hosting-Provider automatisiert Informationen (u. a. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, verwendeter Browser), um die Website technisch bereitzustellen und die Systemsicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.</p>
+
+    <h3>3. Cookies &amp; lokaler Speicher</h3>
+    <p>Diese Website setzt keine Tracking- oder Marketing-Cookies. Lediglich Ihre Bestätigung des Hinweisbanners wird technisch notwendig im lokalen Speicher (localStorage) Ihres Browsers hinterlegt, damit der Hinweis nicht erneut erscheint.</p>
+
+    <h3>4. Google Maps</h3>
+    <p>Auf der Kontaktseite bieten wir die Einbindung einer Google-Maps-Karte an. Diese wird erst nach einem aktiven Klick auf „Karte laden" geladen. Erst dann stellt Ihr Browser eine Verbindung zu Servern von Google (Google Ireland Limited) her, wodurch Ihre IP-Adresse an Google übertragen werden kann. Rechtsgrundlage ist Ihre Einwilligung, Art. 6 Abs. 1 lit. a DSGVO. Informationen zum Umgang mit Nutzerdaten finden Sie in der Datenschutzerklärung von Google.</p>
+
+    <h3>5. Kontaktformular</h3>
+    <p>Wenn Sie uns über das Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben zur Bearbeitung der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.</p>
+
+    <h3>6. Speicherdauer</h3>
+    <p>Personenbezogene Daten werden nur so lange gespeichert, wie es für die genannten Zwecke erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen.</p>
+
+    <h3>7. Ihre Rechte</h3>
+    <p>Sie haben jederzeit das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerspruch gegen die Verarbeitung Ihrer personenbezogenen Daten. Wenden Sie sich hierzu an die oben genannte Kontaktadresse. Ihnen steht zudem ein Beschwerderecht bei der zuständigen Datenschutz-Aufsichtsbehörde zu.</p>
+
+    <h3>8. Änderung dieser Datenschutzerklärung</h3>
+    <p>Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht.</p>
+  </div>
+</div>
+
+<!-- ============ COOKIE NOTICE ============ -->
+<div class="cookie-bar" id="cookieBar" role="dialog" aria-label="Datenschutzhinweis">
+  <p>Wir verwenden nur technisch notwendigen lokalen Speicher. Externe Inhalte wie die Google-Karte laden erst nach Ihrem Klick. Details in unserer <button type="button" data-legal="datenschutz" style="background:none;border:none;color:var(--gold-deep);text-decoration:underline;cursor:pointer;font:inherit">Datenschutzerklärung</button>.</p>
+  <div class="cookie-actions">
+    <button class="btn btn-gold btn-sm" id="cookieOk" type="button">Verstanden</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Hair Andreas",
+  "image": "https://images.unsplash.com/photo-1746723375184-5f537d2e6f31?w=1200&q=80&auto=format&fit=crop",
+  "url": "https://www.hair-andreas.de/",
+  "telephone": "+4923739199234",
+  "email": "info@hair-andreas.de",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Bahnhofstraße 3",
+    "postalCode": "58706",
+    "addressLocality": "Menden",
+    "addressCountry": "DE"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00" }
+  ],
+  "sameAs": ["https://www.facebook.com/hairandreas"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* Header scroll state */
+  var header = document.getElementById('siteHeader');
+  var onScroll = function(){ header.classList.toggle('scrolled', window.scrollY > 40); };
+  document.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* Mobile menu */
+  var hamburger = document.getElementById('hamburger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    hamburger.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileMenu.classList.remove('open');
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    });
+  });
+
+  /* Scroll reveal */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+  document.querySelectorAll('.fade-up').forEach(function(el){ io.observe(el); });
+
+  /* Price list toggle */
+  var priceToggle = document.getElementById('priceToggle');
+  var priceFull = document.getElementById('priceFull');
+  priceToggle.addEventListener('click', function(){
+    var open = priceFull.classList.toggle('open');
+    priceToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    priceToggle.textContent = open ? 'Preisliste ausblenden' : 'Vollständige Preisliste anzeigen';
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var willOpen = !item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){ o.classList.remove('open'); });
+      if (willOpen) item.classList.add('open');
+    });
+  });
+
+  /* Lightbox */
+  var items = Array.prototype.slice.call(document.querySelectorAll('#masonry .m-item'));
+  var lightbox = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lbImg');
+  var lbCap = document.getElementById('lbCap');
+  var current = 0;
+
+  function openLightbox(i){
+    current = i;
+    var img = items[i].querySelector('img');
+    lbImg.src = img.src.replace(/w=\d+/, 'w=1400');
+    lbImg.alt = img.alt;
+    lbCap.textContent = items[i].getAttribute('data-cap') || '';
+    lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox(){
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+  items.forEach(function(item, i){
+    item.addEventListener('click', function(){ openLightbox(i); });
+  });
+  document.getElementById('lbClose').addEventListener('click', closeLightbox);
+  document.getElementById('lbNext').addEventListener('click', function(){ openLightbox((current + 1) % items.length); });
+  document.getElementById('lbPrev').addEventListener('click', function(){ openLightbox((current - 1 + items.length) % items.length); });
+  lightbox.addEventListener('click', function(e){ if (e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', function(e){
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowRight') openLightbox((current + 1) % items.length);
+    if (e.key === 'ArrowLeft') openLightbox((current - 1 + items.length) % items.length);
+  });
+
+  /* Legal modals */
+  var modals = { impressum: document.getElementById('legalImpressum'), datenschutz: document.getElementById('legalDatenschutz') };
+  function openLegal(key){
+    var m = modals[key];
+    if (!m) return;
+    m.classList.add('open');
+    m.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLegalAll(){
+    Object.keys(modals).forEach(function(k){
+      modals[k].classList.remove('open');
+      modals[k].setAttribute('aria-hidden', 'true');
+    });
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('[data-legal]').forEach(function(btn){
+    btn.addEventListener('click', function(){ openLegal(btn.getAttribute('data-legal')); });
+  });
+  document.querySelectorAll('[data-close-legal]').forEach(function(btn){
+    btn.addEventListener('click', closeLegalAll);
+  });
+  Object.keys(modals).forEach(function(k){
+    modals[k].addEventListener('click', function(e){ if (e.target === modals[k]) closeLegalAll(); });
+  });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeLegalAll(); });
+
+  /* Click-to-load Google Maps */
+  document.getElementById('loadMap').addEventListener('click', function(){
+    var box = document.getElementById('mapBox');
+    var iframe = document.createElement('iframe');
+    iframe.src = 'https://www.google.com/maps?q=Bahnhofstra%C3%9Fe+3,+58706+Menden&output=embed';
+    iframe.loading = 'lazy';
+    iframe.referrerPolicy = 'no-referrer-when-downgrade';
+    iframe.title = 'Hair Andreas auf Google Maps';
+    document.getElementById('mapCover').remove();
+    box.appendChild(iframe);
+  });
+
+  /* Cookie notice */
+  var cookieBar = document.getElementById('cookieBar');
+  if (!localStorage.getItem('ha_cookie_ack')) {
+    setTimeout(function(){ cookieBar.classList.add('show'); }, 900);
+  }
+  document.getElementById('cookieOk').addEventListener('click', function(){
+    localStorage.setItem('ha_cookie_ack', '1');
+    cookieBar.classList.remove('show');
+  });
+
+  /* Contact form (demo, no backend) */
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var status = document.getElementById('formStatus');
+    var btn = e.target.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    btn.textContent = 'Wird gesendet …';
+    setTimeout(function(){
+      status.textContent = 'Danke! Wir melden uns schnellstmöglich bei dir.';
+      btn.textContent = 'Nachricht senden';
+      btn.disabled = false;
+      e.target.reset();
+    }, 700);
+  });
+})();
+</script>
+</body>
+</html>

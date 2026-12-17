@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Physiotherapie Diesmann · Physiotherapie für Erwachsene & Kinder in Schwerte</title>
+<meta name="description" content="Physiotherapie Diesmann in Schwerte: Krankengymnastik, Manuelle Therapie, Vojta, Bobath, PNF, Lymphdrainage und Hausbesuche – für Erwachsene, Kinder und Säuglinge. Seit über 23 Jahren. Tel. 02304 23222.">
+<meta name="theme-color" content="#F7F3EC">
+<meta property="og:title" content="Physiotherapie Diesmann · Schwerte">
+<meta property="og:description" content="Individuelle Physiotherapie für Erwachsene und Kinder – persönlich, kompetent und mit langjähriger Erfahrung.">
+<meta property="og:image" content="assets/physio-diesmann/hero.webp">
+<meta property="og:locale" content="de_DE">
+<link rel="preload" href="assets/physio-diesmann/fonts/PlusJakartaSans-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/physio-diesmann/hero.webp" as="image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Physiotherapy","name":"Physiotherapie Diesmann","url":"https://www.praxis-diesmann.de/","telephone":"+49 2304 23222","faxNumber":"+49 2304 237288","email":"info@praxis-diesmann.de","image":"assets/physio-diesmann/hero.webp",
+"address":{"@type":"PostalAddress","streetAddress":"Postplatz 4","postalCode":"58239","addressLocality":"Schwerte","addressCountry":"DE"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"}],
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.4","reviewCount":"7"}}
+</script>
+<style>
+@font-face{font-family:"Jakarta";src:url(assets/physio-diesmann/fonts/PlusJakartaSans-normal.woff2) format("woff2");font-weight:300 800;font-display:swap}
+@font-face{font-family:"Instrument";src:url(assets/physio-diesmann/fonts/InstrumentSerif-italic.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+
+:root{
+  --cream:#F8F5EF; --cream-2:#F1ECE2; --beige:#E7DECF; --beige-2:#D9CDB9;
+  --sage:#A7B8A0; --sage-soft:#DCE4D5; --sage-deep:#7D9477;
+  --forest:#2E4A3B; --forest-2:#24392E;
+  --ink:#262A28; --ink-2:#4A4F4C; --muted:#6B706C;
+  --line:rgba(38,42,40,.12);
+  --r-lg:28px; --r-md:20px; --r-sm:14px;
+  --shadow:0 30px 60px -30px rgba(36,57,46,.35);
+  --ease:cubic-bezier(.22,.8,.24,1);
+  --wrap:1240px;
+  --gutter:clamp(20px,4.5vw,48px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Jakarta",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1.125rem;line-height:1.65;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-weight:600;letter-spacing:-.025em;line-height:1.08;margin:0;color:var(--ink)}
+em.s{font-family:"Instrument",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--forest)}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter)}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--sage-deep)}
+.eyebrow::before{content:"";width:26px;height:1.5px;background:currentColor}
+.h2{font-size:clamp(2.1rem,4.6vw,3.6rem)}
+.lead{font-size:clamp(1.12rem,1.4vw,1.25rem);color:var(--ink-2);max-width:36em}
+section{scroll-margin-top:84px}
+.sec{padding-block:clamp(84px,11vw,150px)}
+.sec-head{display:grid;gap:18px;margin-bottom:clamp(40px,5vw,64px)}
+.sec-head.split{grid-template-columns:1fr;align-items:end}
+@media(min-width:900px){.sec-head.split{grid-template-columns:1.1fr .9fr;gap:60px}}
+svg.i{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:56px;padding:0 28px;border-radius:999px;font:600 1.02rem/1 "Jakarta",sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .35s var(--ease),color .35s var(--ease),transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
+.btn .i{transition:transform .35s var(--ease)}
+.btn:hover .i.arr{transform:translateX(4px)}
+.btn-primary{background:var(--forest);color:#fff;box-shadow:0 14px 30px -14px rgba(46,74,59,.7)}
+.btn-primary:hover{background:var(--forest-2);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(38,42,40,.22);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--ink);background:#fff}
+.btn-light{background:#fff;color:var(--forest)}
+.btn-light:hover{background:var(--sage-soft);transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--sage-deep);outline-offset:3px;border-radius:8px}
+
+/* Header */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:box-shadow .4s,border-color .4s;padding-top:env(safe-area-inset-top,0px)}
+.hdr.scrolled{border-color:var(--line);box-shadow:0 10px 30px -20px rgba(0,0,0,.25)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand-mark{width:42px;height:42px;border-radius:50%;background:var(--forest);display:grid;place-items:center;color:#fff;flex:none}
+.brand-mark svg{width:24px;height:24px}
+.brand-txt{display:flex;flex-direction:column;line-height:1.05;min-width:0}
+.brand-txt small{font-size:.66rem;letter-spacing:.3em;font-weight:600;color:var(--sage-deep)}
+.brand-txt strong{font-size:1.12rem;letter-spacing:.2em;font-weight:700;color:var(--ink)}
+.nav{display:none;gap:4px}
+.nav a{text-decoration:none;font-size:1rem;font-weight:500;color:var(--ink-2);padding:10px 14px;border-radius:999px;transition:background .3s,color .3s}
+.nav a:hover{background:var(--cream-2);color:var(--ink)}
+.hdr-cta{display:none}
+.burger{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--line);background:#fff;display:grid;place-items:center;cursor:pointer;color:var(--ink);flex:none}
+.burger svg{width:24px;height:24px}
+@media(min-width:1060px){.nav{display:flex}.hdr-cta{display:inline-flex;min-height:50px;padding:0 22px}.burger{display:none}}
+.mnav{position:fixed;inset:0;z-index:60;background:var(--cream);display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 18px) var(--gutter) calc(env(safe-area-inset-bottom,0px) + 28px);transform:translateY(-100%);transition:transform .55s var(--ease);visibility:hidden}
+.mnav.open{transform:none;visibility:visible}
+.mnav-top{display:flex;justify-content:space-between;align-items:center;height:60px}
+.mnav nav{display:flex;flex-direction:column;margin-top:36px}
+.mnav nav a{font-size:1.9rem;font-weight:600;letter-spacing:-.02em;text-decoration:none;padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.mnav .btns{margin-top:auto;display:grid;gap:12px}
+
+/* Hero */
+.hero{padding-top:calc(78px + clamp(32px,6vw,72px));padding-bottom:clamp(60px,8vw,110px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-12vw;top:-10vw;width:62vw;height:62vw;max-width:900px;max-height:900px;border-radius:50%;background:radial-gradient(closest-side,rgba(167,184,160,.35),rgba(167,184,160,0));pointer-events:none}
+.hero-grid{display:grid;gap:52px;align-items:center;position:relative}
+@media(min-width:980px){.hero-grid{grid-template-columns:1.08fr .92fr;gap:72px}}
+.hero h1{font-size:clamp(2.35rem,5.6vw,4.7rem);line-height:1.02;letter-spacing:-.035em;margin-top:22px}
+.hero h1 em.s{display:inline-block}
+.hero .lead{margin-top:26px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.trust{display:flex;flex-wrap:wrap;gap:14px 28px;margin-top:44px;padding-top:28px;border-top:1px solid var(--line);max-width:600px}
+.trust-item{display:flex;align-items:center;gap:12px;font-size:.98rem;color:var(--ink-2);line-height:1.3}
+.trust-item b{display:block;color:var(--ink);font-size:1.05rem}
+.trust-ic{width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--forest);box-shadow:0 6px 18px -10px rgba(0,0,0,.25);flex:none}
+.stars{color:#C8A24A;letter-spacing:1px;font-size:.95rem}
+
+.hero-visual{position:relative;max-width:560px;width:100%;justify-self:center}
+.hero-frame{position:absolute;inset:26px -18px -18px 26px;border-radius:300px 300px var(--r-lg) var(--r-lg);background:var(--sage-soft)}
+.hero-img{position:relative;border-radius:300px 300px var(--r-lg) var(--r-lg);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow);background:var(--beige)}
+.hero-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:heroZoom 2.2s var(--ease) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.float{position:absolute;background:#fff;border-radius:var(--r-md);box-shadow:0 24px 50px -24px rgba(36,57,46,.45);padding:16px 18px;display:flex;align-items:center;gap:14px}
+.float-years{left:-28px;bottom:56px}
+.float-years .num{font-size:2.6rem;font-weight:700;letter-spacing:-.04em;color:var(--forest);line-height:1}
+.float-years .txt{font-size:.9rem;line-height:1.3;color:var(--ink-2)}
+.float-team{right:-18px;top:46px;flex-direction:column;align-items:flex-start;gap:8px}
+.float-team .lbl{font-size:.86rem;font-weight:600;color:var(--ink-2)}
+.avatars{display:flex}
+.avatars img{width:38px;height:38px;border-radius:50%;border:2.5px solid #fff;margin-left:-10px;object-fit:cover;background:var(--beige)}
+.avatars img:first-child{margin-left:0}
+@media(max-width:640px){.float-years{left:-6px;bottom:22px;padding:12px 14px}.float-years .num{font-size:2rem}.float-team{right:0;top:20px;padding:12px 14px}.avatars img{width:32px;height:32px}.hero-frame{inset:16px -8px -10px 16px}}
+
+/* Methods strip */
+.strip{background:var(--forest);color:#E9EFE5;overflow:hidden;padding-block:22px}
+.strip-track{display:flex;gap:44px;width:max-content;animation:marquee 45s linear infinite}
+.strip span{display:inline-flex;align-items:center;gap:44px;font-size:clamp(1.15rem,1.8vw,1.5rem);font-weight:500;white-space:nowrap}
+.strip span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--sage)}
+.strip em{font-family:"Instrument",Georgia,serif;font-style:italic;font-weight:400}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* About */
+.about-grid{display:grid;gap:56px;align-items:center}
+@media(min-width:980px){.about-grid{grid-template-columns:1fr 1fr;gap:88px}}
+.about-imgs{position:relative;padding-bottom:70px;padding-right:12%}
+.about-imgs .main{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/3.3;box-shadow:var(--shadow)}
+.about-imgs .main img{width:100%;height:100%;object-fit:cover}
+.about-imgs .sub{position:absolute;right:0;bottom:0;width:42%;aspect-ratio:3/4;border-radius:var(--r-md);overflow:hidden;border:8px solid var(--cream);box-shadow:var(--shadow)}
+.about-imgs .sub img{width:100%;height:100%;object-fit:cover}
+.about-imgs .tag{position:absolute;left:18px;top:18px;background:rgba(255,255,255,.94);border-radius:999px;padding:9px 16px;font-size:.88rem;font-weight:600;display:flex;gap:8px;align-items:center;color:var(--forest)}
+.about-txt .h2{margin-top:18px}
+.about-txt .lead{margin-top:24px}
+.checks{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:14px}
+@media(min-width:560px){.checks{grid-template-columns:1fr 1fr}}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:500;line-height:1.4}
+.checks li .i{color:#fff;background:var(--sage-deep);border-radius:50%;padding:4px;width:26px;height:26px;margin-top:-1px;stroke-width:2.5}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+.stat{background:#fff;border-radius:var(--r-md);padding:20px 16px}
+.stat b{display:block;font-size:clamp(1.9rem,3.4vw,2.6rem);letter-spacing:-.04em;color:var(--forest);line-height:1;font-weight:700}
+.stat span{display:block;margin-top:8px;font-size:.9rem;line-height:1.35;color:var(--ink-2)}
+
+/* Services */
+.services{background:var(--cream-2)}
+.svc-grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:640px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.svc-grid{grid-template-columns:repeat(4,1fr)}}
+.svc{position:relative;background:#fff;border-radius:var(--r-lg);padding:30px 28px 30px;display:flex;flex-direction:column;gap:14px;min-height:280px;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s var(--ease),background .5s var(--ease),color .5s}
+.svc::after{content:"";position:absolute;inset:auto -40% -60% auto;width:220px;height:220px;border-radius:50%;background:var(--sage-soft);transform:scale(.4);opacity:0;transition:transform .7s var(--ease),opacity .5s}
+.svc>*{position:relative;z-index:1}
+.svc-top{display:flex;justify-content:space-between;align-items:flex-start}
+.svc-num{font-size:.95rem;font-weight:600;color:var(--muted);letter-spacing:.06em}
+.svc-ic{width:58px;height:58px;border-radius:18px;background:var(--sage-soft);color:var(--forest);display:grid;place-items:center;transition:background .5s,color .5s,transform .5s var(--ease)}
+.svc-ic .i{width:28px;height:28px}
+.svc h3{font-size:1.38rem;letter-spacing:-.02em;margin-top:auto;line-height:1.2}
+.svc p{font-size:1rem;color:var(--ink-2);line-height:1.55}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.svc:hover::after{transform:scale(1);opacity:1}
+.svc:hover .svc-ic{background:var(--forest);color:#fff;transform:rotate(-6deg)}
+.svc.feature{background:var(--forest);color:#fff}
+.svc.feature h3,.svc.feature .svc-num{color:#fff}
+.svc.feature p{color:rgba(255,255,255,.8)}
+.svc.feature .svc-ic{background:rgba(255,255,255,.12);color:#fff}
+.svc.feature::after{background:rgba(255,255,255,.08)}
+.more{margin-top:20px;background:#fff;border-radius:var(--r-lg);display:grid;overflow:hidden}
+@media(min-width:900px){.more{grid-template-columns:.9fr 1.1fr}}
+.more-img{min-height:260px;position:relative}
+.more-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.more-body{padding:clamp(28px,4vw,52px)}
+.more-body h3{font-size:clamp(1.6rem,2.6vw,2.2rem)}
+.more-body>p{margin-top:12px;color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;background:var(--cream);border:1px solid var(--line);font-size:1rem;font-weight:500;transition:background .3s,border-color .3s}
+.chip:hover{background:var(--sage-soft);border-color:transparent}
+.chip .i{color:var(--sage-deep)}
+.chip.hl{background:var(--forest);color:#fff;border-color:var(--forest)}
+.chip.hl .i{color:var(--sage)}
+
+/* Groß & Klein */
+.duo{display:grid;gap:20px}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr}}
+.duo-card{position:relative;border-radius:var(--r-lg);overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.duo-img{aspect-ratio:16/11;overflow:hidden;position:relative}
+.duo-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.duo-card:hover .duo-img img{transform:scale(1.05)}
+.duo-label{position:absolute;left:20px;top:20px;background:rgba(255,255,255,.95);color:var(--forest);font-size:.82rem;letter-spacing:.16em;font-weight:700;text-transform:uppercase;padding:10px 16px;border-radius:999px}
+.duo-body{padding:clamp(26px,3.6vw,44px);display:flex;flex-direction:column;gap:16px;flex:1}
+.duo-body h3{font-size:clamp(1.8rem,3vw,2.5rem)}
+.duo-body p{color:var(--ink-2)}
+.duo-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
+.duo-tags span{font-size:.92rem;font-weight:600;padding:8px 14px;border-radius:999px;background:var(--cream-2);color:var(--forest)}
+.duo-card.kids{background:var(--sage-soft)}
+.duo-card.kids .duo-tags span{background:#fff}
+.kid-note{display:flex;gap:14px;align-items:center;background:#fff;border-radius:var(--r-md);padding:14px 18px;font-size:.98rem;font-weight:500;line-height:1.4}
+.kid-note b{font-size:1.9rem;color:var(--forest);letter-spacing:-.03em;line-height:1}
+
+/* Praxis */
+.praxis{background:var(--forest);color:#fff}
+.praxis .h2,.praxis h3{color:#fff}
+.praxis em.s{color:var(--sage)}
+.praxis .eyebrow{color:var(--sage)}
+.praxis .lead{color:rgba(255,255,255,.78)}
+.bento{display:grid;gap:14px;grid-auto-flow:dense;grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}
+@media(min-width:760px){.bento{grid-template-columns:repeat(4,1fr);grid-auto-rows:210px}}
+.bento button{all:unset;box-sizing:border-box;display:block;position:relative;border-radius:var(--r-md);overflow:hidden;cursor:zoom-in;background:var(--forest-2)}
+.bento button:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease),filter .6s}
+.bento button:hover img{transform:scale(1.06)}
+.bento figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.94);color:var(--ink);font-size:.85rem;font-weight:600;padding:7px 13px;border-radius:999px}
+.bento .b-tall{grid-row:span 2}
+.bento .b-wide{grid-column:span 2}
+@media(min-width:760px){.bento .b-big{grid-column:span 2;grid-row:span 2}}
+.team-row{margin-top:clamp(40px,5vw,64px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding:26px clamp(22px,3vw,36px);border:1px solid rgba(255,255,255,.16);border-radius:var(--r-lg)}
+.team-row .avatars img{width:62px;height:62px;border-color:var(--forest);margin-left:-14px}
+.team-row .avatars img:first-child{margin-left:0}
+@media(max-width:560px){.team-row .avatars img{width:44px;height:44px;margin-left:-10px}}
+.team-row h3{font-size:1.5rem}
+.team-row p{color:rgba(255,255,255,.75);font-size:1rem;margin-top:4px}
+
+/* Kontakt */
+.contact-grid{display:grid;gap:20px}
+@media(min-width:980px){.contact-grid{grid-template-columns:1fr 1fr}}
+.c-card{background:#fff;border-radius:var(--r-lg);padding:clamp(26px,3.6vw,44px)}
+.c-list{display:grid;gap:4px;margin-top:8px}
+.c-row{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.c-row:last-child{border-bottom:0}
+.c-row .ic{width:50px;height:50px;border-radius:16px;background:var(--sage-soft);color:var(--forest);display:grid;place-items:center;flex:none;transition:background .3s,color .3s}
+a.c-row:hover .ic{background:var(--forest);color:#fff}
+.c-row small{display:block;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.c-row strong{display:block;font-size:1.22rem;font-weight:600;line-height:1.35;margin-top:2px;word-break:break-word}
+.c-row .note{display:block;color:var(--ink-2);font-size:.98rem;margin-top:4px}
+.hint{display:flex;gap:12px;align-items:flex-start;background:var(--cream-2);border-radius:var(--r-sm);padding:14px 16px;font-size:1rem;line-height:1.45;margin-top:12px}
+.hint .i{color:var(--sage-deep);margin-top:2px}
+.hours{width:100%;border-collapse:collapse;margin-top:18px;font-size:1.08rem}
+.hours td{padding:13px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{color:var(--forest)}
+.hours tr.today td:first-child::after{content:" · heute";font-weight:500;color:var(--sage-deep)}
+.status{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;font-size:.92rem;font-weight:600;background:var(--cream-2)}
+.status i{width:9px;height:9px;border-radius:50%;background:#b9b2a5}
+.status.open{background:#E3EEDD;color:#2F5B33}
+.status.open i{background:#3E8E4A;box-shadow:0 0 0 4px rgba(62,142,74,.18)}
+.c-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.c-head h3{font-size:1.5rem}
+.c-btns{display:grid;gap:10px;margin-top:26px}
+@media(min-width:560px){.c-btns{grid-template-columns:repeat(3,1fr)}}
+.c-btns .btn{padding:0 16px}
+.map{margin-top:20px;border-radius:var(--r-lg);overflow:hidden;position:relative;width:100%;height:clamp(360px,42vw,520px);background:var(--beige)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.35) sepia(.08)}
+.map-consent{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;background:linear-gradient(rgba(231,222,207,.82),rgba(231,222,207,.92)),url(assets/physio-diesmann/praxis-fenster.webp) center/cover}
+.map-consent>div{max-width:440px;display:grid;gap:14px;justify-items:center}
+.map-consent .pin{width:64px;height:64px;border-radius:50%;background:var(--forest);color:#fff;display:grid;place-items:center}
+.map-consent p{font-size:.95rem;color:var(--ink-2)}
+.map-consent strong{font-size:1.25rem}
+
+/* Footer */
+.ftr{background:var(--forest-2);color:rgba(255,255,255,.78);padding-block:clamp(64px,8vw,96px) calc(36px + env(safe-area-inset-bottom,0px));font-size:1rem}
+.ftr-grid{display:grid;gap:40px}
+@media(min-width:860px){.ftr-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.ftr .brand-txt strong{color:#fff}
+.ftr .brand-txt small{color:var(--sage)}
+.ftr .brand-mark{background:var(--sage);color:var(--forest-2)}
+.ftr h4{margin:0 0 14px;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);font-weight:600}
+.ftr a{text-decoration:none}
+.ftr a:hover{color:#fff}
+.ftr ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.ftr-big{font-size:clamp(2.6rem,10vw,9rem);font-weight:700;letter-spacing:-.05em;line-height:.9;color:rgba(255,255,255,.07);margin-top:56px;white-space:nowrap;overflow:hidden}
+.ftr-bottom{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;border-top:1px solid rgba(255,255,255,.12);padding-top:24px;margin-top:20px;font-size:.92rem}
+.ftr-bottom button{all:unset;cursor:pointer;margin-right:20px}
+.ftr-bottom button:hover{color:#fff;text-decoration:underline}
+
+/* Mobile action bar */
+.mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-radius:999px;box-shadow:0 18px 40px -16px rgba(0,0,0,.35);transform:translateY(140%);transition:transform .5s var(--ease)}
+.mbar.show{transform:none}
+.mbar .btn{min-height:50px;font-size:.98rem;padding:0 12px}
+@media(min-width:1060px){.mbar{display:none}}
+
+/* Modals & lightbox */
+.modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:20px;background:rgba(20,30,24,.55);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.modal.open{opacity:1;visibility:visible}
+.modal-box{background:var(--cream);border-radius:var(--r-lg);max-width:720px;width:100%;max-height:86vh;overflow:auto;padding:clamp(26px,4vw,48px);position:relative;font-size:1.02rem}
+.modal-box h2{font-size:2rem;margin-bottom:18px}
+.modal-box h3{font-size:1.12rem;margin:22px 0 6px}
+.modal-box p{color:var(--ink-2);margin-bottom:8px}
+.x{position:absolute;right:16px;top:16px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
+.lb{position:fixed;inset:0;z-index:90;background:rgba(18,26,21,.92);display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.lb.open{opacity:1;visibility:visible}
+.lb img{max-height:82vh;width:auto;border-radius:var(--r-md)}
+.lb p{color:#fff;text-align:center;margin-top:14px}
+.lb .x{position:fixed}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-nav" viewBox="0 0 24 24"><path d="m3 11 19-9-9 19-2-8-8-2z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16"/><path d="M4 16h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></symbol>
+    <symbol id="i-entry" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="m10 17 5-5-5-5"/><path d="M15 12H3"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+    <!-- service icons -->
+    <symbol id="s-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+    <symbol id="s-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0"/><path d="M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol>
+    <symbol id="s-baby" viewBox="0 0 24 24"><path d="M9 12h.01"/><path d="M15 12h.01"/><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></symbol>
+    <symbol id="s-person" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="1.8"/><path d="m9 21 3-7 3 7"/><path d="m5 9 7 2 7-2"/><path d="M12 11v3"/></symbol>
+    <symbol id="s-spiral" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M12 8v4l2.5 2.5"/></symbol>
+    <symbol id="s-drop" viewBox="0 0 24 24"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></symbol>
+    <symbol id="s-spine" viewBox="0 0 24 24"><path d="M12 2c-3.5 3 3.5 5 0 10s3.5 7 0 10"/><path d="M8 5h3"/><path d="M13 9h3"/><path d="M8 14h3"/><path d="M13 19h3"/></symbol>
+    <symbol id="s-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14.5s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01"/><path d="M15 9h.01"/></symbol>
+    <symbol id="s-dumbbell" viewBox="0 0 24 24"><path d="M6.5 6.5v11"/><path d="M17.5 6.5v11"/><path d="M3.5 9v6"/><path d="M20.5 9v6"/><path d="M6.5 12h11"/></symbol>
+    <symbol id="s-foot" viewBox="0 0 24 24"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/></symbol>
+    <symbol id="s-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+    <symbol id="s-back" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M12 6v8"/><path d="M8 22l4-8 4 8"/><path d="M7 10h10"/></symbol>
+  </defs>
+</svg>
+
+<!-- HEADER -->
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Physiotherapie Diesmann – zum Seitenanfang">
+      <span class="brand-mark"><svg class="i" viewBox="0 0 24 24" style="width:24px;height:24px"><use href="#i-leaf"/></svg></span>
+      <span class="brand-txt"><small>PHYSIOTHERAPIE</small><strong>DIESMANN</strong></span>
+    </a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="#ueber-uns">Über uns</a>
+      <a href="#leistungen">Leistungen</a>
+      <a href="#gross-klein">Kinder &amp; Erwachsene</a>
+      <a href="#praxis">Praxis</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a href="tel:+49230423222" class="btn btn-primary hdr-cta"><svg class="i"><use href="#i-phone"/></svg>02304 23222</a>
+    <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mnav"><svg class="i"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" aria-hidden="true">
+  <div class="mnav-top">
+    <span class="brand"><span class="brand-mark"><svg class="i" viewBox="0 0 24 24" style="width:24px;height:24px"><use href="#i-leaf"/></svg></span><span class="brand-txt"><small>PHYSIOTHERAPIE</small><strong>DIESMANN</strong></span></span>
+    <button class="burger" id="mclose" aria-label="Menü schließen" style="display:grid"><svg class="i"><use href="#i-x"/></svg></button>
+  </div>
+  <nav aria-label="Mobile Navigation">
+    <a href="#ueber-uns">Über uns <svg class="i"><use href="#i-arrow"/></svg></a>
+    <a href="#leistungen">Leistungen <svg class="i"><use href="#i-arrow"/></svg></a>
+    <a href="#gross-klein">Kinder &amp; Erwachsene <svg class="i"><use href="#i-arrow"/></svg></a>
+    <a href="#praxis">Unsere Praxis <svg class="i"><use href="#i-arrow"/></svg></a>
+    <a href="#kontakt">Kontakt <svg class="i"><use href="#i-arrow"/></svg></a>
+  </nav>
+  <div class="btns">
+    <a href="tel:+49230423222" class="btn btn-primary"><svg class="i"><use href="#i-phone"/></svg>02304 23222 anrufen</a>
+    <a href="mailto:info@praxis-diesmann.de" class="btn btn-ghost"><svg class="i"><use href="#i-mail"/></svg>E-Mail schreiben</a>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- 1 HERO -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow rv">Physiotherapie in Schwerte</span>
+      <h1 id="hero-h" class="rv d1">Bewegung zurückgewinnen. <em class="s">Lebensqualität</em> stärken.</h1>
+      <p class="lead rv d2">Individuelle Physiotherapie für Erwachsene und Kinder – persönlich, kompetent und mit langjähriger Erfahrung.</p>
+      <div class="hero-btns rv d3">
+        <a href="#kontakt" class="btn btn-primary">Termin vereinbaren <svg class="i arr"><use href="#i-arrow"/></svg></a>
+        <a href="#leistungen" class="btn btn-ghost">Unsere Leistungen</a>
+      </div>
+      <div class="trust rv d3">
+        <div class="trust-item"><span class="trust-ic"><svg class="i"><use href="#i-award"/></svg></span><span><b>Über 23 Jahre</b>Erfahrung in der Physiotherapie</span></div>
+        <a class="trust-item" style="text-decoration:none" href="https://www.google.com/maps/search/?api=1&amp;query=Physiotherapie+Diesmann+Postplatz+4+Schwerte" target="_blank" rel="noopener"><span class="trust-ic"><svg class="i" style="fill:#C8A24A;stroke:#C8A24A"><use href="#i-star"/></svg></span><span><b>4,4 <span class="stars" aria-hidden="true">★★★★★</span></b>Google · 7 Rezensionen</span></a>
+      </div>
+    </div>
+
+    <div class="hero-visual rv d2">
+      <div class="hero-frame" aria-hidden="true"></div>
+      <div class="hero-img">
+        <img src="assets/physio-diesmann/hero.webp" width="1250" height="1333" alt="Physiotherapeut mobilisiert die Schulter einer Patientin" fetchpriority="high">
+      </div>
+      <div class="float float-years">
+        <span class="num">23+</span>
+        <span class="txt">Jahre Praxis&shy;erfahrung<br>in Schwerte</span>
+      </div>
+      <div class="float float-team">
+        <span class="lbl">Für Groß &amp; Klein</span>
+        <div class="avatars">
+          <img src="assets/physio-diesmann/team-1.webp" alt="" width="38" height="38">
+          <img src="assets/physio-diesmann/team-3.webp" alt="" width="38" height="38">
+          <img src="assets/physio-diesmann/team-6.webp" alt="" width="38" height="38">
+          <img src="assets/physio-diesmann/team-7.webp" alt="" width="38" height="38">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true">
+  <div class="strip-track">
+    <span>Krankengymnastik</span><span><em>Manuelle Therapie</em></span><span>Vojta</span><span><em>Bobath</em></span><span>PNF</span><span><em>Lymphdrainage</em></span><span>Skoliose-Therapie</span><span><em>CMD</em></span><span>Hausbesuche</span>
+    <span>Krankengymnastik</span><span><em>Manuelle Therapie</em></span><span>Vojta</span><span><em>Bobath</em></span><span>PNF</span><span><em>Lymphdrainage</em></span><span>Skoliose-Therapie</span><span><em>CMD</em></span><span>Hausbesuche</span>
+  </div>
+</div>
+
+<!-- 2 ÜBER UNS -->
+<section class="sec" id="ueber-uns" aria-labelledby="about-h">
+  <div class="wrap about-grid">
+    <div class="about-imgs rv">
+      <div class="main"><img src="assets/physio-diesmann/praxis-behandlung.webp" width="960" height="720" alt="Behandlung auf der Therapieliege in der Praxis Diesmann" loading="lazy"></div>
+      <div class="sub"><img src="assets/physio-diesmann/gebaeude.webp" width="900" height="1200" alt="Praxisgebäude am Postplatz 4 in Schwerte mit der Neuen Apotheke" loading="lazy"></div>
+      <span class="tag"><svg class="i"><use href="#i-pin"/></svg>Postplatz 4 · Schwerte</span>
+    </div>
+    <div class="about-txt">
+      <span class="eyebrow rv">Über uns</span>
+      <h2 class="h2 rv d1" id="about-h">Persönlich. Kompetent.<br><em class="s">Für Sie da.</em></h2>
+      <p class="lead rv d2">Seit rund 23 Jahren begleiten wir Menschen in Schwerte zurück zu mehr Beweglichkeit. Unser Team behandelt Erwachsene, Kinder und Säuglinge – mit Zeit, Ruhe und einer Therapie, die genau zu Ihnen passt.</p>
+      <ul class="checks rv d2">
+        <li><svg class="i"><use href="#i-check"/></svg>Langjährige Erfahrung</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Individuelle Betreuung</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Herzliches, eingespieltes Team</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Hausbesuche möglich</li>
+      </ul>
+      <div class="stats rv d3">
+        <div class="stat"><b data-count="23">23</b><span>Jahre Praxis in Schwerte</span></div>
+        <div class="stat"><b data-count="13" data-plus>13+</b><span>Jahre Schwerpunkt Vojta</span></div>
+        <div class="stat"><b data-count="15">15</b><span>Therapie&shy;formen</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 LEISTUNGEN -->
+<section class="sec services" id="leistungen" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="sec-head split">
+      <div>
+        <span class="eyebrow rv">Unsere Therapieleistungen</span>
+        <h2 class="h2 rv d1" id="svc-h" style="margin-top:18px">Die richtige Therapie <em class="s">für jeden Anspruch.</em></h2>
+      </div>
+      <p class="lead rv d2">Von klassischer Krankengymnastik bis zu spezialisierten neurologischen Konzepten – wir beraten Sie gern, welche Behandlung zu Ihnen passt.</p>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc rv"><div class="svc-top"><span class="svc-ic"><svg class="i"><use href="#s-activity"/></svg></span><span class="svc-num">01</span></div><h3>Physiotherapie &amp; Krankengymnastik</h3><p>Gezielte Übungen für Kraft, Beweglichkeit und schmerzfreie Bewegung.</p></article>
+      <article class="svc rv d1"><div class="svc-top"><span class="svc-ic"><svg class="i"><use href="#s-hand"/></svg></span><span class="svc-num">02</span></div><h3>Manuelle Therapie</h3><p>Sanfte Handgriffe lösen Blockaden an Gelenken und Wirbelsäule.</p></article>
+      <article class="svc feature rv d2"><div class="svc-top"><span class="svc-ic"><svg class="i"><use href="#s-baby"/></svg></span><span class="svc-num">03 · Schwerpunkt</span></div><h3>Vojta-Therapie</h3><p>Reflexfortbewegung für Säuglinge, Kinder und Erwachsene – seit über 13 Jahren unser Schwerpunkt.</p></article>
+      <article class="svc rv d3"><div class="svc-top"><span class="svc-ic"><svg class="i"><use href="#s-person"/></svg></span><span class="svc-num">04</span></div><h3>Bobath-Therapie</h3><p>Für neurologische Erkrankungen – etwa nach einem Schlaganfall.</p></article>
+      <article class="svc rv"><div class="svc-top"><span class="svc-ic"><svg class="i"><use href="#s-spiral"/></svg></span><span class="svc-num">05</span></div><h3>PNF</h3><p>Fördert Muskelspannung, motorische Kontrolle und Mobilität.</p></article>
+      <article class="svc rv d1"><div class="svc-top"><span class="svc-ic"><svg class="i"><use href="#s-drop"/></svg></span><span class="svc-num">06</span></div><h3>Manuelle Lymph&shy;drainage</h3><p>Entstauende Behandlung, die Schwellungen sanft reduziert.</p></article>
+      <article class="svc rv d2"><div class="svc-top"><span class="svc-ic"><svg class="i"><use href="#s-spine"/></svg></span><span class="svc-num">07</span></div><h3>Skoliose-Therapie</h3><p>Haltung aufrichten und die Wirbelsäule gezielt stabilisieren.</p></article>
+      <article class="svc rv d3"><div class="svc-top"><span class="svc-ic"><svg class="i"><use href="#s-smile"/></svg></span><span class="svc-num">08</span></div><h3>CMD-Behandlung</h3><p>Entlastung bei Kiefer&shy;gelenks&shy;beschwerden und Verspannungen.</p></article>
+    </div>
+
+    <div class="more rv">
+      <div class="more-img"><img src="assets/physio-diesmann/band.webp" width="1800" height="1200" alt="Therapeut begleitet eine Übung mit dem Theraband" loading="lazy"></div>
+      <div class="more-body">
+        <span class="eyebrow">Weitere Angebote</span>
+        <h3 style="margin-top:14px">Und noch mehr für <em class="s">Ihre Gesundheit.</em></h3>
+        <p>Ergänzende Behandlungen – in der Praxis oder bei Ihnen zu Hause.</p>
+        <div class="chips">
+          <span class="chip"><svg class="i"><use href="#s-dumbbell"/></svg>Muskelaufbautraining</span>
+          <span class="chip"><svg class="i"><use href="#s-back"/></svg>Rückenschule</span>
+          <span class="chip"><svg class="i"><use href="#s-flame"/></svg>Massagen &amp; Fango</span>
+          <span class="chip"><svg class="i"><use href="#s-foot"/></svg>3D-Fußtherapie nach Zukunft-Huber</span>
+          <span class="chip hl"><svg class="i"><use href="#i-home"/></svg>Hausbesuche</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 GROSS & KLEIN -->
+<section class="sec" id="gross-klein" aria-labelledby="gk-h">
+  <div class="wrap">
+    <div class="sec-head" style="text-align:center;justify-items:center">
+      <span class="eyebrow rv">Für Groß und Klein</span>
+      <h2 class="h2 rv d1" id="gk-h">Therapie in jedem <em class="s">Lebensalter.</em></h2>
+    </div>
+    <div class="duo">
+      <article class="duo-card rv">
+        <div class="duo-img"><img src="assets/physio-diesmann/adults.webp" width="1200" height="1066" alt="Physiotherapeut begleitet eine Patientin beim Krafttraining mit Hanteln" loading="lazy"><span class="duo-label">Erwachsene</span></div>
+        <div class="duo-body">
+          <h3>Wieder <em class="s">schmerzfrei</em> bewegen.</h3>
+          <p>Individuelle Betreuung bei Beschwerden des Bewegungsapparates, neurologischen Erkrankungen oder nach Verletzungen und Operationen.</p>
+          <div class="duo-tags"><span>Rücken &amp; Gelenke</span><span>Nach Schlaganfall</span><span>Nach Verletzungen</span><span>Lymphödem</span></div>
+        </div>
+      </article>
+      <article class="duo-card kids rv d1">
+        <div class="duo-img"><img src="assets/physio-diesmann/kids.webp" width="1200" height="1011" alt="Therapeutin übt mit einem Kind mit dem Theraband" loading="lazy"><span class="duo-label">Kinder &amp; Säuglinge</span></div>
+        <div class="duo-body">
+          <h3>Mit <em class="s">Geduld</em> und viel Gefühl.</h3>
+          <p>Spezialisierte Physiotherapie mit Methoden wie Vojta und Bobath – in einem kindgerechten Behandlungsraum, in dem sich auch die Kleinsten wohlfühlen.</p>
+          <div class="kid-note"><b>13+</b><span>Jahre Erfahrung in der Behandlung von Kindern und Säuglingen nach Vojta</span></div>
+          <div class="duo-tags"><span>Vojta</span><span>Bobath</span><span>Haltung &amp; Skoliose</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5 PRAXIS -->
+<section class="sec praxis" id="praxis" aria-labelledby="praxis-h">
+  <div class="wrap">
+    <div class="sec-head split">
+      <div>
+        <span class="eyebrow rv">Unsere Praxis</span>
+        <h2 class="h2 rv d1" id="praxis-h" style="margin-top:18px">Ein Ort für <em class="s">Ihre Gesundheit.</em></h2>
+      </div>
+      <p class="lead rv d2">Helle Räume, moderne Ausstattung und ein eigener Kinderbereich – mitten in Schwerte, im 1. Stock über der Neuen Apotheke.</p>
+    </div>
+    <div class="bento">
+      <button class="b-big rv" data-lb="assets/physio-diesmann/praxis-raum.webp" data-cap="Großer Übungsraum"><figure style="margin:0;height:100%"><img src="assets/physio-diesmann/praxis-raum.webp" width="960" height="720" alt="Heller Übungsraum mit Sprossenwand, Gymnastikbällen und Matten" loading="lazy"><figcaption>Übungsraum</figcaption></figure></button>
+      <button class="b-tall rv d1" data-lb="assets/physio-diesmann/praxis-training.webp" data-cap="Gerätetraining"><figure style="margin:0;height:100%"><img src="assets/physio-diesmann/praxis-training.webp" width="900" height="1212" alt="Laufband und Ergometer im Trainingsbereich" loading="lazy"><figcaption>Training</figcaption></figure></button>
+      <button class="rv d2" data-lb="assets/physio-diesmann/praxis-kinderraum.webp" data-cap="Unser Kinderbehandlungsraum"><figure style="margin:0;height:100%"><img src="assets/physio-diesmann/praxis-kinderraum.webp" width="960" height="720" alt="Kindgerecht gestalteter Behandlungsraum" loading="lazy"><figcaption>Kinderraum</figcaption></figure></button>
+      <button class="rv d3" data-lb="assets/physio-diesmann/praxis-liege.webp" data-cap="Behandlungsraum"><figure style="margin:0;height:100%"><img src="assets/physio-diesmann/praxis-liege.webp" width="960" height="720" alt="Behandlungsraum mit Therapieliege" loading="lazy"><figcaption>Behandlung</figcaption></figure></button>
+      <button class="b-wide rv" data-lb="assets/physio-diesmann/praxis-wartebereich.webp" data-cap="Empfang &amp; Wartebereich"><figure style="margin:0;height:100%"><img src="assets/physio-diesmann/praxis-wartebereich.webp" width="960" height="720" alt="Wartebereich der Praxis" loading="lazy"><figcaption>Wartebereich</figcaption></figure></button>
+      <button class="b-wide rv d1" data-lb="assets/physio-diesmann/praxis-fenster.webp" data-cap="Unsere Praxis am Postplatz"><figure style="margin:0;height:100%"><img src="assets/physio-diesmann/praxis-fenster.webp" width="1200" height="900" alt="Praxisfenster mit Beschriftung Praxis Diesmann" loading="lazy"><figcaption>Postplatz 4</figcaption></figure></button>
+    </div>
+
+    <div class="team-row rv">
+      <div>
+        <h3>Unser Team</h3>
+        <p>Erfahrene Therapeutinnen und Therapeuten – von Frauen geführt, mit Herz für jeden Patienten.</p>
+      </div>
+      <div class="avatars">
+        <img src="assets/physio-diesmann/team-1.webp" alt="Teammitglied" width="62" height="62" loading="lazy">
+        <img src="assets/physio-diesmann/team-2.webp" alt="Teammitglied" width="62" height="62" loading="lazy">
+        <img src="assets/physio-diesmann/team-3.webp" alt="Teammitglied" width="62" height="62" loading="lazy">
+        <img src="assets/physio-diesmann/team-4.webp" alt="Teammitglied" width="62" height="62" loading="lazy">
+        <img src="assets/physio-diesmann/team-5.webp" alt="Teammitglied" width="62" height="62" loading="lazy">
+        <img src="assets/physio-diesmann/team-6.webp" alt="Teammitglied" width="62" height="62" loading="lazy">
+        <img src="assets/physio-diesmann/team-7.webp" alt="Teammitglied" width="62" height="62" loading="lazy">
+        <img src="assets/physio-diesmann/team-8.webp" alt="Teammitglied" width="62" height="62" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 KONTAKT -->
+<section class="sec" id="kontakt" aria-labelledby="kontakt-h">
+  <div class="wrap">
+    <div class="sec-head split">
+      <div>
+        <span class="eyebrow rv">Kontakt &amp; Termine</span>
+        <h2 class="h2 rv d1" id="kontakt-h" style="margin-top:18px">Wir sind gerne <em class="s">für Sie da.</em></h2>
+      </div>
+      <p class="lead rv d2">Rufen Sie uns einfach an – wir finden gemeinsam einen passenden Termin, auch für Hausbesuche.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="c-card rv">
+        <h3 style="font-size:1.5rem">Physiotherapie Diesmann</h3>
+        <div class="c-list">
+          <a class="c-row" href="tel:+49230423222"><span class="ic"><svg class="i"><use href="#i-phone"/></svg></span><span><small>Telefon</small><strong>02304 23222</strong><span class="note">Fax 02304 237288</span></span></a>
+          <a class="c-row" href="mailto:info@praxis-diesmann.de"><span class="ic"><svg class="i"><use href="#i-mail"/></svg></span><span><small>E-Mail</small><strong>info@praxis-diesmann.de</strong></span></a>
+          <a class="c-row" href="https://www.google.com/maps/dir/?api=1&amp;destination=Postplatz+4,+58239+Schwerte" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-pin"/></svg></span><span><small>Adresse</small><strong>Postplatz 4, 58239 Schwerte</strong><span class="note">1. Etage, Neue Apotheke</span></span></a>
+        </div>
+        <div class="hint"><svg class="i"><use href="#i-entry"/></svg><span><b>Praxiseingang:</b> Bahnhofstraße, gegenüber der Sparkasse.</span></div>
+      </div>
+
+      <div class="c-card rv d1">
+        <div class="c-head"><h3>Öffnungszeiten</h3><span class="status" id="status"><i></i><span>Öffnungszeiten</span></span></div>
+        <table class="hours" aria-label="Öffnungszeiten">
+          <tbody>
+            <tr data-d="1"><td>Montag</td><td>09:00 – 18:00</td></tr>
+            <tr data-d="2"><td>Dienstag</td><td>09:00 – 18:00</td></tr>
+            <tr data-d="3"><td>Mittwoch</td><td>09:00 – 18:00</td></tr>
+            <tr data-d="4"><td>Donnerstag</td><td>09:00 – 18:00</td></tr>
+            <tr data-d="5"><td>Freitag</td><td>09:00 – 18:00</td></tr>
+            <tr data-d="6"><td>Samstag &amp; Sonntag</td><td style="color:var(--muted)">Geschlossen</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:14px;color:var(--ink-2);font-size:1rem;display:flex;gap:10px;align-items:center"><svg class="i" style="color:var(--sage-deep)"><use href="#i-clock"/></svg>Zusätzliche Termine nach Vereinbarung.</p>
+      </div>
+    </div>
+
+    <div class="c-btns rv">
+      <a href="tel:+49230423222" class="btn btn-primary"><svg class="i"><use href="#i-phone"/></svg>Jetzt anrufen</a>
+      <a href="mailto:info@praxis-diesmann.de?subject=Terminanfrage" class="btn btn-ghost"><svg class="i"><use href="#i-mail"/></svg>E-Mail schreiben</a>
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Postplatz+4,+58239+Schwerte" target="_blank" rel="noopener" class="btn btn-ghost"><svg class="i"><use href="#i-nav"/></svg>Route planen</a>
+    </div>
+
+    <div class="map rv" id="map">
+      <div class="map-consent">
+        <div>
+          <span class="pin"><svg class="i" style="width:28px;height:28px"><use href="#i-pin"/></svg></span>
+          <strong>Postplatz 4 · Schwerte</strong>
+          <p>Mit dem Laden der Karte werden Daten an Google übertragen.</p>
+          <button class="btn btn-primary" id="loadMap" type="button">Karte anzeigen</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- 7 FOOTER -->
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <span class="brand"><span class="brand-mark"><svg class="i" viewBox="0 0 24 24" style="width:24px;height:24px"><use href="#i-leaf"/></svg></span><span class="brand-txt"><small>PHYSIOTHERAPIE</small><strong>DIESMANN</strong></span></span>
+        <p style="margin-top:18px;max-width:22em">Individuelle Physiotherapie für Erwachsene, Kinder und Säuglinge in Schwerte.</p>
+      </div>
+      <div><h4>Adresse</h4><p>Postplatz 4<br>58239 Schwerte<br>1. Etage, Neue Apotheke</p></div>
+      <div><h4>Kontakt</h4><ul><li><a href="tel:+49230423222">02304 23222</a></li><li><a href="mailto:info@praxis-diesmann.de">info@praxis-diesmann.de</a></li></ul></div>
+      <div><h4>Öffnungszeiten</h4><p>Mo – Fr 09:00 – 18:00<br>und nach Vereinbarung</p></div>
+    </div>
+    <div class="ftr-big" aria-hidden="true">Diesmann</div>
+    <div class="ftr-bottom">
+      <span>© <span id="yr">2026</span> Physiotherapie Diesmann</span>
+      <span><button type="button" data-modal="impressum">Impressum</button><button type="button" data-modal="datenschutz">Datenschutz</button></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a href="tel:+49230423222" class="btn btn-primary"><svg class="i"><use href="#i-phone"/></svg>Anrufen</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Postplatz+4,+58239+Schwerte" target="_blank" rel="noopener" class="btn btn-ghost"><svg class="i"><use href="#i-nav"/></svg>Route</a>
+</div>
+
+<!-- Modals -->
+<div class="modal" id="impressum" role="dialog" aria-modal="true" aria-labelledby="imp-h">
+  <div class="modal-box">
+    <button class="x" data-close aria-label="Schließen"><svg class="i"><use href="#i-x"/></svg></button>
+    <h2 id="imp-h">Impressum</h2>
+    <h3>Angaben gemäß § 5 DDG</h3>
+    <p>Physiotherapie Diesmann<br>Inhaberin: Hanna Diesmann<br>Einzelunternehmen<br>Postplatz 4, 58239 Schwerte</p>
+    <h3>Kontakt</h3>
+    <p>Telefon: 02304 23222<br>Fax: 02304 237288<br>E-Mail: info@praxis-diesmann.de</p>
+    <h3>Berufsbezeichnung</h3>
+    <p>Physiotherapeutin (verliehen in der Bundesrepublik Deutschland). Es gilt das Masseur- und Physiotherapeutengesetz (MPhG).</p>
+    <h3>Haftung für Links</h3>
+    <p>Trotz sorgfältiger inhaltlicher Kontrolle übernehmen wir keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich.</p>
+    <h3>Streitbeilegung</h3>
+    <p>Wir sind nicht bereit oder verpflichtet, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+  </div>
+</div>
+<div class="modal" id="datenschutz" role="dialog" aria-modal="true" aria-labelledby="ds-h">
+  <div class="modal-box">
+    <button class="x" data-close aria-label="Schließen"><svg class="i"><use href="#i-x"/></svg></button>
+    <h2 id="ds-h">Datenschutz</h2>
+    <h3>Verantwortliche Stelle</h3>
+    <p>Physiotherapie Diesmann, Postplatz 4, 58239 Schwerte, info@praxis-diesmann.de</p>
+    <h3>Hosting &amp; Schriften</h3>
+    <p>Diese Website lädt Schriften und Bilder ausschließlich vom eigenen Server. Es werden keine Tracking- oder Analyse-Dienste eingesetzt und keine Cookies gesetzt.</p>
+    <h3>Google Maps</h3>
+    <p>Die Karte wird erst nach Ihrem Klick auf „Karte anzeigen“ geladen. Dabei werden Daten (u. a. Ihre IP-Adresse) an Google übertragen. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO).</p>
+    <h3>Kontaktaufnahme</h3>
+    <p>Wenn Sie uns per Telefon oder E-Mail kontaktieren, verarbeiten wir Ihre Angaben zur Bearbeitung Ihrer Anfrage und Terminvergabe.</p>
+    <h3>Ihre Rechte</h3>
+    <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Beschwerde bei einer Aufsichtsbehörde.</p>
+    <p style="margin-top:16px;font-size:.9rem"><i>Entwurf – vor Veröffentlichung juristisch prüfen.</i></p>
+  </div>
+</div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Bildansicht">
+  <button class="x" data-close aria-label="Schließen"><svg class="i"><use href="#i-x"/></svg></button>
+  <figure style="margin:0"><img id="lbImg" src="" alt=""><p id="lbCap"></p></figure>
+</div>
+
+<script>
+(()=>{
+  const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+  // header + mobile bar
+  const hdr=$('#hdr'), mbar=$('#mbar');
+  const onScroll=()=>{const y=scrollY;hdr.classList.toggle('scrolled',y>10);mbar.classList.toggle('show',y>500)};
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // mobile nav
+  const mnav=$('#mnav'), burger=$('#burger');
+  const setNav=o=>{mnav.classList.toggle('open',o);mnav.setAttribute('aria-hidden',!o);burger.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''};
+  burger.onclick=()=>setNav(true); $('#mclose').onclick=()=>setNav(false);
+  $$('#mnav a').forEach(a=>a.addEventListener('click',()=>setNav(false)));
+
+  // reveal
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  $$('.rv').forEach(el=>io.observe(el));
+
+  // counters
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cio=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting)return; cio.unobserve(e.target);
+    const el=e.target,n=+el.dataset.count,plus='plus' in el.dataset?'+':'';
+    if(reduce)return;
+    const t0=performance.now();const tick=t=>{const p=Math.min(1,(t-t0)/1400);el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+(p===1?plus:'');if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick);
+  }),{threshold:.6});
+  $$('[data-count]').forEach(el=>cio.observe(el));
+
+  // opening status (Europe/Berlin)
+  try{
+    const parts=new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    const wd={Mo:1,Di:2,Mi:3,Do:4,Fr:5,Sa:6,So:0}[parts.find(p=>p.type==='weekday').value.slice(0,2)];
+    const h=+parts.find(p=>p.type==='hour').value, m=+parts.find(p=>p.type==='minute').value, t=h*60+m;
+    const row=$(`.hours tr[data-d="${wd===0?6:wd}"]`); row&&row.classList.add('today');
+    const open=wd>=1&&wd<=5&&t>=540&&t<1080;
+    const st=$('#status'); st.classList.toggle('open',open);
+    st.querySelector('span').textContent=open?'Jetzt geöffnet':'Derzeit geschlossen';
+  }catch(e){}
+
+  // map consent
+  $('#loadMap').onclick=()=>{$('#map').innerHTML='<iframe title="Karte: Physiotherapie Diesmann, Postplatz 4, Schwerte" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Physiotherapie+Diesmann,+Postplatz+4,+58239+Schwerte&z=17&output=embed"></iframe>'};
+
+  // modals
+  let lastFocus;
+  const open=el=>{lastFocus=document.activeElement;el.classList.add('open');document.body.style.overflow='hidden';el.querySelector('[data-close]').focus()};
+  const close=el=>{el.classList.remove('open');document.body.style.overflow='';lastFocus&&lastFocus.focus()};
+  $$('[data-modal]').forEach(b=>b.onclick=()=>open($('#'+b.dataset.modal)));
+  $$('.modal,.lb').forEach(m=>{m.addEventListener('click',e=>{if(e.target===m||e.target.closest('[data-close]'))close(m)})});
+  addEventListener('keydown',e=>{if(e.key==='Escape'){$$('.modal.open,.lb.open').forEach(close);if(mnav.classList.contains('open'))setNav(false)}});
+
+  // lightbox
+  $$('[data-lb]').forEach(b=>b.onclick=()=>{$('#lbImg').src=b.dataset.lb;$('#lbImg').alt=b.dataset.cap;$('#lbCap').textContent=b.dataset.cap;open($('#lb'))});
+
+  $('#yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
